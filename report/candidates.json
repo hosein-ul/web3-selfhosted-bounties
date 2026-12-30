@@ -1,0 +1,1049 @@
+[
+  {
+    "rank": 1,
+    "score": 90,
+    "name": "Kraken Bitcoin",
+    "domain": "kraken.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 599330982,
+    "category": "Bridge",
+    "listedAt": "2026-11-01",
+    "freshnessDays": 59,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.kraken.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:bugbounty@kraken.com"
+    ],
+    "emails": [
+      "bugbounty@kraken.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://www.kraken.com/features/security/bug-bounty",
+      "https://www.kraken.com/features/security"
+    ],
+    "amountSnippets": [
+      "&#x27;s discretion. The minimum payout is Bitcoin (BTC) equivalent of $500 USD. Submission Process The following steps are taken to process a Bug",
+      "h us to ensure authenticity. Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Criti",
+      "to ensure authenticity. Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Sev",
+      ". Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500",
+      "ut Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In",
+      "nge Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope I",
+      "Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope In Scope T",
+      "Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope In Scope The following properties ar"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "krakenfx",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "reward amounts found",
+      "fresh protocol (59d)"
+    ],
+    "fyi": {
+      "slug": "kraken",
+      "rewardMaxUsd": 1500000,
+      "officialUrl": "https://www.kraken.com/security/bug-bounty",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 2,
+    "score": 87,
+    "name": "NAVI Lending",
+    "domain": "naviprotocol.io",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 57599338,
+    "category": "Lending",
+    "listedAt": "2026-10-28",
+    "freshnessDays": 63,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://naviprotocol.io/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:bounty@naviprotocol.io",
+      "https://hackenproof.com/programs/navi-protocol"
+    ],
+    "emails": [
+      "bounty@naviprotocol.io"
+    ],
+    "contactLinks": [
+      "https://discord.com/invite/R6Xkbee8Xq",
+      "https://t.me/navi_protocol"
+    ],
+    "evidenceUrls": [
+      "https://github.com/naviprotocol/navi-smart-contracts/blob/main/SECURITY.md",
+      "https://naviprotocol.io/security"
+    ],
+    "amountSnippets": [
+      "assed Jan 31 2024 Lending Passed Jan 19 2024 Lending Passed View More UP TO $300,000 PUBLIC BUG BOUNTY NAVI rewards responsible disclosure of vulnerabiliti"
+    ],
+    "platformNames": [
+      "hackenproof"
+    ],
+    "platformUrls": [
+      "https://hackenproof.com/programs/navi-protocol"
+    ],
+    "twitter": "navi_protocol",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "reward amounts found",
+      "recent protocol (63d)",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 3,
+    "score": 86,
+    "name": "Current Lending",
+    "domain": "current.finance",
+    "classification": "self",
+    "paySignal": "disclosure-page",
+    "tvlUsd": 42254286,
+    "category": "Lending",
+    "listedAt": "2026-12-24",
+    "freshnessDays": 6,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.current.finance/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@current.finance"
+    ],
+    "emails": [
+      "security@current.finance"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://www.current.finance/security-policy.html"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "CurrentSUI",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "on-site disclosure page",
+      "fresh protocol (6d)",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 4,
+    "score": 83,
+    "name": "Phantom SOL",
+    "domain": "phantom.com",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 96384650,
+    "category": "Liquid Staking",
+    "listedAt": "2026-10-08",
+    "freshnessDays": 83,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://phantom.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@phantom.com"
+    ],
+    "emails": [
+      "security@phantom.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://phantom.com/bug-bounty",
+      "https://phantom.com/security"
+    ],
+    "amountSnippets": [
+      "es. Go to Privacy Policy Bug bounty White hat hackers can be rewarded up to $50,000 for finding vulnerabilities that may result in the loss of user funds."
+    ],
+    "platformNames": [
+      "cantina"
+    ],
+    "platformUrls": [
+      "https://cantina.xyz/bounties/5314819f-b0b2-4d39-b953-d02ec74cac1a"
+    ],
+    "twitter": "phantom",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "reward amounts found",
+      "recent protocol (83d)",
+      "mid-size TVL"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 5,
+    "score": 82,
+    "name": "Backpack Exchange",
+    "domain": "backpack.exchange",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 255877111,
+    "category": "CEX",
+    "listedAt": "2026-12-13",
+    "freshnessDays": 17,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://backpack.exchange/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:bugbounty@backpack.exchange"
+    ],
+    "emails": [
+      "bugbounty@backpack.exchange"
+    ],
+    "contactLinks": [
+      "https://discord.gg/backpack"
+    ],
+    "evidenceUrls": [
+      "https://support.backpack.exchange/exchange/programs/bug-bounty-program"
+    ],
+    "amountSnippets": [
+      "tified vulnerabilities. The reward amounts are as follows: Critical : $10,000 - $100,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD",
+      "nerabilities. The reward amounts are as follows: Critical : $10,000 - $100,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 -",
+      "ward amounts are as follows: Critical : $10,000 - $100,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 - $500 USD ‍ Upon a",
+      "nts are as follows: Critical : $10,000 - $100,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 - $500 USD ‍ Upon acceptance o",
+      "ritical : $10,000 - $100,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 - $500 USD ‍ Upon acceptance of your bug or vul",
+      ": $10,000 - $100,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 - $500 USD ‍ Upon acceptance of your bug or vulnerabilit",
+      "0,000 USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 - $500 USD ‍ Upon acceptance of your bug or vulnerability report, rew",
+      "USD High : $5,000 - $10,000 USD Medium : $500 - $5000 USD Low : $50 - $500 USD ‍ Upon acceptance of your bug or vulnerability report, rewards wil"
+    ],
+    "platformNames": [
+      "hackenproof"
+    ],
+    "platformUrls": [
+      "https://hackenproof.com/programs/backpack-web-and-api"
+    ],
+    "twitter": "Backpack",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "reward amounts found",
+      "fresh protocol (17d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 6,
+    "score": 74,
+    "name": "Gemini",
+    "domain": "gemini.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 3234104922,
+    "category": "CEX",
+    "listedAt": "2025-07-24",
+    "freshnessDays": 525,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.gemini.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "psirt@gemini.com"
+    ],
+    "emails": [
+      "sales@gemini.com",
+      "psirt@gemini.com",
+      "support@gemini.com",
+      "hello@news.gemini.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://www.gemini.com/security"
+    ],
+    "amountSnippets": [
+      "ected Funding Rate (APR)\\\"},\\\"bannerNashVillePromo\\\":{\\\"title\\\":\\\"Get $10 in \\\",\\\"subTitleP1\\\":\\\"Enter code \\\",\\\"subTitleP2\\\":\\\" and trade $100\\",
+      "$10 in \\\",\\\"subTitleP1\\\":\\\"Enter code \\\",\\\"subTitleP2\\\":\\\" and trade $100\\\",\\\"termsApply\\\":\\\"Terms apply\\\",\\\"getStarted\\\":\\\"Get started\\\",\\\"dow",
+      "abel\\\":\\\"Grid view\\\",\\\"listViewAriaLabel\\\":\\\"List view\\\",\\\"common\\\":\\\"$3:props:messages:areas-of-availability:common\\\"},\\\"brave\\\":{\\\"metaTitle",
+      "imer\\\":\\\"Issued by WebBank\\\",\\\"disclaimerItem1\\\":\\\"3% back on dining (up to $6,000 in annual spend, then 1%), 2% on groceries, 1% on other purchases.\\\",\\",
+      "W} - {APY_HIGH}, C/A {CASH_ADVANCE}, Penalty {PENALTY}. Cash adv. fee $10 or 3% whichever is greater.\\\",\\\"disclaimerItem3\\\":\\\"Some exclusions ap",
+      "PTO ON EVERY PURCHASE\\\",\\\"creditCardDisclaimer\\\":\\\"3% back on dining (up to $6,000 in annual spend, then 1%), 2% on groceries, 1% on other purchases\\\"},\\",
+      "\"Get in touch\\\",\\\"getMoreInfo\\\":\\\"Get more information\\\",\\\"common\\\":\\\"$3:props:messages:areas-of-availability:common\\\"},\\\"common\\\":\\\"$3:props:",
+      "on\\\":\\\"$3:props:messages:areas-of-availability:common\\\"},\\\"common\\\":\\\"$3:props:messages:areas-of-availability:common\\\",\\\"converter\\\":{\\\"pageHe"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Gemini",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "reward amounts found",
+      "mega TVL (busy)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 7,
+    "score": 73,
+    "name": "Theo Network thUSD",
+    "domain": "app.theo.xyz",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 125671434,
+    "category": "RWA",
+    "listedAt": "2026-09-10",
+    "freshnessDays": 112,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://app.theo.xyz/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@theo.xyz"
+    ],
+    "emails": [
+      "security@theo.xyz"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Theo_Network",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (112d)",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 8,
+    "score": 73,
+    "name": "Axis",
+    "domain": "axis.to",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 40565723,
+    "category": "Basis Trading",
+    "listedAt": "2026-08-20",
+    "freshnessDays": 132,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://axis.to/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security-reports@axis.to"
+    ],
+    "emails": [
+      "security-reports@axis.to"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "AxisFDN",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (132d)",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 9,
+    "score": 70,
+    "name": "TENET",
+    "domain": "tenet.network",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 2855446505,
+    "category": "Bridge",
+    "listedAt": "2025-03-13",
+    "freshnessDays": 657,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://tenet.network/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@usdt0.to",
+      "https://immunefi.com/bug-bounty/usdt0/information/"
+    ],
+    "emails": [
+      "security@usdt0.to"
+    ],
+    "contactLinks": [
+      "https://t.me/+YPcFEaurTjdiZWIx"
+    ],
+    "evidenceUrls": [
+      "https://docs.tenet.network/technical-documentation/security"
+    ],
+    "amountSnippets": [
+      "entation The Legacy Mesh Use Cases Analytics Tutorial How to Transfer USDT0 Technical Documentation Developer Guide Token features Contract Deplo",
+      "ds, comprehensive audits, and ongoing monitoring. All TENET products (USDT0 and XAUT0) adhere to the same security infrastructure, ensuring consi",
+      "ET Network maintains a bug bounty program on Immunefi with rewards of up to $6,000,000 for critical vulnerabilities. TENET Bug Bounty Program on Immunefi → T",
+      "The complete and up-to-date list of all TENET audit reports (covering USDT0 and XAUT0) can be found in our public repository: TENET Audit Reports",
+      "e Immunefi Bug Bounty Program Or email security concerns to: security@usdt0.to Additional Resources ​ Developer Documentation - Technical integra"
+    ],
+    "platformNames": [
+      "immunefi"
+    ],
+    "platformUrls": [
+      "https://immunefi.com/bug-bounty/usdt0/information/"
+    ],
+    "twitter": "tenet_network",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "reward amounts found",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": {
+      "slug": "usdt0-to",
+      "rewardMaxUsd": 6000000,
+      "officialUrl": "https://docs.tenet.network/technical-documentation/security",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 10,
+    "score": 70,
+    "name": "Veda",
+    "domain": "veda.tech",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 1333190982,
+    "category": "Onchain Capital Allocator",
+    "listedAt": "2025-02-20",
+    "freshnessDays": 678,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://veda.tech/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:bugs@veda.tech"
+    ],
+    "emails": [
+      "bugs@veda.tech"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://veda.tech/security"
+    ],
+    "amountSnippets": [
+      "t sales See audit reports 12+ third-party audits $32B+ volume handled $1M bug bounty Audited by On this page 01 Security controls 02 Roles and"
+    ],
+    "platformNames": [
+      "sherlock",
+      "immunefi"
+    ],
+    "platformUrls": [
+      "https://app.sherlock.xyz/bug-bounties/48",
+      "https://immunefi.com/bug-bounty/veda/information/"
+    ],
+    "twitter": "veda_labs",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "reward amounts found",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 11,
+    "score": 69,
+    "name": "Aero Slipstream",
+    "domain": "aero.xyz",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 124267173,
+    "category": "Dexs",
+    "listedAt": "2026-10-20",
+    "freshnessDays": 71,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://aero.xyz/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:hello@dromos.xyz"
+    ],
+    "emails": [
+      "hello@dromos.xyz"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "aeroxyz",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (71d)",
+      "mid-size TVL"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 12,
+    "score": 67,
+    "name": "Kinetiq kHYPE",
+    "domain": "kinetiq.xyz",
+    "classification": "hybrid",
+    "paySignal": "disclosure-page",
+    "tvlUsd": 540731384,
+    "category": "Liquid Staking",
+    "listedAt": "2026-09-15",
+    "freshnessDays": 106,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://kinetiq.xyz/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@kinetiq.xyz",
+      "https://discord.kinetiq.xyz"
+    ],
+    "emails": [
+      "security@kinetiq.xyz"
+    ],
+    "contactLinks": [
+      "https://discord.kinetiq.xyz"
+    ],
+    "evidenceUrls": [
+      "https://kinetiq.xyz/.well-known/policy.txt"
+    ],
+    "amountSnippets": [],
+    "platformNames": [
+      "cantina"
+    ],
+    "platformUrls": [
+      "https://cantina.xyz/bounties/a98129d7-dd15-4c16-b2cb-d8cc42f87de4"
+    ],
+    "twitter": "kinetiq_xyz",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "on-site disclosure page",
+      "recent protocol (106d)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 13,
+    "score": 62,
+    "name": "Bitfinex",
+    "domain": "bitfinex.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 9726136696,
+    "category": "CEX",
+    "listedAt": "2022-11-11",
+    "freshnessDays": 1510,
+    "audits": 0,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [],
+    "contactLinks": [
+      "https://t.me/bitfinex"
+    ],
+    "evidenceUrls": [
+      "https://www.bitfinex.com/bug-bounty/",
+      "https://www.bitfinex.com/account-security/"
+    ],
+    "amountSnippets": [
+      "mount to be paid out. Risk Priority Minimum Payout Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope",
+      "o be paid out. Risk Priority Minimum Payout Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and tar",
+      ". Risk Priority Minimum Payout Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and targets Bitfi",
+      "k Priority Minimum Payout Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and targets Bitfinex Bug",
+      "Minimum Payout Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and targets Bitfinex Bug Bounty p",
+      "um Payout Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and targets Bitfinex Bug Bounty program",
+      "Maximum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and targets Bitfinex Bug Bounty program includ",
+      "imum Payout RP1 $1,000 $10,000+ RP2 $800 $1,500 RP3 $200 $400 RP4 $50 $150 RP5 $10 $50 Scope and targets Bitfinex Bug Bounty program includes any"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "bitfinex",
+    "reasons": [
+      "self-hosted channel",
+      "reward amounts found",
+      "mega TVL (busy)"
+    ],
+    "fyi": {
+      "slug": "bitfinex",
+      "rewardMaxUsd": 10000,
+      "officialUrl": "https://www.bitfinex.com/bug-bounty/",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 14,
+    "score": 62,
+    "name": "Gate",
+    "domain": "gate.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 4593072181,
+    "category": "CEX",
+    "listedAt": "2025-11-19",
+    "freshnessDays": 406,
+    "audits": 0,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [
+      "support@gate.com",
+      "sec@gate.com",
+      "support@gate.hk",
+      "support_eu@gate.com"
+    ],
+    "contactLinks": [
+      "https://t.me/GateCom_EN"
+    ],
+    "evidenceUrls": [
+      "https://www.gate.com/proof-of-security"
+    ],
+    "amountSnippets": [
+      "ns Activity Center Participate in activities to earn rewards Referral 200 USDT Invite friends to earn referral rewards Affiliate Program Earn exclus",
+      "e\":\"Referral\",\"home.promotions.ReferralSubTittle\":\"40% commission and up to 500 USDT\",\"Home_Help_title\":\"Help Center\",\"Home.Announcements.tittle\":\"Announc",
+      "ge-scale loan services\",\"header.referer_desc\":\"Earn 40% commission or up to 500 USDT rewards\",\"header.p2p_desc\":\"Zero fees, 400+ payment options, and seam",
+      "tch Card Boost on trades in this market! Get 1 Scratch Card for every 10 USDT in cumulative volume. Scratch to win USDT, points, trial vouchers, an",
+      "tion\":\"Crypto Price Prediction\",\"StartTradingNow_v2\":\"Win up to <span>$100</span> in Welcome Rewards\",\"StartTradingNowGet_v2\":\"Complete Beginner",
+      "verage\":\"Cold Storage Coverage\",\"pos.coverage.calc\":\"= Cold Storage \\\\$7.370B / User Assets \\\\$7.120B\",\"pos.coverage.above\":\"Above 100%: cold",
+      "verage\",\"pos.coverage.calc\":\"= Cold Storage \\\\$7.370B / User Assets \\\\$7.120B\",\"pos.coverage.above\":\"Above 100%: cold storage alone can cover",
+      "set Structure This Period\",\"pos.asset.detail\":\"Total platform assets: $8.42B. The left bar shows who owns the money, and the right bar shows w"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Gate",
+    "reasons": [
+      "self-hosted channel",
+      "reward amounts found",
+      "mega TVL (busy)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 15,
+    "score": 62,
+    "name": "HTX",
+    "domain": "htx.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 3058335700,
+    "category": "CEX",
+    "listedAt": "2022-11-13",
+    "freshnessDays": 1508,
+    "audits": 0,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [
+      "src@htx-inc.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://www.htx.com/bug-bounty"
+    ],
+    "amountSnippets": [
+      "o help identify and resolve security vulnerabilities, with rewards of up to $100,000 . Submission Email src@htx-inc.com Submit Scope of Testing Target Typ",
+      "um HTX Android App Android Medium Bounty Criteria Bounties range from $100 to $100,000, with rewards of up to $100,000 for Extreme severity vulne",
+      "ndroid App Android Medium Bounty Criteria Bounties range from $100 to $100,000, with rewards of up to $100,000 for Extreme severity vulnerabilities. E",
+      "Bounty Criteria Bounties range from $100 to $100,000, with rewards of up to $100,000 for Extreme severity vulnerabilities. Extreme issues directly impact c",
+      "s, funds, or wallet private keys. Severity Level Bounty Range Extreme Up to $100,000 Critical $5,000 - $10,000 High $1,500 - $5,000 Medium $500 - $1,500 Lo",
+      "ate keys. Severity Level Bounty Range Extreme Up to $100,000 Critical $5,000 - $10,000 High $1,500 - $5,000 Medium $500 - $1,500 Low $100 - $500 C",
+      "Severity Level Bounty Range Extreme Up to $100,000 Critical $5,000 - $10,000 High $1,500 - $5,000 Medium $500 - $1,500 Low $100 - $500 Common Vulne",
+      "el Bounty Range Extreme Up to $100,000 Critical $5,000 - $10,000 High $1,500 - $5,000 Medium $500 - $1,500 Low $100 - $500 Common Vulnerabilities"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "HuobiGlobal",
+    "reasons": [
+      "self-hosted channel",
+      "reward amounts found",
+      "mega TVL (busy)"
+    ],
+    "fyi": {
+      "slug": "htx-self",
+      "rewardMaxUsd": 100000,
+      "officialUrl": "https://www.htx.com/bug-bounty",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 16,
+    "score": 62,
+    "name": "KuCoin",
+    "domain": "kucoin.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 1821829019,
+    "category": "CEX",
+    "listedAt": "2022-11-11",
+    "freshnessDays": 1510,
+    "audits": 0,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [
+      "audit@kucoin.com",
+      "privacy@kucoin.eu",
+      "api@kucoin.com",
+      "dsb@dsb.gv.at",
+      "support@kucoin.eu"
+    ],
+    "contactLinks": [
+      "https://t.me/Kucoin_Exchange",
+      "https://discord.com/invite/kucoinofficialserver"
+    ],
+    "evidenceUrls": [
+      "https://www.kucoin.com/announcement/KuCoin-New-Bug-Bounty-Program-Announcement",
+      "https://www.kucoin.com/security"
+    ],
+    "amountSnippets": [
+      "on their severity. Each tier has different rewards (in USD). Extreme 10,000 USD Critical 3,000 - 5,000 USD High 1,000 - 2,000 USD Medium 200 - 400 US",
+      "r has different rewards (in USD). Extreme 10,000 USD Critical 3,000 - 5,000 USD High 1,000 - 2,000 USD Medium 200 - 400 USD Low 50 - 100 USD If we ac",
+      "(in USD). Extreme 10,000 USD Critical 3,000 - 5,000 USD High 1,000 - 2,000 USD Medium 200 - 400 USD Low 50 - 100 USD If we accept your bug/vulnerabi",
+      "00 USD Critical 3,000 - 5,000 USD High 1,000 - 2,000 USD Medium 200 - 400 USD Low 50 - 100 USD If we accept your bug/vulnerability report, we will",
+      ",000 - 5,000 USD High 1,000 - 2,000 USD Medium 200 - 400 USD Low 50 - 100 USD If we accept your bug/vulnerability report, we will pay you the USDT",
+      "ut of scope Web Module vulnerabilities. Report Evaluation Criteria P0 10,000 USD: Vulnerabilities that affect critical assets that could cause serious",
+      "hot/cold wallet assets,funds, and/or wallet private keys. P1 3,000 - 5,000 USD: Vulnerabilities that could compromise the security of any user or bu",
+      "or core business. Other potential for significant damage. P2 1,000 - 2,000 USD: Vulnerabilities with similar impact as P1, but with the precondition"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "kucoincom",
+    "reasons": [
+      "self-hosted channel",
+      "reward amounts found",
+      "mega TVL (busy)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 17,
+    "score": 60,
+    "name": "Gauntlet",
+    "domain": "gauntlet.xyz",
+    "classification": "hybrid",
+    "paySignal": "bounty-page",
+    "tvlUsd": 1364684960,
+    "category": "Risk Curators",
+    "listedAt": "2025-05-20",
+    "freshnessDays": 590,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://gauntlet.xyz/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@gauntlet.xyz"
+    ],
+    "emails": [
+      "security@gauntlet.xyz"
+    ],
+    "contactLinks": [
+      "https://form.typeform.com/to/Dg1csGfV",
+      "https://t.me/+qTLcaTeLzdM5Zjgx"
+    ],
+    "evidenceUrls": [
+      "https://www.gauntlet.xyz/resources/gauntlet-bug-bounty-program-announcement"
+    ],
+    "amountSnippets": [],
+    "platformNames": [
+      "immunefi",
+      "cantina"
+    ],
+    "platformUrls": [
+      "https://immunefi.com/bug-bounty/aera/information/",
+      "https://cantina.xyz/portfolio/0dd974f2-aed8-4a06-a50e-881286e5d4bd?utm_source=immunefi",
+      "https://cantina.xyz/portfolio/e41f79e5-5fc4-47dd-829d-725e08fe642c?utm_source=immunefi"
+    ],
+    "twitter": "gauntlet_xyz",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "on-site bounty page",
+      "mega TVL (busy)"
+    ],
+    "fyi": {
+      "slug": "gauntlet",
+      "rewardMaxUsd": null,
+      "officialUrl": "https://www.gauntlet.xyz/resources/gauntlet-bug-bounty-program-announcement",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 18,
+    "score": 59,
+    "name": "Uniswap V3",
+    "domain": "app.uniswap.org",
+    "classification": "hybrid",
+    "paySignal": "security-txt",
+    "tvlUsd": 1128583147,
+    "category": "Dexs",
+    "listedAt": "2026-10-09",
+    "freshnessDays": 82,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://app.uniswap.org/.well-known/security.txt",
+    "securityTxtContacts": [
+      "https://cantina.xyz/bounties/f9df94db-c7b1-434b-bb06-d1360abdd1be",
+      "mailto:security@uniswap.org"
+    ],
+    "emails": [
+      "security@uniswap.org"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [
+      "cantina"
+    ],
+    "platformUrls": [
+      "https://cantina.xyz/bounties/f9df94db-c7b1-434b-bb06-d1360abdd1be"
+    ],
+    "twitter": "Uniswap",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "recent protocol (82d)",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 19,
+    "score": 59,
+    "name": "Pancake AMM",
+    "domain": "pancake.xyz",
+    "classification": "hybrid",
+    "paySignal": "security-txt",
+    "tvlUsd": 1002347216,
+    "category": "Dexs",
+    "listedAt": "2026-09-30",
+    "freshnessDays": 91,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://pancake.xyz/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@pancakeswap.com"
+    ],
+    "emails": [
+      "security@pancakeswap.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [
+      "immunefi"
+    ],
+    "platformUrls": [
+      "https://immunefi.com/bug-bounty/pancakeswap/information/"
+    ],
+    "twitter": "PancakeFi",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "recent protocol (91d)",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 20,
+    "score": 56,
+    "name": "Binance CEX",
+    "domain": "binance.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 98484929145,
+    "category": "CEX",
+    "listedAt": "2024-09-12",
+    "freshnessDays": 840,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.binance.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "security@binance.com"
+    ],
+    "emails": [
+      "security@binance.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "binance",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 21,
+    "score": 56,
+    "name": "JustLend V1",
+    "domain": "justlend.org",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 2594281643,
+    "category": "Lending",
+    "listedAt": null,
+    "freshnessDays": null,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://justlend.org/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:support@justlend.org",
+      "https://github.com/justlend/justlend-protocol/security/advisories/new"
+    ],
+    "emails": [
+      "support@justlend.org"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://github.com/justlend/justlend-protocol/security/advisories/new",
+      "https://github.com/justlend/justlend-protocol/security/policy"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "DeFi_JUST",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 22,
+    "score": 53,
+    "name": "CCIP",
+    "domain": "chain.link",
+    "classification": "hybrid",
+    "paySignal": "bounty-page",
+    "tvlUsd": 1714899774,
+    "category": "Bridge",
+    "listedAt": "2026-06-02",
+    "freshnessDays": 211,
+    "audits": 0,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [],
+    "contactLinks": [
+      "https://t.me/chainlinkofficial"
+    ],
+    "evidenceUrls": [
+      "https://chain.link/security"
+    ],
+    "amountSnippets": [],
+    "platformNames": [
+      "hackerone",
+      "immunefi"
+    ],
+    "platformUrls": [
+      "https://hackerone.com/chainlink",
+      "https://immunefi.com/bounty/chainlink/"
+    ],
+    "twitter": "chainlink",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "on-site bounty page",
+      "listed under 1y (211d)",
+      "mega TVL (busy)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 23,
+    "score": 52,
+    "name": "Obol",
+    "domain": "obol.org",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 1204646699,
+    "category": "Staking Pool",
+    "listedAt": "2025-11-04",
+    "freshnessDays": 421,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://obol.org/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@obol.tech"
+    ],
+    "emails": [
+      "security@obol.tech"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://docs.obol.org/docs/sec/bug-bounty"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Obol_Collective",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "mega TVL (busy)"
+    ],
+    "fyi": {
+      "slug": "obol-org",
+      "rewardMaxUsd": 25000,
+      "officialUrl": "https://docs.obol.org/advanced-and-troubleshooting/security/bug-bounty",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 24,
+    "score": 48,
+    "name": "Lido Liquid Staking",
+    "domain": "lido.fi",
+    "classification": "hybrid",
+    "paySignal": "security-txt",
+    "tvlUsd": 15026140861,
+    "category": "Liquid Staking",
+    "listedAt": null,
+    "freshnessDays": null,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://lido.fi/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@lido.fi"
+    ],
+    "emails": [
+      "security@lido.fi"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [
+      "immunefi"
+    ],
+    "platformUrls": [
+      "https://immunefi.com/bug-bounty/lido/information/"
+    ],
+    "twitter": "LidoFinance",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "security.txt on own domain",
+      "mega TVL (busy)",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  }
+]

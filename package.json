@@ -1,0 +1,18 @@
+{
+  "name": "web3-selfhosted-bounties",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Discover self-hosted Web3 bug bounty programs: seeds from DefiLlama, scans security.txt and on-site security pages, ranks low-competition targets.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "seeds": "node src/seeds.ts",
+    "fyi": "node src/fyi.ts",
+    "fyi-enrich": "node src/fyi-enrich.ts",
+    "scan": "node src/scan.ts",
+    "report": "node src/report.ts",
+    "all": "node src/seeds.ts && node src/fyi.ts && node src/fyi-enrich.ts && node src/scan.ts && node src/report.ts"
+  }
+}
