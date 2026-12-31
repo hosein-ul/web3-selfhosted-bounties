@@ -1,0 +1,70 @@
+name: scan
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "docs/**"
+      - "report/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Seed domains from DefiLlama
+        run: node src/seeds.ts
+
+      - name: Pull bugbounty.fyi self-hosted directory
+        run: |
+          node src/fyi.ts
+          node src/fyi-enrich.ts
+
+      - name: Scan project websites
+        env:
+          SCAN_ALL: "1"
+          SCAN_CONCURRENCY: "32"
+          UV_THREADPOOL_SIZE: "32"
+        run: node src/scan.ts
+
+      - name: Build report
+        run: node src/report.ts
+
+      - name: Publish static site (docs/)
+        run: |
+          mkdir -p docs
+          {
+            echo "> Static data: [candidates.csv](candidates.csv) · [fyi-web3-selfhosted.csv](fyi-web3-selfhosted.csv) · [candidates.json](candidates.json) · [stats.json](stats.json)"
+            echo
+            cat report/report.md
+          } > docs/index.md
+          cp report/candidates.csv docs/candidates.csv
+          cp report/candidates.json docs/candidates.json
+          cp report/fyi-web3-selfhosted.csv docs/fyi-web3-selfhosted.csv
+          cp report/stats.json docs/stats.json
+
+      - name: Commit updated results
+        run: |
+          git config user.name "hosein-ul"
+          git config user.email "176629065+hosein-ul@users.noreply.github.com"
+          git add docs report
+          git diff --cached --quiet || git commit -m "Update discovery scan report"
+          git push
