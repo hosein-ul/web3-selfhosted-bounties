@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-31T18:26:28.047Z",
+  "seeds": {
+    "protocols": 9412,
+    "protocolsWithUrl": 5169,
+    "skippedUrls": 58,
+    "uniqueDomains": 3853,
+    "domainsListedWithin90Days": 389,
+    "domainsListedWithin365Days": 1054,
+    "generatedAt": "2026-12-31T18:22:14.197Z"
+  },
+  "scan": {
+    "scanned": 3853,
+    "deepScanned": 3853,
+    "shallowScanned": 0,
+    "homepageOk": 3828,
+    "homepageFailed": 25,
+    "securityTxtFound": 247,
+    "domainsWithRelevantPages": 227,
+    "self": 259,
+    "hybrid": 74,
+    "platform": 64,
+    "none": 3456
+  },
+  "candidates": {
+    "total": 333,
+    "self": 259,
+    "hybrid": 74,
+    "withAmounts": 81,
+    "withBountyPage": 65,
+    "securityTxtOnly": 163,
+    "disclosureOnly": 18
+  },
+  "fyi": {
+    "totalProgramsStored": 1639,
+    "web3SelfHosted": 187,
+    "web3SelfHostedBounty": 177,
+    "web3SelfHostedMayPay": 10
+  }
+}
