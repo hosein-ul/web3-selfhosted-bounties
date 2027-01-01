@@ -55,7 +55,11 @@ jobs:
         run: |
           rm -rf docs
           mkdir -p docs
-          cp -R site/. docs/
+          cp site/index.html docs/index.html
+          cp site/site.css docs/site.css
+          cp site/site.js docs/site.js
+          cp site/data.js docs/data.js
+          cp -R site/fonts docs/fonts
           touch docs/.nojekyll
 
       - name: Commit updated results
