@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>open/doors — self-hosted Web3 bounty index</title>
+  <meta name="description" content="333 Web3 projects that take bug reports directly: security.txt files, bounty pages and report emails found by crawling 3,853 project sites.">
+  <meta name="theme-color" content="#F1F3EE">
+  <meta property="og:title" content="open/doors — self-hosted Web3 bounty index">
+  <meta property="og:description" content="A crawl of 3,853 Web3 project sites for the bounty doors they host themselves.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E1712'/%3E%3Crect x='6' y='6' width='20' height='20' fill='%23D7F652'/%3E%3Crect x='12' y='12' width='8' height='8' fill='%230E1712'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/BricolageGrotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/PublicSans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="open/doors home">open<span class="brand-slash">/</span>doors</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#candidates">Candidates</a>
+      <a href="#directory">Directory</a>
+      <a href="#method">Method</a>
+    </nav>
+    <div class="topbar-links">
+      <a href="candidates.csv" download>candidates.csv</a>
+      <a href="fyi-web3-selfhosted.csv" download>directory.csv</a>
+      <a href="https://github.com/hosein-ul/web3-selfhosted-bounties" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Self-hosted bounty index <span class="dot">·</span> scan <time id="scanDate">2026-12-31</time></p>
+        <h1>They left<br>the door <em>open.</em></h1>
+        <p class="lede">We crawled <strong>3,853</strong> Web3 project websites — every domain DefiLlama tracks — looking for <code>security.txt</code> files, bounty pages and direct report emails. <strong>333</strong> of them take reports without a platform standing in the way.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#candidates">Browse the list <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#method">How the crawl works</a>
+        </div>
+      </div>
+
+      <aside class="specimen" aria-label="Example of a parsed security.txt file">
+        <div class="specimen-top">
+          <span class="pulse" aria-hidden="true"></span>
+          <span class="specimen-method">GET</span>
+          <span class="specimen-url" id="specimenUrl">kraken.com/.well-known/security.txt</span>
+          <span class="specimen-status">200</span>
+        </div>
+        <pre class="specimen-body" id="specimen"></pre>
+        <div class="specimen-foot"><span>parsed from the live scan</span><span id="specimenSource">kraken.com</span></div>
+      </aside>
+    </section>
+
+    <section class="field-band" aria-label="Every seeded domain, one square each">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <p class="field-caption">
+        <span><i class="key key-self"></i>self-hosted candidate</span>
+        <span><i class="key key-hybrid"></i>hybrid candidate</span>
+        <span><i class="key key-none"></i>nothing found</span>
+        <span class="field-note">one square per seeded domain (3,853), in TVL order</span>
+      </p>
+    </section>
+
+    <section class="stats" aria-label="Scan statistics">
+      <div class="stat">
+        <span class="stat-num">3,853</span>
+        <span class="stat-label">domains crawled</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="statSecTxt">247</span>
+        <span class="stat-label">security.txt on own domain</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="statCandidates">333</span>
+        <span class="stat-label">direct programmes <small>259 self · 74 hybrid</small></span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="statFresh">80</span>
+        <span class="stat-label">listed in the last 120 days</span>
+      </div>
+    </section>
+
+    <section class="list-section" id="candidates" aria-labelledby="candTitle">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">01 — crawled programmes</p>
+          <h2 id="candTitle">The list</h2>
+          <p class="sec-blurb">Every project where the crawl found a direct channel: an email, a form, a chat link or a <code>security.txt</code> on their own domain. Open a row for the contact, the evidence and the reward language found on their site.</p>
+        </div>
+      </div>
+
+      <div class="controls" role="search">
+        <label class="sr-only" for="candSearch">Search programmes</label>
+        <input id="candSearch" class="search" type="search" placeholder="Search name, domain, email…" autocomplete="off" spellcheck="false">
+        <div class="chips" role="group" aria-label="Filter by channel">
+          <button class="chip-btn" type="button" data-type="all" aria-pressed="true">All <span class="cnum" id="cntAll">333</span></button>
+          <button class="chip-btn" type="button" data-type="self" aria-pressed="false">Self-hosted <span class="cnum" id="cntSelf">259</span></button>
+          <button class="chip-btn" type="button" data-type="hybrid" aria-pressed="false">Hybrid <span class="cnum" id="cntHybrid">74</span></button>
+        </div>
+        <button class="chip-btn toggle" type="button" id="togAmounts" aria-pressed="false">Reward amounts <span class="cnum" id="cntAmounts">81</span></button>
+        <button class="chip-btn toggle" type="button" id="togFresh" aria-pressed="false">Fresh ≤120d <span class="cnum" id="cntFresh">80</span></button>
+        <label class="sr-only" for="candSort">Sort programmes</label>
+        <select id="candSort" class="select">
+          <option value="score">Sort: score</option>
+          <option value="tvl">Sort: TVL</option>
+          <option value="newest">Sort: listed date</option>
+          <option value="name">Sort: name</option>
+        </select>
+        <span class="count" id="candCount" aria-live="polite"></span>
+      </div>
+
+      <div class="list-head" aria-hidden="true">
+        <span>#</span>
+        <span>Project</span>
+        <span>Channel</span>
+        <span>Pay signal</span>
+        <span>TVL</span>
+        <span>Listed</span>
+        <span>Contact</span>
+        <span></span>
+      </div>
+
+      <div id="candList" class="list"></div>
+
+      <div id="candEmpty" class="empty" hidden>
+        <h3>Nothing behind those filters.</h3>
+        <p>No programme matches this combination of search and chips. Loosen one of them.</p>
+        <button class="btn btn-ghost btn-sm" type="button" id="candReset">Reset filters</button>
+      </div>
+
+      <button class="loadmore" type="button" id="candMore" hidden>Show more</button>
+    </section>
+
+    <section class="list-section alt" id="directory" aria-labelledby="dirTitle">
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">02 — known self-hosted set</p>
+          <h2 id="dirTitle">The directory</h2>
+          <p class="sec-blurb">Self-hosted Web3 programmes already indexed by <a href="https://bugbounty.fyi" target="_blank" rel="noopener">bugbounty.fyi</a> and cross-checked against the crawl. Reward figures are the top of each published table; “report via” is the channel the policy names.</p>
+        </div>
+      </div>
+
+      <div class="controls" role="search">
+        <label class="sr-only" for="dirSearch">Search directory</label>
+        <input id="dirSearch" class="search" type="search" placeholder="Search programme or domain…" autocomplete="off" spellcheck="false">
+        <label class="sr-only" for="dirMin">Minimum reward</label>
+        <select id="dirMin" class="select">
+          <option value="0">Any reward</option>
+          <option value="10000">≥ $10K</option>
+          <option value="100000">≥ $100K</option>
+          <option value="1000000">≥ $1M</option>
+        </select>
+        <label class="sr-only" for="dirSort">Sort directory</label>
+        <select id="dirSort" class="select">
+          <option value="reward">Sort: max reward</option>
+          <option value="tracked">Sort: recently tracked</option>
+          <option value="name">Sort: name</option>
+        </select>
+        <span class="count" id="dirCount" aria-live="polite"></span>
+      </div>
+
+      <div class="list-head dir-head" aria-hidden="true">
+        <span>#</span>
+        <span>Programme</span>
+        <span>Max reward</span>
+        <span>Report via</span>
+        <span>Tracked since</span>
+        <span></span>
+      </div>
+
+      <div id="dirList" class="list"></div>
+
+      <div id="dirEmpty" class="empty" hidden>
+        <h3>No programme matches.</h3>
+        <p>Try a shorter search or a lower reward floor.</p>
+        <button class="btn btn-ghost btn-sm" type="button" id="dirReset">Reset filters</button>
+      </div>
+
+      <button class="loadmore" type="button" id="dirMore" hidden>Show more</button>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="methodTitle">
+      <div class="method-inner">
+        <p class="sec-label">03 — method</p>
+        <h2 id="methodTitle">How the list is made</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01 / SEED</span>
+            <h3>Every DefiLlama protocol</h3>
+            <p><code>api.llama.fi/protocols</code> lists 9,412 protocols; their website URLs collapse to 3,853 unique hosts, each kept with TVL, listing date, category and audit count.</p>
+          </li>
+          <li>
+            <span class="step-num">02 / CRAWL</span>
+            <h3>The project's own website</h3>
+            <p>For each host: <code>/.well-known/security.txt</code> (and legacy <code>/security.txt</code>), the homepage for links that mention bounty, disclosure or security, up to four linked pages, then probes of <code>/bug-bounty</code>, <code>/bounty</code> and <code>/security</code> when nothing surfaced.</p>
+          </li>
+          <li>
+            <span class="step-num">03 / CLASSIFY</span>
+            <h3>Direct channel or platform hand-off?</h3>
+            <p><strong>Self-hosted</strong> means an own email, form, chat link or security.txt contact. <strong>Hybrid</strong> adds a platform link (Immunefi, HackenProof, Cantina…) on top. A page that only points visitors to a platform is not counted.</p>
+          </li>
+          <li>
+            <span class="step-num">04 / RANK</span>
+            <h3>Worth a look now</h3>
+            <p>Score = direct channel + reward amounts printed on the project's own page + freshness on DefiLlama + mid-size TVL + audits. The directory slice is pulled separately from bugbounty.fyi's MCP feed.</p>
+          </li>
+        </ol>
+
+        <div class="caveats">
+          <h3>Read before you test</h3>
+          <ul>
+            <li>Passive discovery only: public pages of the projects' own websites, no probing of contracts, APIs or infrastructure.</li>
+            <li>Every row is a lead, not permission — open the evidence link and read the current policy, scope and reward terms first.</li>
+            <li>Reward amounts are regex matches from page text and may include unrelated figures; verify on the official page.</li>
+            <li>Coverage is best-effort: client-rendered sites and bot-blocked hosts may hide a page the project actually runs.</li>
+          </ul>
+        </div>
+
+        <div class="method-links">
+          <a href="https://github.com/hosein-ul/web3-selfhosted-bounties" target="_blank" rel="noopener">Source &amp; pipeline <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/hosein-ul/web3-selfhosted-bounties/actions" target="_blank" rel="noopener">Daily cloud scan <span aria-hidden="true">↗</span></a>
+          <a href="https://api.llama.fi/protocols" target="_blank" rel="noopener">DefiLlama protocols API <span aria-hidden="true">↗</span></a>
+          <a href="https://bugbounty.fyi/mcp" target="_blank" rel="noopener">bugbounty.fyi MCP <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="brand" href="#top">open<span class="brand-slash">/</span>doors</a>
+      <p>Self-hosted Web3 bounty index · built from <code>data/scan-results.jsonl</code> by <code>src/site.ts</code></p>
+      <p class="footer-links">
+        <a href="candidates.csv" download>candidates.csv</a>
+        <a href="fyi-web3-selfhosted.csv" download>fyi-web3-selfhosted.csv</a>
+        <a href="candidates.json" download>candidates.json</a>
+        <a href="stats.json" download>stats.json</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
