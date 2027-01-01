@@ -35,11 +35,17 @@ node src/report.ts
 
 Outputs: `report/report.md`, `report/candidates.csv`, `report/candidates.json`, `report/fyi-web3-selfhosted.csv`, `report/stats.json`.
 
+## Live site
+
+Static dashboard in `site/` (`index.html`, `site.css`, `site.js`, `data.js`, self-hosted fonts). `node src/site.ts` regenerates `site/data.js` from the report.
+
+- Primary: https://web3-selfhosted-bounties.pages.dev/ (Cloudflare Pages: `wrangler pages deploy site --project-name web3-selfhosted-bounties --branch main`)
+- Mirror: https://site-hoseims-projects.vercel.app/ (Vercel: `vercel deploy --prod --yes` from `site/`)
+- Mirror: https://hosein-ul.github.io/web3-selfhosted-bounties/ (GitHub Pages, served from `docs/`)
+
 ## Cloud run (GitHub Actions + GitHub Pages)
 
-`.github/workflows/scan.yml` runs the whole pipeline on a GitHub-hosted runner (daily at 03:17 UTC, on every push to `main`, or manually via `workflow_dispatch`). It deep-scans all seeded domains (`SCAN_ALL=1`), rebuilds the report, publishes it to `docs/` and commits the fresh results back to the repo. GitHub Pages serves `docs/` at:
-
-https://hosein-ul.github.io/web3-selfhosted-bounties/
+`.github/workflows/scan.yml` runs the whole pipeline on a GitHub-hosted runner (daily at 03:17 UTC, on every push to `main`, or manually via `workflow_dispatch`). It deep-scans all seeded domains (`SCAN_ALL=1`), rebuilds the report, regenerates `site/data.js`, copies the site to `docs/` and commits the fresh results back to the repo. GitHub Pages serves `docs/`; Cloudflare Pages and Vercel are manual redeploys of `site/`.
 
 Manual run: `gh workflow run scan.yml -R hosein-ul/web3-selfhosted-bounties`
 

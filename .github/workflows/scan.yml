@@ -48,23 +48,20 @@ jobs:
       - name: Build report
         run: node src/report.ts
 
+      - name: Build site data
+        run: node src/site.ts
+
       - name: Publish static site (docs/)
         run: |
+          rm -rf docs
           mkdir -p docs
-          {
-            echo "> Static data: [candidates.csv](candidates.csv) · [fyi-web3-selfhosted.csv](fyi-web3-selfhosted.csv) · [candidates.json](candidates.json) · [stats.json](stats.json)"
-            echo
-            cat report/report.md
-          } > docs/index.md
-          cp report/candidates.csv docs/candidates.csv
-          cp report/candidates.json docs/candidates.json
-          cp report/fyi-web3-selfhosted.csv docs/fyi-web3-selfhosted.csv
-          cp report/stats.json docs/stats.json
+          cp -R site/. docs/
+          touch docs/.nojekyll
 
       - name: Commit updated results
         run: |
           git config user.name "hosein-ul"
           git config user.email "176629065+hosein-ul@users.noreply.github.com"
-          git add docs report
+          git add docs report site/data.js
           git diff --cached --quiet || git commit -m "Update discovery scan report"
           git push

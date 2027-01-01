@@ -13,6 +13,7 @@
     "fyi-enrich": "node src/fyi-enrich.ts",
     "scan": "node src/scan.ts",
     "report": "node src/report.ts",
-    "all": "node src/seeds.ts && node src/fyi.ts && node src/fyi-enrich.ts && node src/scan.ts && node src/report.ts"
+    "site": "node src/site.ts",
+    "all": "node src/seeds.ts && node src/fyi.ts && node src/fyi-enrich.ts && node src/scan.ts && node src/report.ts && node src/site.ts"
   }
 }
