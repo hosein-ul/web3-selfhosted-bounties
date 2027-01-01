@@ -45,66 +45,14 @@
   {
     "rank": 2,
     "score": 90,
-    "name": "Kraken Bitcoin",
-    "domain": "kraken.com",
-    "classification": "self",
-    "paySignal": "amounts",
-    "tvlUsd": 513025676,
-    "category": "Bridge",
-    "listedAt": "2026-11-01",
-    "freshnessDays": 60,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://www.kraken.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:bugbounty@kraken.com"
-    ],
-    "emails": [
-      "bugbounty@kraken.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://www.kraken.com/features/security/bug-bounty",
-      "https://www.kraken.com/features/security"
-    ],
-    "amountSnippets": [
-      "&#x27;s discretion. The minimum payout is Bitcoin (BTC) equivalent of $500 USD. Submission Process The following steps are taken to process a Bug",
-      "h us to ensure authenticity. Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Criti",
-      "to ensure authenticity. Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Sev",
-      ". Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500",
-      "ut Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In",
-      "nge Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope I",
-      "Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope In Scope T",
-      "Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope In Scope The following properties ar"
-    ],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "krakenfx",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "reward amounts found",
-      "fresh protocol (60d)"
-    ],
-    "fyi": {
-      "slug": "kraken",
-      "rewardMaxUsd": 1500000,
-      "officialUrl": "https://www.kraken.com/security/bug-bounty",
-      "launched": null,
-      "kind": "bounty"
-    }
-  },
-  {
-    "rank": 3,
-    "score": 90,
     "name": "Polydash",
     "domain": "polypad.family",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 36,
+    "tvlUsd": 35,
     "category": "Launchpad",
     "listedAt": "2026-11-17",
-    "freshnessDays": 44,
+    "freshnessDays": 45,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://polypad.family/.well-known/security.txt",
@@ -134,12 +82,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "fresh protocol (44d)"
+      "fresh protocol (45d)"
     ],
     "fyi": null
   },
   {
-    "rank": 4,
+    "rank": 3,
     "score": 90,
     "name": "RXN Perps",
     "domain": "rxn.gg",
@@ -148,7 +96,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-11-18",
-    "freshnessDays": 43,
+    "freshnessDays": 44,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://rxn.gg/.well-known/security.txt",
@@ -175,12 +123,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "fresh protocol (43d)"
+      "fresh protocol (44d)"
     ],
     "fyi": null
   },
   {
-    "rank": 5,
+    "rank": 4,
     "score": 90,
     "name": "Vesper by SypherScore",
     "domain": "sypherscore.com",
@@ -189,7 +137,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-11-19",
-    "freshnessDays": 42,
+    "freshnessDays": 43,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://sypherscore.com/.well-known/security.txt",
@@ -225,18 +173,18 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "fresh protocol (42d)"
+      "fresh protocol (43d)"
     ],
     "fyi": null
   },
   {
-    "rank": 6,
+    "rank": 5,
     "score": 90,
     "name": "BTR V2",
     "domain": "btr.markets",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 185518,
+    "tvlUsd": 184729,
     "category": "Dexs",
     "listedAt": "2026-11-16",
     "freshnessDays": 45,
@@ -271,16 +219,16 @@
     "fyi": null
   },
   {
-    "rank": 7,
+    "rank": 6,
     "score": 89,
     "name": "Quantum Pools",
     "domain": "quantumpools.io",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 14398,
+    "tvlUsd": 13786,
     "category": "Liquidity Manager",
     "listedAt": "2026-10-02",
-    "freshnessDays": 90,
+    "freshnessDays": 91,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://quantumpools.io/.well-known/security.txt",
@@ -305,22 +253,22 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "recent protocol (90d)",
+      "recent protocol (91d)",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 8,
+    "rank": 7,
     "score": 89,
     "name": "Erasure",
     "domain": "numer.ai",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 1443,
+    "tvlUsd": 1447,
     "category": "Derivatives",
     "listedAt": "2026-10-09",
-    "freshnessDays": 83,
+    "freshnessDays": 84,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://numer.ai/.well-known/security.txt",
@@ -356,7 +304,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "recent protocol (83d)",
+      "recent protocol (84d)",
       "2 audit(s)"
     ],
     "fyi": {
@@ -368,13 +316,13 @@
     }
   },
   {
-    "rank": 9,
+    "rank": 8,
     "score": 87,
     "name": "VETRO",
     "domain": "vetro.org",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 600896,
+    "tvlUsd": 601215,
     "category": "CDP",
     "listedAt": "2026-08-28",
     "freshnessDays": 126,
@@ -414,16 +362,16 @@
     "fyi": null
   },
   {
-    "rank": 10,
+    "rank": 9,
     "score": 86,
     "name": "Current Lending",
     "domain": "current.finance",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 42289514,
+    "tvlUsd": 42238014,
     "category": "Lending",
     "listedAt": "2026-12-24",
-    "freshnessDays": 7,
+    "freshnessDays": 8,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.current.finance/.well-known/security.txt",
@@ -445,11 +393,63 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "fresh protocol (7d)",
+      "fresh protocol (8d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
+  },
+  {
+    "rank": 10,
+    "score": 85,
+    "name": "Kraken Bitcoin",
+    "domain": "kraken.com",
+    "classification": "self",
+    "paySignal": "amounts",
+    "tvlUsd": 515778639,
+    "category": "Bridge",
+    "listedAt": "2026-11-01",
+    "freshnessDays": 61,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.kraken.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:bugbounty@kraken.com"
+    ],
+    "emails": [
+      "bugbounty@kraken.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://www.kraken.com/features/security/bug-bounty",
+      "https://www.kraken.com/features/security"
+    ],
+    "amountSnippets": [
+      "&#x27;s discretion. The minimum payout is Bitcoin (BTC) equivalent of $500 USD. Submission Process The following steps are taken to process a Bug",
+      "h us to ensure authenticity. Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Criti",
+      "to ensure authenticity. Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Sev",
+      ". Payout Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500",
+      "ut Scale Severity Range Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In",
+      "nge Low Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope I",
+      "Severity $500-$1000 Medium Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope In Scope T",
+      "Severity $2500-$5000 High Severity $20,000-$50,000 Critical Severity $100,000-$1,500,000 In Scope Out of Scope In Scope The following properties ar"
+    ],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "krakenfx",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "reward amounts found",
+      "recent protocol (61d)"
+    ],
+    "fyi": {
+      "slug": "kraken",
+      "rewardMaxUsd": 1500000,
+      "officialUrl": "https://www.kraken.com/security/bug-bounty",
+      "launched": null,
+      "kind": "bounty"
+    }
   },
   {
     "rank": 11,
@@ -458,10 +458,10 @@
     "domain": "xora.finance",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 156348,
+    "tvlUsd": 154017,
     "category": "CeDeFi",
     "listedAt": "2026-05-28",
-    "freshnessDays": 217,
+    "freshnessDays": 218,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://xora.finance/.well-known/security.txt",
@@ -493,7 +493,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "listed under 1y (217d)",
+      "listed under 1y (218d)",
       "mid-size TVL"
     ],
     "fyi": null
@@ -505,10 +505,10 @@
     "domain": "veilit.xyz",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 857,
+    "tvlUsd": 839,
     "category": "Privacy",
     "listedAt": "2026-10-21",
-    "freshnessDays": 71,
+    "freshnessDays": 72,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://veilit.xyz/.well-known/security.txt",
@@ -540,7 +540,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "recent protocol (71d)"
+      "recent protocol (72d)"
     ],
     "fyi": null
   },
@@ -551,10 +551,10 @@
     "domain": "tacit.finance",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 841093,
+    "tvlUsd": 870847,
     "category": "Privacy",
     "listedAt": "2026-10-09",
-    "freshnessDays": 83,
+    "freshnessDays": 84,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://tacit.finance/.well-known/security.txt",
@@ -578,7 +578,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "recent protocol (83d)",
+      "recent protocol (84d)",
       "mid-size TVL"
     ],
     "fyi": null
@@ -590,7 +590,7 @@
     "domain": "across.to",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 5971168,
+    "tvlUsd": 5772107,
     "category": "Cross Chain Bridge",
     "listedAt": "2022-01-07",
     "freshnessDays": 1820,
@@ -643,7 +643,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-11-14",
-    "freshnessDays": 47,
+    "freshnessDays": 48,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://nexwest.app/.well-known/security.txt",
@@ -666,7 +666,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "fresh protocol (47d)"
+      "fresh protocol (48d)"
     ],
     "fyi": null
   },
@@ -680,7 +680,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-12-29",
-    "freshnessDays": 2,
+    "freshnessDays": 3,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.xapobank.com/.well-known/security.txt",
@@ -702,7 +702,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "fresh protocol (2d)"
+      "fresh protocol (3d)"
     ],
     "fyi": null
   },
@@ -713,10 +713,10 @@
     "domain": "phantom.com",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 97534363,
+    "tvlUsd": 98732380,
     "category": "Liquid Staking",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://phantom.com/.well-known/security.txt",
@@ -745,7 +745,7 @@
       "hybrid: direct channel + platform",
       "security.txt on own domain",
       "reward amounts found",
-      "recent protocol (84d)",
+      "recent protocol (85d)",
       "mid-size TVL"
     ],
     "fyi": null
@@ -757,10 +757,10 @@
     "domain": "privacyboost.io",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 1759596,
+    "tvlUsd": 1749874,
     "category": "Privacy",
     "listedAt": "2026-09-09",
-    "freshnessDays": 113,
+    "freshnessDays": 114,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -782,7 +782,7 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "recent protocol (113d)",
+      "recent protocol (114d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
@@ -798,7 +798,7 @@
     "tvlUsd": 112,
     "category": "Stablecoin Wrapper",
     "listedAt": "2026-05-18",
-    "freshnessDays": 227,
+    "freshnessDays": 228,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://kerne.fi/.well-known/security.txt",
@@ -832,7 +832,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "listed under 1y (227d)",
+      "listed under 1y (228d)",
       "2 audit(s)"
     ],
     "fyi": null
@@ -847,7 +847,7 @@
     "tvlUsd": null,
     "category": "Farm",
     "listedAt": "2026-05-20",
-    "freshnessDays": 225,
+    "freshnessDays": 226,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://venice.ai/.well-known/security.txt",
@@ -877,7 +877,7 @@
       "self-hosted channel",
       "security.txt on own domain",
       "reward amounts found",
-      "listed under 1y (225d)",
+      "listed under 1y (226d)",
       "2 audit(s)"
     ],
     "fyi": {
@@ -890,59 +890,15 @@
   },
   {
     "rank": 21,
-    "score": 83,
-    "name": "TxFlow Bridge",
-    "domain": "txflow.com",
-    "classification": "self",
-    "paySignal": "bounty-page",
-    "tvlUsd": 47307622,
-    "category": "Bridge",
-    "listedAt": "2026-04-21",
-    "freshnessDays": 254,
-    "audits": 2,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://txflow.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:security@txflow.com"
-    ],
-    "emails": [
-      "security@txflow.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://docs.txflow.com/bug-bounty-program/bug-bounty-program"
-    ],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "TxFlow_L1",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "on-site bounty page",
-      "listed under 1y (254d)",
-      "mid-size TVL",
-      "2 audit(s)"
-    ],
-    "fyi": {
-      "slug": "txflow-com",
-      "rewardMaxUsd": 150000,
-      "officialUrl": "https://docs.txflow.com/bug-bounty-program/bug-bounty-program",
-      "launched": null,
-      "kind": "bounty"
-    }
-  },
-  {
-    "rank": 22,
     "score": 82,
     "name": "Backpack Exchange",
     "domain": "backpack.exchange",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 258673339,
+    "tvlUsd": 260121973,
     "category": "CEX",
     "listedAt": "2026-12-13",
-    "freshnessDays": 18,
+    "freshnessDays": 19,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://backpack.exchange/.well-known/security.txt",
@@ -979,18 +935,18 @@
       "hybrid: direct channel + platform",
       "security.txt on own domain",
       "reward amounts found",
-      "fresh protocol (18d)"
+      "fresh protocol (19d)"
     ],
     "fyi": null
   },
   {
-    "rank": 23,
+    "rank": 22,
     "score": 81,
     "name": "Tori Finance",
     "domain": "tori.finance",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 56066772,
+    "tvlUsd": 56022564,
     "category": "Basis Trading",
     "listedAt": "2026-06-24",
     "freshnessDays": 191,
@@ -1037,13 +993,13 @@
     "fyi": null
   },
   {
-    "rank": 24,
+    "rank": 23,
     "score": 79,
     "name": "GroveX",
     "domain": "grovex.io",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 1488,
+    "tvlUsd": 1476,
     "category": "CEX",
     "listedAt": "2026-01-22",
     "freshnessDays": 343,
@@ -1085,16 +1041,16 @@
     "fyi": null
   },
   {
-    "rank": 25,
+    "rank": 24,
     "score": 79,
     "name": "Tempo Stablecoin Dex",
     "domain": "tempo.xyz",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 6217603,
+    "tvlUsd": 6217265,
     "category": "Dexs",
     "listedAt": "2026-05-02",
-    "freshnessDays": 243,
+    "freshnessDays": 244,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://tempo.com/.well-known/security.txt",
@@ -1116,22 +1072,22 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "listed under 1y (243d)",
+      "listed under 1y (244d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 26,
+    "rank": 25,
     "score": 79,
     "name": "bot.fun",
     "domain": "bot.fun",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 1739,
+    "tvlUsd": 1709,
     "category": "Launchpad",
     "listedAt": "2026-07-20",
-    "freshnessDays": 164,
+    "freshnessDays": 165,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://bot.fun/.well-known/security.txt",
@@ -1156,21 +1112,21 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "recent protocol (164d)"
+      "recent protocol (165d)"
     ],
     "fyi": null
   },
   {
-    "rank": 27,
+    "rank": 26,
     "score": 79,
     "name": "Gloam",
     "domain": "gloam.trade",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 1407,
+    "tvlUsd": 1394,
     "category": "Privacy",
     "listedAt": "2026-10-21",
-    "freshnessDays": 71,
+    "freshnessDays": 72,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://gloam.trade/.well-known/security.txt",
@@ -1196,12 +1152,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "recent protocol (71d)"
+      "recent protocol (72d)"
     ],
     "fyi": null
   },
   {
-    "rank": 28,
+    "rank": 27,
     "score": 79,
     "name": "Gem Wallet Perps",
     "domain": "gemwallet.com",
@@ -1210,7 +1166,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://gemwallet.com/.well-known/security.txt",
@@ -1236,12 +1192,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
   {
-    "rank": 29,
+    "rank": 28,
     "score": 79,
     "name": "Cherum Bridge Aggregator",
     "domain": "cherum.io",
@@ -1250,7 +1206,7 @@
     "tvlUsd": null,
     "category": "Bridge Aggregator",
     "listedAt": "2026-07-12",
-    "freshnessDays": 172,
+    "freshnessDays": 173,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://cherum.io/.well-known/security.txt",
@@ -1274,12 +1230,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "recent protocol (172d)"
+      "recent protocol (173d)"
     ],
     "fyi": null
   },
   {
-    "rank": 30,
+    "rank": 29,
     "score": 79,
     "name": "BlazePhoenix",
     "domain": "blazephoenix.xyz",
@@ -1326,7 +1282,7 @@
     }
   },
   {
-    "rank": 31,
+    "rank": 30,
     "score": 79,
     "name": "TRNCH",
     "domain": "trnch.fun",
@@ -1335,7 +1291,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2026-10-02",
-    "freshnessDays": 90,
+    "freshnessDays": 91,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://trnch.fun/.well-known/security.txt",
@@ -1360,21 +1316,21 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site bounty page",
-      "recent protocol (90d)"
+      "recent protocol (91d)"
     ],
     "fyi": null
   },
   {
-    "rank": 32,
+    "rank": 31,
     "score": 78,
     "name": "Bluefin Spot",
     "domain": "bluefin.io",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 5767189,
+    "tvlUsd": 5752237,
     "category": "Dexs",
     "listedAt": "2025-07-18",
-    "freshnessDays": 531,
+    "freshnessDays": 532,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://bluefin.io/.well-known/security.txt",
@@ -1406,13 +1362,13 @@
     "fyi": null
   },
   {
-    "rank": 33,
+    "rank": 32,
     "score": 77,
     "name": "Snuggle",
     "domain": "snuggle.fi",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 9761664,
+    "tvlUsd": 9773478,
     "category": "Liquidity Manager",
     "listedAt": "2026-02-14",
     "freshnessDays": 321,
@@ -1447,16 +1403,16 @@
     "fyi": null
   },
   {
-    "rank": 34,
+    "rank": 33,
     "score": 77,
     "name": "Fluxion Network",
     "domain": "app.fluxion.network",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 5733681,
+    "tvlUsd": 5748213,
     "category": "Dexs",
     "listedAt": "2026-01-03",
-    "freshnessDays": 362,
+    "freshnessDays": 363,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -1481,23 +1437,23 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "listed under 1y (362d)",
+      "listed under 1y (363d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 35,
+    "rank": 34,
     "score": 77,
     "name": "Hyperdrive HL Lending",
     "domain": "hyperdrive.fi",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 441175,
+    "tvlUsd": 443154,
     "category": "Lending",
     "listedAt": "2026-05-28",
-    "freshnessDays": 217,
+    "freshnessDays": 218,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -1519,23 +1475,23 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "listed under 1y (217d)",
+      "listed under 1y (218d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 36,
+    "rank": 35,
     "score": 77,
     "name": "RISE Bridge",
     "domain": "risechain.com",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 145527,
+    "tvlUsd": 142357,
     "category": "Bridge",
     "listedAt": "2026-04-21",
-    "freshnessDays": 254,
+    "freshnessDays": 255,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://risechain.com/.well-known/security.txt",
@@ -1567,22 +1523,22 @@
       "hybrid: direct channel + platform",
       "security.txt on own domain",
       "reward amounts found",
-      "listed under 1y (254d)",
+      "listed under 1y (255d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 37,
+    "rank": 36,
     "score": 77,
     "name": "Bonzo Vaults",
     "domain": "bonzo.finance",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 142150,
+    "tvlUsd": 140802,
     "category": "Liquidity Manager",
     "listedAt": "2026-05-25",
-    "freshnessDays": 220,
+    "freshnessDays": 221,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -1607,7 +1563,7 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "listed under 1y (220d)",
+      "listed under 1y (221d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
@@ -1620,13 +1576,13 @@
     }
   },
   {
-    "rank": 38,
+    "rank": 37,
     "score": 77,
     "name": "Gage",
     "domain": "gage.cash",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 1624,
+    "tvlUsd": 1606,
     "category": "Lending",
     "listedAt": "2026-09-10",
     "freshnessDays": 112,
@@ -1670,7 +1626,7 @@
     "fyi": null
   },
   {
-    "rank": 39,
+    "rank": 38,
     "score": 77,
     "name": "SukukFi",
     "domain": "sukuk.fi",
@@ -1713,16 +1669,16 @@
     "fyi": null
   },
   {
-    "rank": 40,
+    "rank": 39,
     "score": 77,
     "name": "What The Hook",
     "domain": "whatthehook.io",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 112061,
+    "tvlUsd": 109970,
     "category": "Liquidity Automation",
     "listedAt": "2026-08-19",
-    "freshnessDays": 134,
+    "freshnessDays": 135,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.whatthehook.io/.well-known/security.txt",
@@ -1748,22 +1704,22 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "recent protocol (134d)",
+      "recent protocol (135d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 41,
+    "rank": 40,
     "score": 77,
     "name": "Qualia",
     "domain": "kintsu.xyz",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 72413,
+    "tvlUsd": 72723,
     "category": "Risk Curators",
     "listedAt": "2026-10-14",
-    "freshnessDays": 78,
+    "freshnessDays": 79,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://kintsu.xyz/.well-known/security.txt",
@@ -1789,22 +1745,22 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "recent protocol (78d)",
+      "recent protocol (79d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 42,
+    "rank": 41,
     "score": 76,
     "name": "Euler V2",
     "domain": "euler.finance",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 167757401,
+    "tvlUsd": 168000930,
     "category": "Lending",
     "listedAt": "2024-08-26",
-    "freshnessDays": 857,
+    "freshnessDays": 858,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://euler.finance/.well-known/security.txt",
@@ -1838,7 +1794,7 @@
     "fyi": null
   },
   {
-    "rank": 43,
+    "rank": 42,
     "score": 76,
     "name": "Bitpanda",
     "domain": "bitpanda.com",
@@ -1847,7 +1803,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-12-29",
-    "freshnessDays": 2,
+    "freshnessDays": 3,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.bitpanda.com/.well-known/security.txt",
@@ -1876,21 +1832,21 @@
       "hybrid: direct channel + platform",
       "security.txt on own domain",
       "on-site bounty page",
-      "fresh protocol (2d)"
+      "fresh protocol (3d)"
     ],
     "fyi": null
   },
   {
-    "rank": 44,
+    "rank": 43,
     "score": 76,
     "name": "Hookr",
     "domain": "hookr.fun",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 15637,
+    "tvlUsd": 9388,
     "category": "Liquidity Automation",
     "listedAt": "2026-11-15",
-    "freshnessDays": 46,
+    "freshnessDays": 47,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://hookr.fun/.well-known/security.txt",
@@ -1913,12 +1869,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "fresh protocol (46d)"
+      "fresh protocol (47d)"
     ],
     "fyi": null
   },
   {
-    "rank": 45,
+    "rank": 44,
     "score": 76,
     "name": "otomate.fun",
     "domain": "otomate.fun",
@@ -1927,7 +1883,7 @@
     "tvlUsd": null,
     "category": "Launchpad",
     "listedAt": "2026-12-22",
-    "freshnessDays": 9,
+    "freshnessDays": 10,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.otomate.fun/.well-known/security.txt",
@@ -1951,18 +1907,18 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "fresh protocol (9d)"
+      "fresh protocol (10d)"
     ],
     "fyi": null
   },
   {
-    "rank": 46,
+    "rank": 45,
     "score": 75,
     "name": "Twyne",
     "domain": "twyne.xyz",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 9533814,
+    "tvlUsd": 9474321,
     "category": "Lending",
     "listedAt": "2026-02-11",
     "freshnessDays": 323,
@@ -1998,16 +1954,16 @@
     "fyi": null
   },
   {
-    "rank": 47,
+    "rank": 46,
     "score": 74,
     "name": "Gemini",
     "domain": "gemini.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 3297322396,
+    "tvlUsd": 3325610725,
     "category": "CEX",
     "listedAt": "2025-07-24",
-    "freshnessDays": 525,
+    "freshnessDays": 526,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.gemini.com/.well-known/security.txt",
@@ -2027,11 +1983,11 @@
     "amountSnippets": [
       "ected Funding Rate (APR)\\\"},\\\"bannerNashVillePromo\\\":{\\\"title\\\":\\\"Get $10 in \\\",\\\"subTitleP1\\\":\\\"Enter code \\\",\\\"subTitleP2\\\":\\\" and trade $100\\",
       "$10 in \\\",\\\"subTitleP1\\\":\\\"Enter code \\\",\\\"subTitleP2\\\":\\\" and trade $100\\\",\\\"termsApply\\\":\\\"Terms apply\\\",\\\"getStarted\\\":\\\"Get started\\\",\\\"dow",
+      "abel\\\":\\\"Grid view\\\",\\\"listViewAriaLabel\\\":\\\"List view\\\",\\\"common\\\":\\\"$3:props:messages:areas-of-availability:common\\\"},\\\"brave\\\":{\\\"metaTitle",
       "imer\\\":\\\"Issued by WebBank\\\",\\\"disclaimerItem1\\\":\\\"3% back on dining (up to $6,000 in annual spend, then 1%), 2% on groceries, 1% on other purchases.\\\",\\",
       "W} - {APY_HIGH}, C/A {CASH_ADVANCE}, Penalty {PENALTY}. Cash adv. fee $10 or 3% whichever is greater.\\\",\\\"disclaimerItem3\\\":\\\"Some exclusions ap",
       "PTO ON EVERY PURCHASE\\\",\\\"creditCardDisclaimer\\\":\\\"3% back on dining (up to $6,000 in annual spend, then 1%), 2% on groceries, 1% on other purchases\\\"},\\",
-      "\"Get in touch\\\",\\\"getMoreInfo\\\":\\\"Get more information\\\",\\\"common\\\":\\\"$3:props:messages:blog:common\\\"},\\\"common\\\":\\\"$3:props:messages:blog:com",
-      "ormation\\\",\\\"common\\\":\\\"$3:props:messages:blog:common\\\"},\\\"common\\\":\\\"$3:props:messages:blog:common\\\",\\\"converter\\\":{\\\"pageHeading\\\":\\\"Cryptoc",
+      "Get in touch\\\",\\\"getMoreInfo\\\":\\\"Get more information\\\"},\\\"common\\\":\\\"$3:props:messages:areas-of-availability:common\\\",\\\"converter\\\":{\\\"pageHe",
       "of the assets owed to them in kind. This represents a 237% recovery — $1 billion more in value — from when Genesis halted withdrawals.\\\",\\\"earn"
     ],
     "platformNames": [],
@@ -2046,13 +2002,13 @@
     "fyi": null
   },
   {
-    "rank": 48,
+    "rank": 47,
     "score": 74,
     "name": "TrustSwap",
     "domain": "trustswap.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 1723,
+    "tvlUsd": 1722,
     "category": "Token Locker",
     "listedAt": null,
     "freshnessDays": null,
@@ -2086,7 +2042,7 @@
     "fyi": null
   },
   {
-    "rank": 49,
+    "rank": 48,
     "score": 74,
     "name": "Ethereum Foundation",
     "domain": "ethereum.org",
@@ -2140,7 +2096,7 @@
     }
   },
   {
-    "rank": 50,
+    "rank": 49,
     "score": 74,
     "name": "Merkl",
     "domain": "app.merkl.xyz",
@@ -2149,7 +2105,7 @@
     "tvlUsd": null,
     "category": "Yield",
     "listedAt": "2023-05-15",
-    "freshnessDays": 1326,
+    "freshnessDays": 1327,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.merkl.xyz/.well-known/security.txt",
@@ -2170,8 +2126,12 @@
     "amountSnippets": [
       "hers who find and report vulnerabilities responsibly, with rewards of up to $100,000. This page describes the scope of the program, the severity levels, t",
       "verity levels Rewards depend on severity, impact, and report quality, up to $100,000 for critical vulnerabilities. Merkl assesses each report case by case,",
-      "Merkl through the [Bug Bounty Program](/bug-bounty), with rewards of up to $100,000. ## Incident response and responsible disclosure * **Dedicated channe",
-      "the [Bug Bounty Program](/bug-bounty) rewards responsible disclosure, up to $100,000 for critical vulnerabilities. * **Onchain circuit breaker**: the dispu"
+      "y levels\\\\n\\\\nRewards depend on severity, impact, and report quality, up to $100,000 for critical vulnerabilities. Merkl assesses each report case by case,",
+      "\"Severity\\\",\\\"Rewards depend on severity, impact, and report quality, up to $100,000 for critical vulnerabilities. Merkl assesses each report case by case,",
+      "Merkl through the [Bug Bounty Program](/bug-bounty), with rewards of up to $100,000.\\\\n\\\\n## Incident response and responsible disclosure\\\\n\\\\n* **Dedica",
+      "the [Bug Bounty Program](/bug-bounty) rewards responsible disclosure, up to $100,000 for critical vulnerabilities.\\\\n* **Onchain circuit breaker**: the dis",
+      ",\\\"Bug bounty: the Bug Bounty Program rewards responsible disclosure, up to $100,000 for critical vulnerabilities.\\\",\\\"Dedicated channel: report vulnerabil",
+      "ouraged to test Merkl through the Bug Bounty Program, with rewards of up to $100,000.\\\",\\\"Staged rollouts: changes to reward computation are validated aga"
     ],
     "platformNames": [],
     "platformUrls": [],
@@ -2190,7 +2150,7 @@
     }
   },
   {
-    "rank": 51,
+    "rank": 50,
     "score": 74,
     "name": "MetaMask Wallet",
     "domain": "metamask.com",
@@ -2237,7 +2197,7 @@
     "fyi": null
   },
   {
-    "rank": 52,
+    "rank": 51,
     "score": 74,
     "name": "LeoDex",
     "domain": "leodex.io",
@@ -2282,7 +2242,7 @@
     "fyi": null
   },
   {
-    "rank": 53,
+    "rank": 52,
     "score": 74,
     "name": "Imperial",
     "domain": "imperial.trade",
@@ -2325,16 +2285,16 @@
     "fyi": null
   },
   {
-    "rank": 54,
+    "rank": 53,
     "score": 74,
     "name": "Grvt Bridge",
     "domain": "grvt.io",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 41985641,
+    "tvlUsd": 41988116,
     "category": "Bridge",
     "listedAt": "2025-01-08",
-    "freshnessDays": 722,
+    "freshnessDays": 723,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://grvt.io/.well-known/security.txt",
@@ -2365,16 +2325,16 @@
     "fyi": null
   },
   {
-    "rank": 55,
+    "rank": 54,
     "score": 74,
     "name": "Curve Stellar",
     "domain": "stellar.curve.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 1499121,
+    "tvlUsd": 1498983,
     "category": "Dexs",
     "listedAt": "2026-11-25",
-    "freshnessDays": 36,
+    "freshnessDays": 37,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://stellar.curve.finance/.well-known/security.txt",
@@ -2393,7 +2353,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (36d)",
+      "fresh protocol (37d)",
       "mid-size TVL"
     ],
     "fyi": {
@@ -2405,7 +2365,7 @@
     }
   },
   {
-    "rank": 56,
+    "rank": 55,
     "score": 73,
     "name": "Jumper DEX Aggregator",
     "domain": "jumper.xyz",
@@ -2414,7 +2374,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -2443,12 +2403,12 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
   {
-    "rank": 57,
+    "rank": 56,
     "score": 73,
     "name": "BasedApp Perps",
     "domain": "app.based.one",
@@ -2457,7 +2417,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -2486,12 +2446,12 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
   {
-    "rank": 58,
+    "rank": 57,
     "score": 73,
     "name": "Relay",
     "domain": "docs.relay.link",
@@ -2500,7 +2460,7 @@
     "tvlUsd": null,
     "category": "Cross Chain Bridge",
     "listedAt": "2026-10-07",
-    "freshnessDays": 85,
+    "freshnessDays": 86,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -2532,18 +2492,18 @@
     "reasons": [
       "self-hosted channel",
       "reward amounts found",
-      "recent protocol (85d)"
+      "recent protocol (86d)"
     ],
     "fyi": null
   },
   {
-    "rank": 59,
+    "rank": 58,
     "score": 73,
     "name": "Rujira Staking",
     "domain": "rujira.network",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 3086256,
+    "tvlUsd": 3135171,
     "category": "Farm",
     "listedAt": "2026-08-11",
     "freshnessDays": 142,
@@ -2572,13 +2532,13 @@
     "fyi": null
   },
   {
-    "rank": 60,
+    "rank": 59,
     "score": 73,
     "name": "Theo Network thUSD",
     "domain": "app.theo.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 125666847,
+    "tvlUsd": 125657365,
     "category": "RWA",
     "listedAt": "2026-09-10",
     "freshnessDays": 113,
@@ -2607,16 +2567,16 @@
     "fyi": null
   },
   {
-    "rank": 61,
+    "rank": 60,
     "score": 73,
     "name": "Axis",
     "domain": "axis.to",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 40563228,
+    "tvlUsd": 40593436,
     "category": "Basis Trading",
     "listedAt": "2026-08-20",
-    "freshnessDays": 133,
+    "freshnessDays": 134,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://axis.to/.well-known/security.txt",
@@ -2635,23 +2595,23 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (133d)",
+      "recent protocol (134d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 62,
+    "rank": 61,
     "score": 73,
     "name": "Citrea Bridge",
     "domain": "citrea.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 4569770,
+    "tvlUsd": 4594451,
     "category": "Bridge",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://citrea.xyz/.well-known/security.txt",
@@ -2672,23 +2632,23 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (84d)",
+      "recent protocol (85d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 63,
+    "rank": 62,
     "score": 73,
     "name": "Surge Credit",
     "domain": "surge.credit",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 2383815,
+    "tvlUsd": 2410869,
     "category": "Lending",
     "listedAt": "2026-07-29",
-    "freshnessDays": 155,
+    "freshnessDays": 156,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.surge.credit/.well-known/security.txt",
@@ -2710,20 +2670,20 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (155d)",
+      "recent protocol (156d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 64,
+    "rank": 63,
     "score": 73,
     "name": "Umia",
     "domain": "umia.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 1462004,
+    "tvlUsd": 1461875,
     "category": "Launchpad",
     "listedAt": "2026-08-26",
     "freshnessDays": 127,
@@ -2754,13 +2714,13 @@
     "fyi": null
   },
   {
-    "rank": 65,
+    "rank": 64,
     "score": 73,
     "name": "SODAX",
     "domain": "sodax.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 688388,
+    "tvlUsd": 686000,
     "category": "Bridge",
     "listedAt": "2026-08-11",
     "freshnessDays": 142,
@@ -2789,16 +2749,16 @@
     "fyi": null
   },
   {
-    "rank": 66,
+    "rank": 65,
     "score": 73,
     "name": "HoodLock",
     "domain": "hoodlock.tech",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 284996,
+    "tvlUsd": 279685,
     "category": "Token Locker",
     "listedAt": "2026-09-29",
-    "freshnessDays": 93,
+    "freshnessDays": 94,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://hoodlock.tech/.well-known/security.txt",
@@ -2820,20 +2780,20 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (93d)",
+      "recent protocol (94d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 67,
+    "rank": 66,
     "score": 72,
     "name": "Beefy",
     "domain": "beefy.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 65953449,
+    "tvlUsd": 65658694,
     "category": "Yield Aggregator",
     "listedAt": null,
     "freshnessDays": null,
@@ -2865,13 +2825,13 @@
     "fyi": null
   },
   {
-    "rank": 68,
+    "rank": 67,
     "score": 72,
     "name": "Cetus CLMM",
     "domain": "cetus.zone",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 15312046,
+    "tvlUsd": 16575493,
     "category": "Dexs",
     "listedAt": "2025-10-15",
     "freshnessDays": 443,
@@ -2912,13 +2872,13 @@
     "fyi": null
   },
   {
-    "rank": 69,
+    "rank": 68,
     "score": 72,
     "name": "Harvest Finance",
     "domain": "harvest.finance",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 11842204,
+    "tvlUsd": 11829581,
     "category": "Yield Aggregator",
     "listedAt": null,
     "freshnessDays": null,
@@ -2936,7 +2896,7 @@
       "https://harvest.finance/security"
     ],
     "amountSnippets": [
-      "since 2020. See methodology for how data is collected and calculated. $10.0M tracked TVL · 91 active strategies · 5 network s Yield by Asset Ether"
+      "since 2020. See methodology for how data is collected and calculated. $9.8M tracked TVL · 90 active strategies · 5 network s Yield by Asset Ether"
     ],
     "platformNames": [],
     "platformUrls": [],
@@ -2950,16 +2910,16 @@
     "fyi": null
   },
   {
-    "rank": 70,
+    "rank": 69,
     "score": 72,
     "name": "Nexo",
     "domain": "nexo.com",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 8374716,
+    "tvlUsd": 8349279,
     "category": "CEX",
     "listedAt": "2023-01-14",
-    "freshnessDays": 1447,
+    "freshnessDays": 1448,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://nexo.com/.well-known/security.txt",
@@ -2978,13 +2938,13 @@
     ],
     "amountSnippets": [
       "rning interest and receiving cashback. Private Clients Accounts above $100,000 unlock access to bespoke assistance from a relationship manager. Loyal",
-      "ital assets and start earning interest. Browse all assets Bitcoin BTC $51,059.37 + 5.10% Ethereum ETH $1,646.07 + 4.50% NEXO Token NEXO $0.49888 + 0.6",
-      "terest. Browse all assets Bitcoin BTC $51,059.37 + 5.10% Ethereum ETH $1,646.07 + 4.50% NEXO Token NEXO $0.49888 + 0.67% Tether USDT $0.998718 - 0.02",
-      "BTC $51,059.37 + 5.10% Ethereum ETH $1,646.07 + 4.50% NEXO Token NEXO $0.49888 + 0.67% Tether USDT $0.998718 - 0.02% USD Coin USDC $0.999794 - 0% Po",
-      "um ETH $1,646.07 + 4.50% NEXO Token NEXO $0.49888 + 0.67% Tether USDT $0.998718 - 0.02% USD Coin USDC $0.999794 - 0% Polkadot DOT $0.541126 + 1.13% X",
-      "ken NEXO $0.49888 + 0.67% Tether USDT $0.998718 - 0.02% USD Coin USDC $0.999794 - 0% Polkadot DOT $0.541126 + 1.13% XRP XRP $0.756764 + 0.70% Solana",
-      "ther USDT $0.998718 - 0.02% USD Coin USDC $0.999794 - 0% Polkadot DOT $0.541126 + 1.13% XRP XRP $0.756764 + 0.70% Solana SOL $62.4299 + 3.89% EURC EU",
-      "% USD Coin USDC $0.999794 - 0% Polkadot DOT $0.541126 + 1.13% XRP XRP $0.756764 + 0.70% Solana SOL $62.4299 + 3.89% EURC EURC $1.0568 - 0.43% Driving"
+      "ital assets and start earning interest. Browse all assets Bitcoin BTC $49,356.23 - 3.66% Ethereum ETH $1,598.81 - 2.87% NEXO Token NEXO $0.502824 - 2.",
+      "terest. Browse all assets Bitcoin BTC $49,356.23 - 3.66% Ethereum ETH $1,598.81 - 2.87% NEXO Token NEXO $0.502824 - 2.15% Tether USDT $0.998698 - 0.0",
+      "BTC $49,356.23 - 3.66% Ethereum ETH $1,598.81 - 2.87% NEXO Token NEXO $0.502824 - 2.15% Tether USDT $0.998698 - 0.01% USD Coin USDC $0.999781 + 0% Po",
+      "m ETH $1,598.81 - 2.87% NEXO Token NEXO $0.502824 - 2.15% Tether USDT $0.998698 - 0.01% USD Coin USDC $0.999781 + 0% Polkadot DOT $0.531128 - 3.06% X",
+      "en NEXO $0.502824 - 2.15% Tether USDT $0.998698 - 0.01% USD Coin USDC $0.999781 + 0% Polkadot DOT $0.531128 - 3.06% XRP XRP $0.742116 - 3.19% Solana",
+      "ther USDT $0.998698 - 0.01% USD Coin USDC $0.999781 + 0% Polkadot DOT $0.531128 - 3.06% XRP XRP $0.742116 - 3.19% Solana SOL $60.1459 - 1.62% EURC EU",
+      "% USD Coin USDC $0.999781 + 0% Polkadot DOT $0.531128 - 3.06% XRP XRP $0.742116 - 3.19% Solana SOL $60.1459 - 1.62% EURC EURC $1.0514 - 0.53% Driving"
     ],
     "platformNames": [
       "intigriti"
@@ -3002,16 +2962,16 @@
     "fyi": null
   },
   {
-    "rank": 71,
+    "rank": 70,
     "score": 72,
     "name": "Hipo",
     "domain": "hipo.finance",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 6999354,
+    "tvlUsd": 7192084,
     "category": "Liquid Staking",
     "listedAt": "2023-10-31",
-    "freshnessDays": 1157,
+    "freshnessDays": 1158,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -3048,16 +3008,16 @@
     "fyi": null
   },
   {
-    "rank": 72,
+    "rank": 71,
     "score": 72,
     "name": "Radiant V2",
     "domain": "radiant.capital",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 395113,
+    "tvlUsd": 396273,
     "category": "Lending",
     "listedAt": "2023-03-21",
-    "freshnessDays": 1381,
+    "freshnessDays": 1382,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -3084,16 +3044,16 @@
     "fyi": null
   },
   {
-    "rank": 73,
+    "rank": 72,
     "score": 72,
     "name": "Ideamarket",
     "domain": "ideamarket.io",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 142545,
+    "tvlUsd": 142515,
     "category": "Derivatives",
     "listedAt": "2021-12-21",
-    "freshnessDays": 1836,
+    "freshnessDays": 1837,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -3106,14 +3066,8 @@
       "https://docs.ideamarket.io/roadmap/bounties"
     ],
     "amountSnippets": [
-      "lf.__next_f.push([1,\"8b:\\\"ScrollToTopButton\\\"\\n8c:I[88383,[\\\"6268\\\",\\\"$20\\\",\\\"9633\\\",\\\"$21\\\",\\\"5843\\\",\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\"",
-      "[1,\"8b:\\\"ScrollToTopButton\\\"\\n8c:I[88383,[\\\"6268\\\",\\\"$20\\\",\\\"9633\\\",\\\"$21\\\",\\\"5843\\\",\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\"",
-      "TopButton\\\"\\n8c:I[88383,[\\\"6268\\\",\\\"$20\\\",\\\"9633\\\",\\\"$21\\\",\\\"5843\\\",\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\",\\\"7248\\\",\\\"$26\\\"",
-      "[88383,[\\\"6268\\\",\\\"$20\\\",\\\"9633\\\",\\\"$21\\\",\\\"5843\\\",\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\",\\\"7248\\\",\\\"$26\\\",\\\"1809\\\",\\\"$27\\\"",
-      "\\\"$20\\\",\\\"9633\\\",\\\"$21\\\",\\\"5843\\\",\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\",\\\"7248\\\",\\\"$26\\\",\\\"1809\\\",\\\"$27\\\",\\\"2261\\\",\\\"$28\\\"",
-      "\\\"$21\\\",\\\"5843\\\",\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\",\\\"7248\\\",\\\"$26\\\",\\\"1809\\\",\\\"$27\\\",\\\"2261\\\",\\\"$28\\\",\\\"8617\\\",\\\"$29\\\"",
-      "\\\"$22\\\",\\\"8291\\\",\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\",\\\"7248\\\",\\\"$26\\\",\\\"1809\\\",\\\"$27\\\",\\\"2261\\\",\\\"$28\\\",\\\"8617\\\",\\\"$29\\\"],\\\"$8b\\\"]\\n8d:I[",
-      "\\\"$23\\\",\\\"9935\\\",\\\"$24\\\",\\\"2335\\\",\\\"$25\\\",\\\"7248\\\",\\\"$26\\\",\\\"1809\\\",\\\"$27\\\",\\\"2261\\\",\\\"$28\\\",\\\"8617\\\",\\\"$29\\\"],\\\"$8b\\\"]\\n8d:I[95434,[\\\"6268\\\",\\"
+      "aph gb-block max-w-3xl w-full gb-align-start\\\",\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"2080023c0d26408091417c2d8fd8b261\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\",
+      "\",\\\"$1\\\",\\\"2080023c0d26408091417c2d8fd8b261\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[\\\"Bounties are designed to let anyone crowdsou"
     ],
     "platformNames": [],
     "platformUrls": [],
@@ -3127,7 +3081,7 @@
     "fyi": null
   },
   {
-    "rank": 74,
+    "rank": 73,
     "score": 72,
     "name": "Enmonetic",
     "domain": "enmonetic.com",
@@ -3160,7 +3114,7 @@
     "fyi": null
   },
   {
-    "rank": 75,
+    "rank": 74,
     "score": 72,
     "name": "Lighter V1",
     "domain": "lighter.xyz",
@@ -3169,7 +3123,7 @@
     "tvlUsd": 66,
     "category": "Dexs",
     "listedAt": "2023-03-06",
-    "freshnessDays": 1396,
+    "freshnessDays": 1397,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://lighter.xyz/.well-known/security.txt",
@@ -3206,7 +3160,7 @@
     }
   },
   {
-    "rank": 76,
+    "rank": 75,
     "score": 72,
     "name": "Bankr",
     "domain": "bankr.bot",
@@ -3254,7 +3208,7 @@
     }
   },
   {
-    "rank": 77,
+    "rank": 76,
     "score": 72,
     "name": "Tangem Pay",
     "domain": "tangem.com",
@@ -3263,7 +3217,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-12-29",
-    "freshnessDays": 2,
+    "freshnessDays": 3,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -3284,18 +3238,18 @@
     "reasons": [
       "self-hosted channel",
       "on-site bounty page",
-      "fresh protocol (2d)"
+      "fresh protocol (3d)"
     ],
     "fyi": null
   },
   {
-    "rank": 78,
+    "rank": 77,
     "score": 71,
     "name": "Mezo Earn",
     "domain": "mezo.org",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 38937854,
+    "tvlUsd": 38412479,
     "category": "Governance Incentives",
     "listedAt": "2026-05-12",
     "freshnessDays": 234,
@@ -3329,13 +3283,13 @@
     "fyi": null
   },
   {
-    "rank": 79,
+    "rank": 78,
     "score": 71,
     "name": "Byte Exchange",
     "domain": "bexc.io",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 26798628,
+    "tvlUsd": 26818640,
     "category": "CEX",
     "listedAt": "2026-01-22",
     "freshnessDays": 343,
@@ -3377,16 +3331,16 @@
     }
   },
   {
-    "rank": 80,
+    "rank": 79,
     "score": 71,
     "name": "Omnipair",
     "domain": "omnipair.fi",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 57101,
+    "tvlUsd": 60522,
     "category": "Lending",
     "listedAt": "2026-03-24",
-    "freshnessDays": 282,
+    "freshnessDays": 283,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -3407,23 +3361,23 @@
     "reasons": [
       "self-hosted channel",
       "on-site bounty page",
-      "listed under 1y (282d)",
+      "listed under 1y (283d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 81,
+    "rank": 80,
     "score": 71,
     "name": "Conduit Bridge",
     "domain": "conduit.xyz",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 751826,
+    "tvlUsd": 762646,
     "category": "Bridge",
     "listedAt": "2026-02-26",
-    "freshnessDays": 308,
+    "freshnessDays": 309,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.conduit.xyz/.well-known/security.txt",
@@ -3448,22 +3402,22 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "listed under 1y (308d)",
+      "listed under 1y (309d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 82,
+    "rank": 81,
     "score": 71,
     "name": "Akashi",
     "domain": "akashi.finance",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 4129,
+    "tvlUsd": 4130,
     "category": "Yield",
     "listedAt": "2026-10-19",
-    "freshnessDays": 73,
+    "freshnessDays": 74,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://akashi.finance/.well-known/security.txt",
@@ -3488,12 +3442,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "recent protocol (73d)"
+      "recent protocol (74d)"
     ],
     "fyi": null
   },
   {
-    "rank": 83,
+    "rank": 82,
     "score": 71,
     "name": "GRIDer Perps",
     "domain": "app.grider.xyz",
@@ -3502,7 +3456,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://grider.xyz/.well-known/security.txt",
@@ -3526,12 +3480,12 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
   {
-    "rank": 84,
+    "rank": 83,
     "score": 71,
     "name": "Tradoor Perps Aggregator",
     "domain": "tradoor0.xyz",
@@ -3540,7 +3494,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://tradoor0.xyz/.well-known/security.txt",
@@ -3566,21 +3520,21 @@
       "self-hosted channel",
       "security.txt on own domain",
       "on-site disclosure page",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
   {
-    "rank": 85,
+    "rank": 84,
     "score": 70,
     "name": "TENET",
     "domain": "tenet.network",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 2828312084,
+    "tvlUsd": 2796118340,
     "category": "Bridge",
     "listedAt": "2025-03-13",
-    "freshnessDays": 658,
+    "freshnessDays": 659,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://tenet.network/.well-known/security.txt",
@@ -3627,16 +3581,16 @@
     }
   },
   {
-    "rank": 86,
+    "rank": 85,
     "score": 70,
     "name": "Veda",
     "domain": "veda.tech",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 1366159213,
+    "tvlUsd": 1362244965,
     "category": "Onchain Capital Allocator",
     "listedAt": "2025-02-20",
-    "freshnessDays": 679,
+    "freshnessDays": 680,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://veda.tech/.well-known/security.txt",
@@ -3670,7 +3624,7 @@
     "fyi": null
   },
   {
-    "rank": 87,
+    "rank": 86,
     "score": 70,
     "name": "Merkle Trade",
     "domain": "merkl.xyz",
@@ -3679,7 +3633,7 @@
     "tvlUsd": null,
     "category": "Derivatives",
     "listedAt": "2023-10-23",
-    "freshnessDays": 1165,
+    "freshnessDays": 1166,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://merkl.xyz/.well-known/security.txt",
@@ -3704,12 +3658,12 @@
     "amountSnippets": [
       "hers who find and report vulnerabilities responsibly, with rewards of up to $100,000. This page describes the scope of the program, the severity levels, t",
       "verity levels Rewards depend on severity, impact, and report quality, up to $100,000 for critical vulnerabilities. Merkl assesses each report case by case,",
-      "Merkl through the [Bug Bounty Program](/bug-bounty), with rewards of up to $100,000. ## Incident response and responsible disclosure * **Dedicated channe",
-      "the [Bug Bounty Program](/bug-bounty) rewards responsible disclosure, up to $100,000 for critical vulnerabilities. * **Onchain circuit breaker**: the dispu",
-      "n a contract, or funds sitting where they don&#x27;t need to be. With $1.8B+ in rewards streamed through 70,000+ campaigns since 2023, Merkl h",
-      "\" sign in two places. The exposure was capped at 280,000 COMP, around $80M at the time. The real problem was what came next: there was no mechan",
-      "d in the developer documentation . Proven at scale Merkl has streamed $1.8B+ in rewards across 60+ chains, through 70,000+ campaigns for 1,000",
-      "00+ campaigns for 1,000+ companies. The same infrastructure handled a $634M USDC airdrop for Stable and Hourglass, with $500M claimed within the"
+      "y levels\\\\n\\\\nRewards depend on severity, impact, and report quality, up to $100,000 for critical vulnerabilities. Merkl assesses each report case by case,",
+      "\"Severity\\\",\\\"Rewards depend on severity, impact, and report quality, up to $100,000 for critical vulnerabilities. Merkl assesses each report case by case,",
+      "Merkl through the [Bug Bounty Program](/bug-bounty), with rewards of up to $100,000.\\\\n\\\\n## Incident response and responsible disclosure\\\\n\\\\n* **Dedica",
+      "the [Bug Bounty Program](/bug-bounty) rewards responsible disclosure, up to $100,000 for critical vulnerabilities.\\\\n* **Onchain circuit breaker**: the dis",
+      ",\\\"Bug bounty: the Bug Bounty Program rewards responsible disclosure, up to $100,000 for critical vulnerabilities.\\\",\\\"Dedicated channel: report vulnerabil",
+      "ouraged to test Merkl through the Bug Bounty Program, with rewards of up to $100,000.\\\",\\\"Staged rollouts: changes to reward computation are validated aga"
     ],
     "platformNames": [
       "code4rena"
@@ -3733,16 +3687,16 @@
     }
   },
   {
-    "rank": 88,
+    "rank": 87,
     "score": 70,
     "name": "Yearn Finance",
     "domain": "yearn.fi",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 127967723,
+    "tvlUsd": 127396261,
     "category": "Yield Aggregator",
     "listedAt": "2025-05-29",
-    "freshnessDays": 581,
+    "freshnessDays": 582,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://yearn.fi/.well-known/security.txt",
@@ -3785,16 +3739,16 @@
     "fyi": null
   },
   {
-    "rank": 89,
+    "rank": 88,
     "score": 70,
     "name": "Frankencoin",
     "domain": "frankencoin.com",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 58743173,
+    "tvlUsd": 58707595,
     "category": "CDP",
     "listedAt": "2023-11-14",
-    "freshnessDays": 1143,
+    "freshnessDays": 1144,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://frankencoin.com/.well-known/security.txt",
@@ -3832,16 +3786,16 @@
     "fyi": null
   },
   {
-    "rank": 90,
+    "rank": 89,
     "score": 70,
     "name": "Volo LST",
     "domain": "volosui.com",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 12003301,
+    "tvlUsd": 12059789,
     "category": "Liquid Staking",
     "listedAt": "2023-10-29",
-    "freshnessDays": 1159,
+    "freshnessDays": 1160,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.volosui.com/.well-known/security.txt",
@@ -3874,16 +3828,16 @@
     "fyi": null
   },
   {
-    "rank": 91,
+    "rank": 90,
     "score": 69,
     "name": "Aero Slipstream",
     "domain": "aero.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 122944639,
+    "tvlUsd": 136951800,
     "category": "Dexs",
     "listedAt": "2026-10-20",
-    "freshnessDays": 72,
+    "freshnessDays": 73,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://aero.xyz/.well-known/security.txt",
@@ -3902,22 +3856,22 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (72d)",
+      "recent protocol (73d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 92,
+    "rank": 91,
     "score": 69,
     "name": "Definity Staked SOL",
     "domain": "definity.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 19268305,
+    "tvlUsd": 19686179,
     "category": "Liquid Staking",
     "listedAt": "2026-09-30",
-    "freshnessDays": 92,
+    "freshnessDays": 93,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://definity.finance/.well-known/security.txt",
@@ -3938,22 +3892,22 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (92d)",
+      "recent protocol (93d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 93,
+    "rank": 92,
     "score": 69,
     "name": "Soroswap AMM",
     "domain": "soroswap.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 426886,
+    "tvlUsd": 421442,
     "category": "Dexs",
     "listedAt": "2026-10-22",
-    "freshnessDays": 70,
+    "freshnessDays": 71,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://soroswap.finance/.well-known/security.txt",
@@ -3972,22 +3926,22 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (70d)",
+      "recent protocol (71d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 94,
+    "rank": 93,
     "score": 69,
     "name": "Loyal Earn",
     "domain": "askloyal.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 303123,
+    "tvlUsd": 301152,
     "category": "Yield Aggregator",
     "listedAt": "2026-08-20",
-    "freshnessDays": 133,
+    "freshnessDays": 134,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://askloyal.com/.well-known/security.txt",
@@ -4009,22 +3963,22 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (133d)",
+      "recent protocol (134d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 95,
+    "rank": 94,
     "score": 69,
     "name": "Genius.fun",
     "domain": "genius.fun",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 76893,
+    "tvlUsd": 75350,
     "category": "Launchpad",
     "listedAt": "2026-09-22",
-    "freshnessDays": 100,
+    "freshnessDays": 101,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://genius.fun/.well-known/security.txt",
@@ -4043,19 +3997,19 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (100d)",
+      "recent protocol (101d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 96,
+    "rank": 95,
     "score": 68,
     "name": "Project 0 Lending",
     "domain": "app.0.xyz",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 35016894,
+    "tvlUsd": 35254780,
     "category": "Lending",
     "listedAt": "2025-12-24",
     "freshnessDays": 373,
@@ -4088,13 +4042,13 @@
     "fyi": null
   },
   {
-    "rank": 97,
+    "rank": 96,
     "score": 68,
     "name": "Hydration DEX",
     "domain": "hydration.net",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 17212010,
+    "tvlUsd": 17253777,
     "category": "Dexs",
     "listedAt": "2025-06-05",
     "freshnessDays": 575,
@@ -4113,12 +4067,12 @@
       "https://hydration.net/"
     ],
     "amountSnippets": [
-      "nd protected by cutting-edge security. Launch the app Capital at work $41.8M $41.8M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $",
-      "ected by cutting-edge security. Launch the app Capital at work $41.8M $41.8M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M To",
-      "Launch the app Capital at work $41.8M $41.8M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated",
-      "h the app Capital at work $41.8M $41.8M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated 10.2M",
-      "$41.8M $41.8M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated 10.2M 10.2M Total HOLLAR Issue",
-      "M $41.8M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated 10.2M 10.2M Total HOLLAR Issued Supp"
+      "nd protected by cutting-edge security. Launch the app Capital at work $42.1M $42.1M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $",
+      "ected by cutting-edge security. Launch the app Capital at work $42.1M $42.1M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M To",
+      "Launch the app Capital at work $42.1M $42.1M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated",
+      "h the app Capital at work $42.1M $42.1M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated 10.2M",
+      "$42.1M $42.1M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated 10.2M 10.2M Total HOLLAR Issue",
+      "M $42.1M Total Capital Allocated $3.3M $3.3M Total Yield Earned $3.5M $3.5M Total Protocol Revenue Generated 10.2M 10.2M Total HOLLAR Issued Supp"
     ],
     "platformNames": [],
     "platformUrls": [],
@@ -4131,16 +4085,16 @@
     "fyi": null
   },
   {
-    "rank": 98,
+    "rank": 97,
     "score": 68,
     "name": "NBX",
     "domain": "nbx.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 4499753,
+    "tvlUsd": 4562379,
     "category": "CEX",
     "listedAt": "2022-11-25",
-    "freshnessDays": 1497,
+    "freshnessDays": 1498,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -4183,13 +4137,13 @@
     }
   },
   {
-    "rank": 99,
+    "rank": 98,
     "score": 68,
     "name": "Zircuit Bridge",
     "domain": "zircuit.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 3085440,
+    "tvlUsd": 3086442,
     "category": "Canonical Bridge",
     "listedAt": null,
     "freshnessDays": null,
@@ -4208,11 +4162,7 @@
       "found here . Rewards: For smart contract vulnerabilities: Critical - up to $100,000 USDC High - up to $50,000 USDC Medium - up to $10,000 USDC Low - up to",
       "smart contract vulnerabilities: Critical - up to $100,000 USDC High - up to $50,000 USDC Medium - up to $10,000 USDC Low - up to $5,000 USDC Rules: Do not",
       "es: Critical - up to $100,000 USDC High - up to $50,000 USDC Medium - up to $10,000 USDC Low - up to $5,000 USDC Rules: Do not engage in any activity that",
-      ",000 USDC High - up to $50,000 USDC Medium - up to $10,000 USDC Low - up to $5,000 USDC Rules: Do not engage in any activity that can harm Zircuit or its",
-      "aph gb-block max-w-3xl w-full gb-align-start\\\",\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"4MQikCUexQEU\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[",
-      ",\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"4MQikCUexQEU\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[\\\"We are committed to maintaining the highest",
-      "aph gb-block max-w-3xl w-full gb-align-start\\\",\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"uUOKGFtT1J3H\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[",
-      ",\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"uUOKGFtT1J3H\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[\\\"$\\\",\\\"strong\\\",\\\"mark\\\",{\\\"className\\\":\\\"fon"
+      ",000 USDC High - up to $50,000 USDC Medium - up to $10,000 USDC Low - up to $5,000 USDC Rules: Do not engage in any activity that can harm Zircuit or its"
     ],
     "platformNames": [],
     "platformUrls": [],
@@ -4231,7 +4181,7 @@
     }
   },
   {
-    "rank": 100,
+    "rank": 99,
     "score": 68,
     "name": "Starswap Starcoin",
     "domain": "starswap.xyz",
@@ -4240,7 +4190,7 @@
     "tvlUsd": 448918,
     "category": "Dexs",
     "listedAt": "2022-08-23",
-    "freshnessDays": 1591,
+    "freshnessDays": 1592,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -4269,16 +4219,16 @@
     "fyi": null
   },
   {
-    "rank": 101,
+    "rank": 100,
     "score": 68,
     "name": "TAC Cross Chain Layer",
     "domain": "tac.build",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 280215,
+    "tvlUsd": 289410,
     "category": "Bridge",
     "listedAt": "2025-08-28",
-    "freshnessDays": 490,
+    "freshnessDays": 491,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -4316,16 +4266,16 @@
     "fyi": null
   },
   {
-    "rank": 102,
+    "rank": 101,
     "score": 68,
     "name": "Citadel Vaults",
     "domain": "common.fund",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 55624,
+    "tvlUsd": 54269,
     "category": "Yield",
     "listedAt": "2025-04-28",
-    "freshnessDays": 612,
+    "freshnessDays": 613,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -4355,16 +4305,16 @@
     "fyi": null
   },
   {
-    "rank": 103,
+    "rank": 102,
     "score": 68,
     "name": "SwissBorg",
     "domain": "swissborg.com",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 544556005,
+    "tvlUsd": 546449009,
     "category": "CEX",
     "listedAt": "2022-11-18",
-    "freshnessDays": 1504,
+    "freshnessDays": 1505,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://swissborg.com/.well-known/security.txt",
@@ -4401,7 +4351,7 @@
     }
   },
   {
-    "rank": 104,
+    "rank": 103,
     "score": 68,
     "name": "ORIO",
     "domain": "orio.io",
@@ -4436,7 +4386,7 @@
     "fyi": null
   },
   {
-    "rank": 105,
+    "rank": 104,
     "score": 68,
     "name": "IoTeX",
     "domain": "iotex.io",
@@ -4470,7 +4420,7 @@
     "fyi": null
   },
   {
-    "rank": 106,
+    "rank": 105,
     "score": 68,
     "name": "Senpi Perps",
     "domain": "senpi.ai",
@@ -4507,48 +4457,7 @@
     "fyi": null
   },
   {
-    "rank": 107,
-    "score": 68,
-    "name": "TxFlow Perps",
-    "domain": "app.txflow.com",
-    "classification": "self",
-    "paySignal": "bounty-page",
-    "tvlUsd": null,
-    "category": "Derivatives",
-    "listedAt": null,
-    "freshnessDays": null,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://app.txflow.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:security@txflow.com"
-    ],
-    "emails": [
-      "security@txflow.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://docs.txflow.com/bug-bounty-program/bug-bounty-program"
-    ],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "TxFlow_L1",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "on-site bounty page"
-    ],
-    "fyi": {
-      "slug": "txflow-com",
-      "rewardMaxUsd": 150000,
-      "officialUrl": "https://docs.txflow.com/bug-bounty-program/bug-bounty-program",
-      "launched": null,
-      "kind": "bounty"
-    }
-  },
-  {
-    "rank": 108,
+    "rank": 106,
     "score": 68,
     "name": "Ophis",
     "domain": "ophis.fi",
@@ -4584,7 +4493,7 @@
     "fyi": null
   },
   {
-    "rank": 109,
+    "rank": 107,
     "score": 68,
     "name": "DashsWallet Lending",
     "domain": "dashswallet.com",
@@ -4617,7 +4526,7 @@
     "fyi": null
   },
   {
-    "rank": 110,
+    "rank": 108,
     "score": 68,
     "name": "MyLiquidBot",
     "domain": "myliquidbot.com",
@@ -4626,7 +4535,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-11-02",
-    "freshnessDays": 59,
+    "freshnessDays": 60,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://myliquidbot.com/.well-known/security.txt",
@@ -4645,12 +4554,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (59d)"
+      "fresh protocol (60d)"
     ],
     "fyi": null
   },
   {
-    "rank": 111,
+    "rank": 109,
     "score": 68,
     "name": "Oobit Card",
     "domain": "oobit.com",
@@ -4659,7 +4568,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-11-14",
-    "freshnessDays": 47,
+    "freshnessDays": 48,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://oobit.com/.well-known/security.txt",
@@ -4678,12 +4587,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (47d)"
+      "fresh protocol (48d)"
     ],
     "fyi": null
   },
   {
-    "rank": 112,
+    "rank": 110,
     "score": 68,
     "name": "Send Card",
     "domain": "send.app",
@@ -4692,7 +4601,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-11-14",
-    "freshnessDays": 47,
+    "freshnessDays": 48,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://send.app/.well-known/security.txt",
@@ -4713,7 +4622,73 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (47d)"
+      "fresh protocol (48d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 111,
+    "score": 68,
+    "name": "True Markets Perps",
+    "domain": "truemarkets.co",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Interface",
+    "listedAt": "2026-11-20",
+    "freshnessDays": 42,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://truemarkets.co/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@truex.co"
+    ],
+    "emails": [
+      "security@truex.co"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "truemarketsco",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "fresh protocol (42d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 112,
+    "score": 68,
+    "name": "LiLLyTrade",
+    "domain": "lillytrade.xyz",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Interface",
+    "listedAt": "2026-11-23",
+    "freshnessDays": 39,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://lillytrade.xyz/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:support@lillytrade.xyz"
+    ],
+    "emails": [
+      "support@lillytrade.xyz"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "LIQDLilly",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "fresh protocol (39d)"
     ],
     "fyi": null
   },
@@ -4727,7 +4702,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-11-14",
-    "freshnessDays": 47,
+    "freshnessDays": 48,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://dogpay.com/.well-known/security.txt",
@@ -4750,78 +4725,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (47d)"
+      "fresh protocol (48d)"
     ],
     "fyi": null
   },
   {
     "rank": 114,
-    "score": 68,
-    "name": "True Markets Perps",
-    "domain": "truemarkets.co",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Interface",
-    "listedAt": "2026-11-20",
-    "freshnessDays": 41,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://truemarkets.co/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:security@truex.co"
-    ],
-    "emails": [
-      "security@truex.co"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "truemarketsco",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "fresh protocol (41d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 115,
-    "score": 68,
-    "name": "LiLLyTrade",
-    "domain": "lillytrade.xyz",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Interface",
-    "listedAt": "2026-11-23",
-    "freshnessDays": 38,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://lillytrade.xyz/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:support@lillytrade.xyz"
-    ],
-    "emails": [
-      "support@lillytrade.xyz"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "LIQDLilly",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "fresh protocol (38d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 116,
     "score": 68,
     "name": "Rambo",
     "domain": "rambo.markets",
@@ -4830,7 +4739,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-12-09",
-    "freshnessDays": 22,
+    "freshnessDays": 23,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://rambo.markets/.well-known/security.txt",
@@ -4849,12 +4758,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (22d)"
+      "fresh protocol (23d)"
     ],
     "fyi": null
   },
   {
-    "rank": 117,
+    "rank": 115,
     "score": 68,
     "name": "SolCard",
     "domain": "solcard.com",
@@ -4863,7 +4772,7 @@
     "tvlUsd": null,
     "category": "Crypto Card Issuer",
     "listedAt": "2026-12-21",
-    "freshnessDays": 10,
+    "freshnessDays": 11,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.solcard.com/.well-known/security.txt",
@@ -4884,12 +4793,45 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (10d)"
+      "fresh protocol (11d)"
     ],
     "fyi": null
   },
   {
-    "rank": 118,
+    "rank": 116,
+    "score": 68,
+    "name": "Airtm",
+    "domain": "airtm.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Crypto Card Issuer",
+    "listedAt": "2026-12-29",
+    "freshnessDays": 3,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.airtm.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:orlando@150porciento.com"
+    ],
+    "emails": [
+      "orlando@150porciento.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": null,
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "fresh protocol (3d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 117,
     "score": 68,
     "name": "Streamex",
     "domain": "streamex.com",
@@ -4898,7 +4840,7 @@
     "tvlUsd": null,
     "category": "RWA",
     "listedAt": "2026-12-23",
-    "freshnessDays": 8,
+    "freshnessDays": 9,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.streamex.com/.well-known/security.txt",
@@ -4918,45 +4860,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "fresh protocol (8d)"
+      "fresh protocol (9d)"
     ],
     "fyi": null
   },
   {
-    "rank": 119,
-    "score": 68,
-    "name": "Airtm",
-    "domain": "airtm.com",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Crypto Card Issuer",
-    "listedAt": "2026-12-29",
-    "freshnessDays": 2,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://www.airtm.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:orlando@150porciento.com"
-    ],
-    "emails": [
-      "orlando@150porciento.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": null,
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "fresh protocol (2d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 120,
+    "rank": 118,
     "score": 68,
     "name": "Carbium Aggregator",
     "domain": "carbium.sh",
@@ -4991,7 +4900,7 @@
     "fyi": null
   },
   {
-    "rank": 121,
+    "rank": 119,
     "score": 68,
     "name": "ApexL4",
     "domain": "apexl4.trade",
@@ -5028,16 +4937,59 @@
     "fyi": null
   },
   {
-    "rank": 122,
+    "rank": 120,
+    "score": 67,
+    "name": "TxFlow Bridge",
+    "domain": "txflow.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": 47111446,
+    "category": "Bridge",
+    "listedAt": "2026-04-21",
+    "freshnessDays": 255,
+    "audits": 2,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://txflow.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@txflow.com"
+    ],
+    "emails": [
+      "security@txflow.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://docs.txflow.com/bug-bounty-program/bug-bounty-program"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "TxFlow_L1",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "listed under 1y (255d)",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": {
+      "slug": "txflow-com",
+      "rewardMaxUsd": 150000,
+      "officialUrl": "https://docs.txflow.com/bug-bounty-program/bug-bounty-program",
+      "launched": null,
+      "kind": "bounty"
+    }
+  },
+  {
+    "rank": 121,
     "score": 67,
     "name": "DeFindex",
     "domain": "defindex.io",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 17704629,
+    "tvlUsd": 17721685,
     "category": "Yield Aggregator",
     "listedAt": "2026-02-11",
-    "freshnessDays": 323,
+    "freshnessDays": 324,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.defindex.io/.well-known/security.txt",
@@ -5056,23 +5008,23 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (323d)",
+      "listed under 1y (324d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 123,
+    "rank": 122,
     "score": 67,
     "name": "Liquidium Cross-Chain",
     "domain": "liquidium.fi",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 3664623,
+    "tvlUsd": 3702023,
     "category": "Lending",
     "listedAt": "2026-02-28",
-    "freshnessDays": 306,
+    "freshnessDays": 307,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://liquidium.fi/.well-known/security.txt",
@@ -5091,23 +5043,23 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (306d)",
+      "listed under 1y (307d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 124,
+    "rank": 123,
     "score": 67,
     "name": "EZManager",
     "domain": "ezmanager.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 238189,
+    "tvlUsd": 237582,
     "category": "Liquidity Manager",
     "listedAt": "2026-03-05",
-    "freshnessDays": 301,
+    "freshnessDays": 302,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://ezmanager.finance/.well-known/security.txt",
@@ -5126,14 +5078,14 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (301d)",
+      "listed under 1y (302d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 125,
+    "rank": 124,
     "score": 67,
     "name": "Kinetiq kmHYPE",
     "domain": "markets.xyz",
@@ -5142,7 +5094,7 @@
     "tvlUsd": null,
     "category": "Liquid Staking",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://markets.xyz/.well-known/security.txt",
@@ -5167,22 +5119,22 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (84d)",
+      "recent protocol (85d)",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 126,
+    "rank": 125,
     "score": 67,
     "name": "Kinetiq kHYPE",
     "domain": "kinetiq.xyz",
     "classification": "hybrid",
     "paySignal": "disclosure-page",
-    "tvlUsd": 583311706,
+    "tvlUsd": 589123690,
     "category": "Liquid Staking",
     "listedAt": "2026-09-15",
-    "freshnessDays": 107,
+    "freshnessDays": 108,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://kinetiq.xyz/.well-known/security.txt",
@@ -5211,19 +5163,19 @@
       "hybrid: direct channel + platform",
       "security.txt on own domain",
       "on-site disclosure page",
-      "recent protocol (107d)",
+      "recent protocol (108d)",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 127,
+    "rank": 126,
     "score": 66,
     "name": "Auctus",
     "domain": "auctus.org",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 12479,
+    "tvlUsd": 12387,
     "category": "Options",
     "listedAt": null,
     "freshnessDays": null,
@@ -5259,7 +5211,7 @@
     "fyi": null
   },
   {
-    "rank": 128,
+    "rank": 127,
     "score": 66,
     "name": "XCarnival",
     "domain": "xcarnival.fi",
@@ -5268,7 +5220,7 @@
     "tvlUsd": null,
     "category": "NFT Lending",
     "listedAt": "2022-08-17",
-    "freshnessDays": 1597,
+    "freshnessDays": 1598,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5298,13 +5250,13 @@
     "fyi": null
   },
   {
-    "rank": 129,
+    "rank": 128,
     "score": 66,
     "name": "Marinade Liquid Staking",
     "domain": "marinade.finance",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 128421833,
+    "tvlUsd": 130998331,
     "category": "Liquid Staking",
     "listedAt": null,
     "freshnessDays": null,
@@ -5332,13 +5284,13 @@
     "fyi": null
   },
   {
-    "rank": 130,
+    "rank": 129,
     "score": 66,
     "name": "Stake DAO Yield",
     "domain": "stakedao.org",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 88575809,
+    "tvlUsd": 88448141,
     "category": "Yield",
     "listedAt": null,
     "freshnessDays": null,
@@ -5372,16 +5324,16 @@
     }
   },
   {
-    "rank": 131,
+    "rank": 130,
     "score": 66,
     "name": "Team Finance",
     "domain": "team.finance",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 40999104,
+    "tvlUsd": 39921142,
     "category": "Token Locker",
     "listedAt": "2022-06-29",
-    "freshnessDays": 1646,
+    "freshnessDays": 1647,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5406,16 +5358,16 @@
     "fyi": null
   },
   {
-    "rank": 132,
+    "rank": 131,
     "score": 66,
     "name": "Sommelier",
     "domain": "somm.finance",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 762852,
+    "tvlUsd": 766054,
     "category": "Onchain Capital Allocator",
     "listedAt": "2022-09-30",
-    "freshnessDays": 1553,
+    "freshnessDays": 1554,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5441,16 +5393,16 @@
     "fyi": null
   },
   {
-    "rank": 133,
+    "rank": 132,
     "score": 66,
     "name": "BIM Yield",
     "domain": "exchange.bim.finance",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 201988,
+    "tvlUsd": 202005,
     "category": "Yield Aggregator",
     "listedAt": "2025-07-07",
-    "freshnessDays": 542,
+    "freshnessDays": 543,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5479,16 +5431,16 @@
     "fyi": null
   },
   {
-    "rank": 134,
+    "rank": 133,
     "score": 66,
     "name": "Infrared Finance",
     "domain": "infrared.finance",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 6697330,
+    "tvlUsd": 6876215,
     "category": "Liquid Staking",
     "listedAt": "2025-02-13",
-    "freshnessDays": 686,
+    "freshnessDays": 687,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://infrared.finance/.well-known/security.txt",
@@ -5518,16 +5470,16 @@
     "fyi": null
   },
   {
-    "rank": 135,
+    "rank": 134,
     "score": 66,
     "name": "SomniaX Perps",
     "domain": "somniax.io",
     "classification": "hybrid",
     "paySignal": "disclosure-page",
-    "tvlUsd": 2176434,
+    "tvlUsd": 2181605,
     "category": "Derivatives",
     "listedAt": "2026-11-17",
-    "freshnessDays": 44,
+    "freshnessDays": 45,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5550,23 +5502,23 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "on-site disclosure page",
-      "fresh protocol (44d)",
+      "fresh protocol (45d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
     "fyi": null
   },
   {
-    "rank": 136,
+    "rank": 135,
     "score": 65,
     "name": "Crystal DEX",
     "domain": "crystal.exchange",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 5616,
+    "tvlUsd": 5826,
     "category": "Dexs",
     "listedAt": "2026-10-06",
-    "freshnessDays": 86,
+    "freshnessDays": 87,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5596,12 +5548,12 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "reward amounts found",
-      "recent protocol (86d)"
+      "recent protocol (87d)"
     ],
     "fyi": null
   },
   {
-    "rank": 137,
+    "rank": 136,
     "score": 65,
     "name": "WStaking",
     "domain": "wstaking.net",
@@ -5638,16 +5590,16 @@
     "fyi": null
   },
   {
-    "rank": 138,
+    "rank": 137,
     "score": 64,
     "name": "Lombard LBTC",
     "domain": "lombard.finance",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 168466494,
+    "tvlUsd": 163520036,
     "category": "Restaked BTC",
     "listedAt": "2025-11-08",
-    "freshnessDays": 418,
+    "freshnessDays": 419,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5689,13 +5641,13 @@
     "fyi": null
   },
   {
-    "rank": 139,
+    "rank": 138,
     "score": 64,
     "name": "Stacks Staking",
     "domain": "stacks.co",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 89545257,
+    "tvlUsd": 91016867,
     "category": "Chain",
     "listedAt": null,
     "freshnessDays": null,
@@ -5732,13 +5684,13 @@
     "fyi": null
   },
   {
-    "rank": 140,
+    "rank": 139,
     "score": 64,
     "name": "Nexus Mutual Insurance",
     "domain": "nexusmutual.io",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 70880804,
+    "tvlUsd": 71818089,
     "category": "Insurance",
     "listedAt": null,
     "freshnessDays": null,
@@ -5778,54 +5730,13 @@
     "fyi": null
   },
   {
-    "rank": 141,
-    "score": 64,
-    "name": "USD AI",
-    "domain": "usd.ai",
-    "classification": "hybrid",
-    "paySignal": "amounts",
-    "tvlUsd": 67995952,
-    "category": "RWA",
-    "listedAt": "2025-05-19",
-    "freshnessDays": 591,
-    "audits": 2,
-    "hasSecurityTxt": false,
-    "securityTxtUrl": null,
-    "securityTxtContacts": [],
-    "emails": [],
-    "contactLinks": [
-      "https://t.me/usdaiofficial"
-    ],
-    "evidenceUrls": [
-      "https://usd.ai/bug-bounty",
-      "https://usd.ai/security"
-    ],
-    "amountSnippets": [
-      "enderings are illustrative and may differ from the actual products. © 2026 USD.AI. All Rights reserved"
-    ],
-    "platformNames": [
-      "cantina"
-    ],
-    "platformUrls": [
-      "https://cantina.xyz/bounties/32e64f2e-5f01-4a0b-bbe3-76f32c17b99f"
-    ],
-    "twitter": "USDai_Official",
-    "reasons": [
-      "hybrid: direct channel + platform",
-      "reward amounts found",
-      "mid-size TVL",
-      "2 audit(s)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 142,
+    "rank": 140,
     "score": 64,
     "name": "Benqi Lending",
     "domain": "benqi.fi",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 66673994,
+    "tvlUsd": 67024127,
     "category": "Lending",
     "listedAt": null,
     "freshnessDays": null,
@@ -5868,13 +5779,54 @@
     "fyi": null
   },
   {
-    "rank": 143,
+    "rank": 141,
+    "score": 64,
+    "name": "USD AI",
+    "domain": "usd.ai",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 66151695,
+    "category": "RWA",
+    "listedAt": "2025-05-19",
+    "freshnessDays": 592,
+    "audits": 2,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [],
+    "contactLinks": [
+      "https://t.me/usdaiofficial"
+    ],
+    "evidenceUrls": [
+      "https://usd.ai/bug-bounty",
+      "https://usd.ai/security"
+    ],
+    "amountSnippets": [
+      "enderings are illustrative and may differ from the actual products. © 2026 USD.AI. All Rights reserved"
+    ],
+    "platformNames": [
+      "cantina"
+    ],
+    "platformUrls": [
+      "https://cantina.xyz/bounties/32e64f2e-5f01-4a0b-bbe3-76f32c17b99f"
+    ],
+    "twitter": "USDai_Official",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "reward amounts found",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 142,
     "score": 64,
     "name": "YieldNest",
     "domain": "yieldnest.finance",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 19045580,
+    "tvlUsd": 19021927,
     "category": "Onchain Capital Allocator",
     "listedAt": "2024-05-15",
     "freshnessDays": 961,
@@ -5912,16 +5864,16 @@
     "fyi": null
   },
   {
-    "rank": 144,
+    "rank": 143,
     "score": 64,
     "name": "Inverse Finance FiRM",
     "domain": "inverse.finance",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 13493093,
+    "tvlUsd": 13575283,
     "category": "CDP",
     "listedAt": "2023-01-13",
-    "freshnessDays": 1448,
+    "freshnessDays": 1449,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -5970,13 +5922,13 @@
     }
   },
   {
-    "rank": 145,
+    "rank": 144,
     "score": 64,
     "name": "MoneyOnChain",
     "domain": "moneyonchain.com",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 12851908,
+    "tvlUsd": 12829696,
     "category": "Dual-Token Stablecoin",
     "listedAt": null,
     "freshnessDays": null,
@@ -6011,16 +5963,16 @@
     "fyi": null
   },
   {
-    "rank": 146,
+    "rank": 145,
     "score": 64,
     "name": "Aurigami",
     "domain": "aurigami.finance",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 488411,
+    "tvlUsd": 493411,
     "category": "Lending",
     "listedAt": "2022-03-01",
-    "freshnessDays": 1766,
+    "freshnessDays": 1767,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -6054,16 +6006,60 @@
     "fyi": null
   },
   {
+    "rank": 146,
+    "score": 64,
+    "name": "Ante Finance",
+    "domain": "ante.finance",
+    "classification": "hybrid",
+    "paySignal": "amounts",
+    "tvlUsd": 335541,
+    "category": "Insurance",
+    "listedAt": null,
+    "freshnessDays": null,
+    "audits": 2,
+    "hasSecurityTxt": false,
+    "securityTxtUrl": null,
+    "securityTxtContacts": [],
+    "emails": [
+      "security@ante.finance"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://docs.ante.finance/ante/v05/about/security"
+    ],
+    "amountSnippets": [
+      "aph gb-block max-w-3xl w-full gb-align-start\\\",\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"d65d566d9d4a4ba19aa5fb89c946b361\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\",
+      "\",\\\"$1\\\",\\\"d65d566d9d4a4ba19aa5fb89c946b361\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[\\\"We believe it is really important for the wo",
+      "e protocol is our top priority by far. Our \\\"]}]]}],\\\"$L9a\\\",[\\\"$\\\",\\\"$1\\\",\\\"9ba10d6bbd7b4f0f827659515a011708\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\",
+      "\",\\\"$1\\\",\\\"9ba10d6bbd7b4f0f827659515a011708\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$1\\\",\\\"0\\\",{\\\"children\\\":[\\\" is publicly verifiable, has undergone multi"
+    ],
+    "platformNames": [
+      "immunefi"
+    ],
+    "platformUrls": [
+      "https://www.immunefi.com/bounty/antefinance",
+      "https://immunefi.com/bounty/antefinance/"
+    ],
+    "twitter": "AnteFinance",
+    "reasons": [
+      "hybrid: direct channel + platform",
+      "reward amounts found",
+      "mid-size TVL",
+      "2 audit(s)"
+    ],
+    "fyi": null
+  },
+  {
     "rank": 147,
     "score": 64,
     "name": "Dexlyn Labs",
     "domain": "dexlyn.com",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 14680,
+    "tvlUsd": 14530,
     "category": "Dexs",
     "listedAt": "2025-04-03",
-    "freshnessDays": 637,
+    "freshnessDays": 638,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.dexlyn.com/.well-known/security.txt",
@@ -6108,7 +6104,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-12-18",
-    "freshnessDays": 13,
+    "freshnessDays": 14,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -6127,7 +6123,7 @@
     "reasons": [
       "self-hosted channel",
       "on-site disclosure page",
-      "fresh protocol (13d)"
+      "fresh protocol (14d)"
     ],
     "fyi": null
   },
@@ -6175,10 +6171,10 @@
     "domain": "altofoundation.org",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 12497,
+    "tvlUsd": 12475,
     "category": "CDP",
     "listedAt": "2026-04-06",
-    "freshnessDays": 269,
+    "freshnessDays": 270,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -6210,7 +6206,7 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "reward amounts found",
-      "listed under 1y (269d)",
+      "listed under 1y (270d)",
       "2 audit(s)"
     ],
     "fyi": null
@@ -6222,10 +6218,10 @@
     "domain": "osl.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 130532585,
+    "tvlUsd": 131762586,
     "category": "CEX",
     "listedAt": "2026-01-13",
-    "freshnessDays": 352,
+    "freshnessDays": 353,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.osl.com/security.txt",
@@ -6244,7 +6240,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (352d)",
+      "listed under 1y (353d)",
       "mid-size TVL"
     ],
     "fyi": null
@@ -6256,10 +6252,10 @@
     "domain": "rise.trade",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 18766674,
+    "tvlUsd": 18879205,
     "category": "Derivatives",
     "listedAt": "2026-05-06",
-    "freshnessDays": 239,
+    "freshnessDays": 240,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.rise.trade/.well-known/security.txt",
@@ -6280,7 +6276,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (239d)",
+      "listed under 1y (240d)",
       "mid-size TVL"
     ],
     "fyi": {
@@ -6298,7 +6294,7 @@
     "domain": "arkonix.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 132508,
+    "tvlUsd": 132500,
     "category": "Onchain Capital Allocator",
     "listedAt": "2026-05-16",
     "freshnessDays": 230,
@@ -6333,7 +6329,7 @@
     "domain": "swap.rayls.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 4945,
+    "tvlUsd": 4883,
     "category": "Dexs",
     "listedAt": "2026-10-01",
     "freshnessDays": 92,
@@ -6366,7 +6362,7 @@
     "domain": "taifoon.io",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 595,
+    "tvlUsd": 571,
     "category": "Bridge",
     "listedAt": "2026-10-08",
     "freshnessDays": 85,
@@ -6401,7 +6397,7 @@
     "domain": "notch.fund",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 286,
+    "tvlUsd": 275,
     "category": "Launchpad",
     "listedAt": "2026-07-12",
     "freshnessDays": 173,
@@ -6437,7 +6433,7 @@
     "tvlUsd": 89,
     "category": "Yield",
     "listedAt": "2026-08-07",
-    "freshnessDays": 146,
+    "freshnessDays": 147,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://dyield.io/.well-known/security.txt",
@@ -6456,7 +6452,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (146d)"
+      "recent protocol (147d)"
     ],
     "fyi": null
   },
@@ -6577,7 +6573,7 @@
     "tvlUsd": null,
     "category": "Trading App",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://fomo.family/.well-known/security.txt",
@@ -6596,7 +6592,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
@@ -6610,7 +6606,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.onekey.so/.well-known/security.txt",
@@ -6629,7 +6625,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
@@ -6643,7 +6639,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2026-10-04",
-    "freshnessDays": 88,
+    "freshnessDays": 89,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.lilswap.xyz/.well-known/security.txt",
@@ -6662,7 +6658,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (88d)"
+      "recent protocol (89d)"
     ],
     "fyi": null
   },
@@ -6676,7 +6672,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.legend.trade/.well-known/security.txt",
@@ -6695,7 +6691,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
     ],
     "fyi": null
   },
@@ -6709,7 +6705,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-03",
-    "freshnessDays": 89,
+    "freshnessDays": 90,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://cro.trade/.well-known/security.txt",
@@ -6730,183 +6726,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (89d)"
+      "recent protocol (90d)"
     ],
     "fyi": null
   },
   {
     "rank": 166,
-    "score": 63,
-    "name": "BaseStonk",
-    "domain": "basestonk.io",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Launchpad",
-    "listedAt": "2026-09-11",
-    "freshnessDays": 111,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://basestonk.io/.well-known/security.txt",
-    "securityTxtContacts": [
-      "https://basestonk.io/"
-    ],
-    "emails": [],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://basestonk.io/"
-    ],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "BaseStonk",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "recent protocol (111d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 167,
-    "score": 63,
-    "name": "WatchCrypto",
-    "domain": "watchcrypto.io",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Interface",
-    "listedAt": "2026-09-23",
-    "freshnessDays": 99,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://watchcrypto.io/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:info@watchcrypto.io"
-    ],
-    "emails": [
-      "info@watchcrypto.io"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://watchcrypto.io/security"
-    ],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "watchcryptoio",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "recent protocol (99d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 168,
-    "score": 63,
-    "name": "VaultLeap",
-    "domain": "vaultleap.com",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Crypto Card Issuer",
-    "listedAt": "2026-09-26",
-    "freshnessDays": 96,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://vaultleap.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:security@vaultleap.com"
-    ],
-    "emails": [
-      "support@vaultleap.com",
-      "security@vaultleap.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "Vaultleap",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "recent protocol (96d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 169,
-    "score": 63,
-    "name": "Revolut Card",
-    "domain": "revolut.com",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Crypto Card Issuer",
-    "listedAt": "2026-09-26",
-    "freshnessDays": 96,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://www.revolut.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "https://www.revolut.com/responsible-disclosure-program",
-      "security@revolut.com"
-    ],
-    "emails": [
-      "security@revolut.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://www.revolut.com/responsible-disclosure-program"
-    ],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "Revolut",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "recent protocol (96d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 170,
-    "score": 63,
-    "name": "Astar Fi",
-    "domain": "astarfi.com",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Developer Tools",
-    "listedAt": "2026-09-18",
-    "freshnessDays": 104,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://astarfi.com/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:hello@astarfi.com"
-    ],
-    "emails": [
-      "hello@astarfi.com"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "Astar_Fi",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "recent protocol (104d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 171,
     "score": 63,
     "name": "Liquary Perps",
     "domain": "liquary.xyz",
@@ -6915,7 +6740,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-08",
-    "freshnessDays": 84,
+    "freshnessDays": 85,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://liquary.xyz/.well-known/security.txt",
@@ -6937,7 +6762,178 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (84d)"
+      "recent protocol (85d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 167,
+    "score": 63,
+    "name": "BaseStonk",
+    "domain": "basestonk.io",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Launchpad",
+    "listedAt": "2026-09-11",
+    "freshnessDays": 112,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://basestonk.io/.well-known/security.txt",
+    "securityTxtContacts": [
+      "https://basestonk.io/"
+    ],
+    "emails": [],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://basestonk.io/"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "BaseStonk",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (112d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 168,
+    "score": 63,
+    "name": "VaultLeap",
+    "domain": "vaultleap.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Crypto Card Issuer",
+    "listedAt": "2026-09-26",
+    "freshnessDays": 97,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://vaultleap.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@vaultleap.com"
+    ],
+    "emails": [
+      "support@vaultleap.com",
+      "security@vaultleap.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Vaultleap",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (97d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 169,
+    "score": 63,
+    "name": "WatchCrypto",
+    "domain": "watchcrypto.io",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Interface",
+    "listedAt": "2026-09-23",
+    "freshnessDays": 100,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://watchcrypto.io/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:info@watchcrypto.io"
+    ],
+    "emails": [
+      "info@watchcrypto.io"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://watchcrypto.io/security"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "watchcryptoio",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (100d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 170,
+    "score": 63,
+    "name": "Revolut Card",
+    "domain": "revolut.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Crypto Card Issuer",
+    "listedAt": "2026-09-26",
+    "freshnessDays": 97,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://www.revolut.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "https://www.revolut.com/responsible-disclosure-program",
+      "security@revolut.com"
+    ],
+    "emails": [
+      "security@revolut.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://www.revolut.com/responsible-disclosure-program"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Revolut",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (97d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 171,
+    "score": 63,
+    "name": "Astar Fi",
+    "domain": "astarfi.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Developer Tools",
+    "listedAt": "2026-09-18",
+    "freshnessDays": 105,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://astarfi.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:hello@astarfi.com"
+    ],
+    "emails": [
+      "hello@astarfi.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Astar_Fi",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "recent protocol (105d)"
     ],
     "fyi": null
   },
@@ -6951,7 +6947,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-10-09",
-    "freshnessDays": 83,
+    "freshnessDays": 84,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://whalidate.com/.well-known/security.txt",
@@ -6971,7 +6967,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (83d)"
+      "recent protocol (84d)"
     ],
     "fyi": null
   },
@@ -6985,7 +6981,7 @@
     "tvlUsd": null,
     "category": "Prediction Market",
     "listedAt": "2026-10-13",
-    "freshnessDays": 79,
+    "freshnessDays": 80,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://closer.market/.well-known/security.txt",
@@ -7004,7 +7000,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (79d)"
+      "recent protocol (80d)"
     ],
     "fyi": null
   },
@@ -7018,7 +7014,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2026-10-15",
-    "freshnessDays": 77,
+    "freshnessDays": 78,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://blazpay.com/.well-known/security.txt",
@@ -7040,7 +7036,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (77d)"
+      "recent protocol (78d)"
     ],
     "fyi": null
   },
@@ -7054,7 +7050,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2026-10-18",
-    "freshnessDays": 74,
+    "freshnessDays": 75,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://steelswap.io/.well-known/security.txt",
@@ -7073,7 +7069,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (74d)"
+      "recent protocol (75d)"
     ],
     "fyi": null
   },
@@ -7087,7 +7083,7 @@
     "tvlUsd": null,
     "category": "Launchpad",
     "listedAt": "2026-10-20",
-    "freshnessDays": 72,
+    "freshnessDays": 73,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://sapling.cash/.well-known/security.txt",
@@ -7106,7 +7102,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "recent protocol (72d)"
+      "recent protocol (73d)"
     ],
     "fyi": null
   },
@@ -7117,10 +7113,10 @@
     "domain": "bitfinex.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 10077566575,
+    "tvlUsd": 10010673817,
     "category": "CEX",
     "listedAt": "2022-11-11",
-    "freshnessDays": 1511,
+    "freshnessDays": 1512,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7166,10 +7162,10 @@
     "domain": "htx.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 3071846937,
+    "tvlUsd": 3078246706,
     "category": "CEX",
     "listedAt": "2022-11-13",
-    "freshnessDays": 1509,
+    "freshnessDays": 1510,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7214,10 +7210,10 @@
     "domain": "kucoin.com",
     "classification": "self",
     "paySignal": "amounts",
-    "tvlUsd": 1836077890,
+    "tvlUsd": 1845726141,
     "category": "CEX",
     "listedAt": "2022-11-11",
-    "freshnessDays": 1511,
+    "freshnessDays": 1512,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7227,7 +7223,8 @@
       "privacy@kucoin.eu",
       "api@kucoin.com",
       "dsb@dsb.gv.at",
-      "support@kucoin.eu"
+      "support@kucoin.eu",
+      "happy@kucoin.th"
     ],
     "contactLinks": [
       "https://t.me/Kucoin_Exchange",
@@ -7267,7 +7264,7 @@
     "tvlUsd": null,
     "category": "Services",
     "listedAt": "2022-04-11",
-    "freshnessDays": 1725,
+    "freshnessDays": 1726,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7550,10 +7547,10 @@
     "domain": "supra.com",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 1833541,
+    "tvlUsd": 1857690,
     "category": "Staking Pool",
     "listedAt": "2025-05-12",
-    "freshnessDays": 598,
+    "freshnessDays": 599,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7584,7 +7581,7 @@
     "domain": "symm.io",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 1345471,
+    "tvlUsd": 1343960,
     "category": "Derivatives",
     "listedAt": "2025-09-29",
     "freshnessDays": 458,
@@ -7617,7 +7614,7 @@
     "domain": "lagoon.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 131609095,
+    "tvlUsd": 131385364,
     "category": "Onchain Capital Allocator",
     "listedAt": "2024-12-23",
     "freshnessDays": 739,
@@ -7651,10 +7648,10 @@
     "domain": "ember.so",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 111430451,
+    "tvlUsd": 111480838,
     "category": "RWA",
     "listedAt": "2025-09-17",
-    "freshnessDays": 470,
+    "freshnessDays": 471,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://ember.so/.well-known/security.txt",
@@ -7687,10 +7684,10 @@
     "domain": "app.bifrost.io",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 6330636,
+    "tvlUsd": 6436305,
     "category": "Liquid Staking",
     "listedAt": "2022-12-07",
-    "freshnessDays": 1485,
+    "freshnessDays": 1486,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.bifrost.io/.well-known/security.txt",
@@ -7721,10 +7718,10 @@
     "domain": "deuro.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 1036029,
+    "tvlUsd": 1036023,
     "category": "CDP",
     "listedAt": "2025-04-07",
-    "freshnessDays": 633,
+    "freshnessDays": 634,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://deuro.com/.well-known/security.txt",
@@ -7755,10 +7752,10 @@
     "domain": "stcelo.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 786963,
+    "tvlUsd": 801148,
     "category": "Liquid Staking",
     "listedAt": "2022-08-26",
-    "freshnessDays": 1588,
+    "freshnessDays": 1589,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://stcelo.xyz/.well-known/security.txt",
@@ -7791,10 +7788,10 @@
     "domain": "app.thala.fi",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 352185,
+    "tvlUsd": 351183,
     "category": "Liquid Staking",
     "listedAt": "2024-05-14",
-    "freshnessDays": 961,
+    "freshnessDays": 962,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.thala.fi/.well-known/security.txt",
@@ -7830,10 +7827,10 @@
     "domain": "app.lynex.fi",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 183329,
+    "tvlUsd": 178071,
     "category": "Dexs",
     "listedAt": "2023-12-12",
-    "freshnessDays": 1115,
+    "freshnessDays": 1116,
     "audits": 3,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.lynex.fi/.well-known/security.txt",
@@ -7864,7 +7861,7 @@
     "domain": "wealthville.net",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 8557,
+    "tvlUsd": 8378,
     "category": "Yield Aggregator",
     "listedAt": "2026-06-18",
     "freshnessDays": 197,
@@ -7903,7 +7900,7 @@
     "tvlUsd": 20,
     "category": "Yield",
     "listedAt": "2026-06-17",
-    "freshnessDays": 197,
+    "freshnessDays": 198,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7926,7 +7923,7 @@
     "reasons": [
       "self-hosted channel",
       "on-site bounty page",
-      "listed under 1y (197d)"
+      "listed under 1y (198d)"
     ],
     "fyi": null
   },
@@ -7940,7 +7937,7 @@
     "tvlUsd": 2,
     "category": "Dexs",
     "listedAt": "2026-03-24",
-    "freshnessDays": 282,
+    "freshnessDays": 283,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -7959,7 +7956,7 @@
     "reasons": [
       "self-hosted channel",
       "on-site bounty page",
-      "listed under 1y (282d)"
+      "listed under 1y (283d)"
     ],
     "fyi": null
   },
@@ -7970,10 +7967,10 @@
     "domain": "curve.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 866465471,
+    "tvlUsd": 864338122,
     "category": "Dexs",
     "listedAt": "2026-06-11",
-    "freshnessDays": 203,
+    "freshnessDays": 204,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.curve.finance/.well-known/security.txt",
@@ -7992,7 +7989,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (203d)",
+      "listed under 1y (204d)",
       "2 audit(s)"
     ],
     "fyi": {
@@ -8010,10 +8007,10 @@
     "domain": "zona.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 32973,
+    "tvlUsd": 32974,
     "category": "Lending",
     "listedAt": "2026-05-20",
-    "freshnessDays": 225,
+    "freshnessDays": 226,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.zona.finance/.well-known/security.txt",
@@ -8032,7 +8029,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (225d)",
+      "listed under 1y (226d)",
       "2 audit(s)"
     ],
     "fyi": null
@@ -8044,10 +8041,10 @@
     "domain": "durianfun.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 1984,
+    "tvlUsd": 1965,
     "category": "Launchpad",
     "listedAt": "2026-05-20",
-    "freshnessDays": 225,
+    "freshnessDays": 226,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://durianfun.xyz/.well-known/security.txt",
@@ -8069,7 +8066,7 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (225d)",
+      "listed under 1y (226d)",
       "2 audit(s)"
     ],
     "fyi": null
@@ -8081,7 +8078,7 @@
     "domain": "eclipse.xyz",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 3171574,
+    "tvlUsd": 3216695,
     "category": "Canonical Bridge",
     "listedAt": null,
     "freshnessDays": null,
@@ -8130,10 +8127,10 @@
     "domain": "gauntlet.xyz",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 1372304205,
+    "tvlUsd": 1363886461,
     "category": "Risk Curators",
     "listedAt": "2025-05-20",
-    "freshnessDays": 590,
+    "freshnessDays": 591,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://gauntlet.xyz/.well-known/security.txt",
@@ -8182,10 +8179,10 @@
     "domain": "liquidcollective.io",
     "classification": "self",
     "paySignal": "bounty-page",
-    "tvlUsd": 382550648,
+    "tvlUsd": 388056183,
     "category": "Liquid Staking",
     "listedAt": "2023-08-16",
-    "freshnessDays": 1233,
+    "freshnessDays": 1234,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -8254,7 +8251,7 @@
     "tvlUsd": null,
     "category": "Dexs",
     "listedAt": "2021-12-01",
-    "freshnessDays": 1856,
+    "freshnessDays": 1857,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -8363,7 +8360,7 @@
     "tvlUsd": null,
     "category": "Launchpad",
     "listedAt": "2026-11-06",
-    "freshnessDays": 55,
+    "freshnessDays": 56,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://pump.fun/.well-known/security.txt",
@@ -8386,7 +8383,7 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "security.txt on own domain",
-      "fresh protocol (55d)"
+      "fresh protocol (56d)"
     ],
     "fyi": null
   },
@@ -8433,10 +8430,10 @@
     "domain": "zama.org",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 88332194,
+    "tvlUsd": 87537901,
     "category": "Privacy",
     "listedAt": "2026-05-04",
-    "freshnessDays": 241,
+    "freshnessDays": 242,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -8459,7 +8456,7 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "on-site bounty page",
-      "listed under 1y (241d)",
+      "listed under 1y (242d)",
       "mid-size TVL"
     ],
     "fyi": null
@@ -8471,10 +8468,10 @@
     "domain": "app.uniswap.org",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 1169047196,
+    "tvlUsd": 1180917388,
     "category": "Dexs",
     "listedAt": "2026-10-09",
-    "freshnessDays": 83,
+    "freshnessDays": 84,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.uniswap.org/.well-known/security.txt",
@@ -8498,7 +8495,7 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "security.txt on own domain",
-      "recent protocol (83d)",
+      "recent protocol (84d)",
       "mega TVL (busy)",
       "2 audit(s)"
     ],
@@ -8511,10 +8508,10 @@
     "domain": "pancake.xyz",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 1006959246,
+    "tvlUsd": 1011590902,
     "category": "Dexs",
     "listedAt": "2026-09-30",
-    "freshnessDays": 92,
+    "freshnessDays": 93,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://pancake.xyz/.well-known/security.txt",
@@ -8537,7 +8534,7 @@
     "reasons": [
       "hybrid: direct channel + platform",
       "security.txt on own domain",
-      "recent protocol (92d)",
+      "recent protocol (93d)",
       "mega TVL (busy)",
       "2 audit(s)"
     ],
@@ -8550,7 +8547,7 @@
     "domain": "definer.org",
     "classification": "hybrid",
     "paySignal": "amounts",
-    "tvlUsd": 192,
+    "tvlUsd": 190,
     "category": "Lending",
     "listedAt": null,
     "freshnessDays": null,
@@ -8639,7 +8636,7 @@
     "domain": "auto.finance",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 24825099,
+    "tvlUsd": 25075691,
     "category": "Yield",
     "listedAt": null,
     "freshnessDays": null,
@@ -8677,7 +8674,7 @@
     "domain": "injective.com",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 4107650,
+    "tvlUsd": 4111189,
     "category": "Bridge",
     "listedAt": null,
     "freshnessDays": null,
@@ -8719,10 +8716,10 @@
     "domain": "parallel.best",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 381326,
+    "tvlUsd": 381352,
     "category": "CDP",
     "listedAt": "2025-07-29",
-    "freshnessDays": 520,
+    "freshnessDays": 521,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -8758,53 +8755,14 @@
   {
     "rank": 219,
     "score": 58,
-    "name": "Ante Finance",
-    "domain": "ante.finance",
-    "classification": "hybrid",
-    "paySignal": "bounty-page",
-    "tvlUsd": 335373,
-    "category": "Insurance",
-    "listedAt": null,
-    "freshnessDays": null,
-    "audits": 2,
-    "hasSecurityTxt": false,
-    "securityTxtUrl": null,
-    "securityTxtContacts": [],
-    "emails": [
-      "security@ante.finance"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://docs.ante.finance/ante/v05/about/security"
-    ],
-    "amountSnippets": [],
-    "platformNames": [
-      "immunefi"
-    ],
-    "platformUrls": [
-      "https://www.immunefi.com/bounty/antefinance",
-      "https://immunefi.com/bounty/antefinance/"
-    ],
-    "twitter": "AnteFinance",
-    "reasons": [
-      "hybrid: direct channel + platform",
-      "on-site bounty page",
-      "mid-size TVL",
-      "2 audit(s)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 220,
-    "score": 58,
     "name": "FAssets",
     "domain": "fassets.au.cc",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 122282232,
+    "tvlUsd": 124768472,
     "category": "Bridge",
     "listedAt": "2025-09-25",
-    "freshnessDays": 462,
+    "freshnessDays": 463,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://fassets.au.cc/.well-known/security.txt",
@@ -8828,16 +8786,16 @@
     "fyi": null
   },
   {
-    "rank": 221,
+    "rank": 220,
     "score": 58,
     "name": "stake.link liquid",
     "domain": "stake.link",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 52331393,
+    "tvlUsd": 52833886,
     "category": "Liquid Staking",
     "listedAt": "2023-04-10",
-    "freshnessDays": 1361,
+    "freshnessDays": 1362,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://stake.link/.well-known/security.txt",
@@ -8865,16 +8823,16 @@
     "fyi": null
   },
   {
-    "rank": 222,
+    "rank": 221,
     "score": 58,
     "name": "Tulipa Capital",
     "domain": "tulipa.capital",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 44481471,
+    "tvlUsd": 44311961,
     "category": "Risk Curators",
     "listedAt": "2025-05-20",
-    "freshnessDays": 590,
+    "freshnessDays": 591,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://tulipa.capital/.well-known/security.txt",
@@ -8898,16 +8856,16 @@
     "fyi": null
   },
   {
-    "rank": 223,
+    "rank": 222,
     "score": 58,
     "name": "Helius Staked SOL",
     "domain": "helius.dev",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 28139074,
+    "tvlUsd": 28526763,
     "category": "Liquid Staking",
     "listedAt": "2024-08-16",
-    "freshnessDays": 867,
+    "freshnessDays": 868,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.helius.dev/.well-known/security.txt",
@@ -8931,13 +8889,13 @@
     "fyi": null
   },
   {
-    "rank": 224,
+    "rank": 223,
     "score": 58,
     "name": "Plasma One",
     "domain": "plasma.to",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 27449551,
+    "tvlUsd": 27133599,
     "category": "Crypto Card Issuer",
     "listedAt": null,
     "freshnessDays": null,
@@ -8964,16 +8922,16 @@
     "fyi": null
   },
   {
-    "rank": 225,
+    "rank": 224,
     "score": 58,
     "name": "SuperEarn",
     "domain": "superearn.io",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 9723572,
+    "tvlUsd": 9855904,
     "category": "Yield",
     "listedAt": "2025-12-30",
-    "freshnessDays": 366,
+    "freshnessDays": 367,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://superearn.io/.well-known/security.txt",
@@ -8997,16 +8955,16 @@
     "fyi": null
   },
   {
-    "rank": 226,
+    "rank": 225,
     "score": 58,
     "name": "Bitlo",
     "domain": "bitlo.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 4927558,
+    "tvlUsd": 4992346,
     "category": "CEX",
     "listedAt": "2025-09-11",
-    "freshnessDays": 476,
+    "freshnessDays": 477,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.bitlo.com/security.txt",
@@ -9030,16 +8988,16 @@
     "fyi": null
   },
   {
-    "rank": 227,
+    "rank": 226,
     "score": 58,
     "name": "Prime Staking",
     "domain": "primestaking.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 4584049,
+    "tvlUsd": 4544622,
     "category": "Liquid Staking",
     "listedAt": "2025-01-06",
-    "freshnessDays": 724,
+    "freshnessDays": 725,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://primestaking.xyz/.well-known/security.txt",
@@ -9063,13 +9021,13 @@
     "fyi": null
   },
   {
-    "rank": 228,
+    "rank": 227,
     "score": 58,
     "name": "Sorare Bridge",
     "domain": "sorare.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 2618363,
+    "tvlUsd": 2655946,
     "category": "Canonical Bridge",
     "listedAt": null,
     "freshnessDays": null,
@@ -9096,13 +9054,13 @@
     "fyi": null
   },
   {
-    "rank": 229,
+    "rank": 228,
     "score": 58,
     "name": "Lisk Bridge",
     "domain": "lisk.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 939425,
+    "tvlUsd": 948666,
     "category": "Canonical Bridge",
     "listedAt": null,
     "freshnessDays": null,
@@ -9131,16 +9089,16 @@
     "fyi": null
   },
   {
-    "rank": 230,
+    "rank": 229,
     "score": 58,
     "name": "Turbos",
     "domain": "app.turbos.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 874681,
+    "tvlUsd": 884780,
     "category": "Dexs",
     "listedAt": "2023-05-07",
-    "freshnessDays": 1334,
+    "freshnessDays": 1335,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.turbos.finance/.well-known/security.txt",
@@ -9168,13 +9126,13 @@
     "fyi": null
   },
   {
-    "rank": 231,
+    "rank": 230,
     "score": 58,
     "name": "DoubleZero Staked SOL",
     "domain": "doublezero.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 538345,
+    "tvlUsd": 544904,
     "category": "Liquid Staking",
     "listedAt": "2025-11-13",
     "freshnessDays": 414,
@@ -9207,16 +9165,16 @@
     "fyi": null
   },
   {
-    "rank": 232,
+    "rank": 231,
     "score": 58,
     "name": "Limitless Exchange",
     "domain": "limitless.exchange",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 314335,
+    "tvlUsd": 308866,
     "category": "Prediction Market",
     "listedAt": "2024-09-25",
-    "freshnessDays": 827,
+    "freshnessDays": 828,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://limitless.exchange/.well-known/security.txt",
@@ -9245,16 +9203,16 @@
     "fyi": null
   },
   {
-    "rank": 233,
+    "rank": 232,
     "score": 58,
     "name": "JPOW AI",
     "domain": "jpow.ai",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 162508,
+    "tvlUsd": 145148,
     "category": "CDP",
     "listedAt": "2025-03-03",
-    "freshnessDays": 668,
+    "freshnessDays": 669,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.jpow.ai/.well-known/security.txt",
@@ -9278,16 +9236,16 @@
     "fyi": null
   },
   {
-    "rank": 234,
+    "rank": 233,
     "score": 58,
     "name": "SPOT Cash",
     "domain": "spot.cash",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 64706,
+    "tvlUsd": 64951,
     "category": "Algo-Stables",
     "listedAt": "2024-03-19",
-    "freshnessDays": 1017,
+    "freshnessDays": 1018,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.spot.cash/.well-known/security.txt",
@@ -9312,16 +9270,16 @@
     "fyi": null
   },
   {
-    "rank": 235,
+    "rank": 234,
     "score": 58,
     "name": "WinnieSwap",
     "domain": "winnieswap.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 57099,
+    "tvlUsd": 57014,
     "category": "Dexs",
     "listedAt": "2025-09-04",
-    "freshnessDays": 483,
+    "freshnessDays": 484,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://winnieswap.com/.well-known/security.txt",
@@ -9345,16 +9303,16 @@
     "fyi": null
   },
   {
-    "rank": 236,
+    "rank": 235,
     "score": 58,
     "name": "Stakingverse",
     "domain": "stakingverse.io",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 3233782,
+    "tvlUsd": 3229244,
     "category": "Liquid Staking",
     "listedAt": "2025-04-23",
-    "freshnessDays": 617,
+    "freshnessDays": 618,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -9382,13 +9340,13 @@
     "fyi": null
   },
   {
-    "rank": 237,
+    "rank": 236,
     "score": 58,
     "name": "Solid Yield",
     "domain": "solid.xyz",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 315554,
+    "tvlUsd": 313324,
     "category": "Yield",
     "listedAt": "2025-10-07",
     "freshnessDays": 451,
@@ -9418,16 +9376,16 @@
     "fyi": null
   },
   {
-    "rank": 238,
+    "rank": 237,
     "score": 57,
     "name": "Galaxy Curation",
     "domain": "galaxy.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 305076853,
+    "tvlUsd": 305729478,
     "category": "Risk Curators",
     "listedAt": "2026-05-21",
-    "freshnessDays": 224,
+    "freshnessDays": 225,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.galaxy.com/security.txt",
@@ -9446,45 +9404,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (224d)"
+      "listed under 1y (225d)"
     ],
     "fyi": null
   },
   {
-    "rank": 239,
-    "score": 57,
-    "name": "CookieChain Hyperlane Bridge",
-    "domain": "hyperlane.cookiechain.wtf",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": 11146,
-    "category": "Bridge",
-    "listedAt": "2026-06-11",
-    "freshnessDays": 203,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://hyperlane.cookiescan.io/.well-known/security.txt",
-    "securityTxtContacts": [
-      "https://cookiescan.io"
-    ],
-    "emails": [],
-    "contactLinks": [],
-    "evidenceUrls": [
-      "https://cookiescan.io"
-    ],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "TheCookieChain",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain",
-      "listed under 1y (203d)"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 240,
+    "rank": 238,
     "score": 57,
     "name": "Aurevaz",
     "domain": "aurevaz.com",
@@ -9519,7 +9444,7 @@
     "fyi": null
   },
   {
-    "rank": 241,
+    "rank": 239,
     "score": 57,
     "name": "Crovia NFT Marketplace",
     "domain": "crovia.app",
@@ -9552,7 +9477,7 @@
     "fyi": null
   },
   {
-    "rank": 242,
+    "rank": 240,
     "score": 57,
     "name": "Stobox",
     "domain": "stobox.io",
@@ -9561,7 +9486,7 @@
     "tvlUsd": null,
     "category": "RWA",
     "listedAt": "2026-02-16",
-    "freshnessDays": 318,
+    "freshnessDays": 319,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.stobox.io/.well-known/security.txt",
@@ -9580,12 +9505,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (318d)"
+      "listed under 1y (319d)"
     ],
     "fyi": null
   },
   {
-    "rank": 243,
+    "rank": 241,
     "score": 57,
     "name": "Nexus Trading Labs",
     "domain": "nexustradinglabs.com",
@@ -9594,7 +9519,7 @@
     "tvlUsd": null,
     "category": "Interface",
     "listedAt": "2026-03-24",
-    "freshnessDays": 282,
+    "freshnessDays": 283,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://nexustradinglabs.com/.well-known/security.txt",
@@ -9616,12 +9541,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (282d)"
+      "listed under 1y (283d)"
     ],
     "fyi": null
   },
   {
-    "rank": 244,
+    "rank": 242,
     "score": 57,
     "name": "Arbitrage Inc",
     "domain": "arbitrage-inc.exchange",
@@ -9630,7 +9555,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2026-03-27",
-    "freshnessDays": 279,
+    "freshnessDays": 280,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://arbitrage-inc.exchange/.well-known/security.txt",
@@ -9654,12 +9579,12 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (279d)"
+      "listed under 1y (280d)"
     ],
     "fyi": null
   },
   {
-    "rank": 245,
+    "rank": 243,
     "score": 57,
     "name": "Delphi",
     "domain": "app.delphi.fyi",
@@ -9668,7 +9593,7 @@
     "tvlUsd": null,
     "category": "Prediction Market",
     "listedAt": "2026-05-13",
-    "freshnessDays": 232,
+    "freshnessDays": 233,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://delphi.fyi/.well-known/security.txt",
@@ -9689,12 +9614,45 @@
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain",
-      "listed under 1y (232d)"
+      "listed under 1y (233d)"
     ],
     "fyi": null
   },
   {
-    "rank": 246,
+    "rank": 244,
+    "score": 57,
+    "name": "CookieChain Hyperlane Bridge",
+    "domain": "hyperlane.cookiechain.wtf",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Bridge",
+    "listedAt": "2026-06-11",
+    "freshnessDays": 204,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://hyperlane.cookiescan.io/.well-known/security.txt",
+    "securityTxtContacts": [
+      "https://cookiescan.io"
+    ],
+    "emails": [],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://cookiescan.io"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "TheCookieChain",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain",
+      "listed under 1y (204d)"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 245,
     "score": 56,
     "name": "SuperRare",
     "domain": "superrare.com",
@@ -9726,7 +9684,7 @@
     "fyi": null
   },
   {
-    "rank": 247,
+    "rank": 246,
     "score": 56,
     "name": "XDC Network",
     "domain": "xinfin.org",
@@ -9759,7 +9717,7 @@
     "fyi": null
   },
   {
-    "rank": 248,
+    "rank": 247,
     "score": 56,
     "name": "Ripple USD",
     "domain": "ripple.com",
@@ -9798,7 +9756,7 @@
     }
   },
   {
-    "rank": 249,
+    "rank": 248,
     "score": 56,
     "name": "Karta Card",
     "domain": "conkarta.com",
@@ -9830,13 +9788,13 @@
     "fyi": null
   },
   {
-    "rank": 250,
+    "rank": 249,
     "score": 56,
     "name": "Binance CEX",
     "domain": "binance.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 99609925589,
+    "tvlUsd": 99682029063,
     "category": "CEX",
     "listedAt": "2024-09-12",
     "freshnessDays": 841,
@@ -9864,13 +9822,13 @@
     "fyi": null
   },
   {
-    "rank": 251,
+    "rank": 250,
     "score": 56,
     "name": "JustLend V1",
     "domain": "justlend.org",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 2623501311,
+    "tvlUsd": 2622204241,
     "category": "Lending",
     "listedAt": null,
     "freshnessDays": null,
@@ -9902,16 +9860,16 @@
     "fyi": null
   },
   {
-    "rank": 252,
+    "rank": 251,
     "score": 56,
     "name": "Concrete",
     "domain": "app.concrete.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 925226838,
+    "tvlUsd": 927543434,
     "category": "Onchain Capital Allocator",
     "listedAt": "2025-02-07",
-    "freshnessDays": 692,
+    "freshnessDays": 693,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://app.concrete.xyz/.well-known/security.txt",
@@ -9935,13 +9893,13 @@
     "fyi": null
   },
   {
-    "rank": 253,
+    "rank": 252,
     "score": 56,
     "name": "Pendle V2",
     "domain": "pendle.finance",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 461703295,
+    "tvlUsd": 461125299,
     "category": "Yield",
     "listedAt": null,
     "freshnessDays": null,
@@ -9970,16 +9928,16 @@
     "fyi": null
   },
   {
-    "rank": 254,
+    "rank": 253,
     "score": 56,
     "name": "Deq",
     "domain": "deq.fi",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 35544,
+    "tvlUsd": 35453,
     "category": "Liquid Staking",
     "listedAt": "2024-07-31",
-    "freshnessDays": 883,
+    "freshnessDays": 884,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://deq.fi/.well-known/security.txt",
@@ -10003,16 +9961,16 @@
     "fyi": null
   },
   {
-    "rank": 255,
+    "rank": 254,
     "score": 56,
     "name": "Edgevana",
     "domain": "edgevana.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 33509,
+    "tvlUsd": 32231,
     "category": "Liquid Staking",
     "listedAt": "2024-02-14",
-    "freshnessDays": 1051,
+    "freshnessDays": 1052,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://edgevana.com/.well-known/security.txt",
@@ -10036,16 +9994,16 @@
     "fyi": null
   },
   {
-    "rank": 256,
+    "rank": 255,
     "score": 56,
     "name": "Hourglass",
     "domain": "hourglass.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 15348,
+    "tvlUsd": 15543,
     "category": "Yield",
     "listedAt": "2024-10-25",
-    "freshnessDays": 797,
+    "freshnessDays": 798,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://hourglass.com/.well-known/security.txt",
@@ -10069,16 +10027,16 @@
     "fyi": null
   },
   {
-    "rank": 257,
+    "rank": 256,
     "score": 56,
     "name": "PWN",
     "domain": "pwn.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 11517,
+    "tvlUsd": 11512,
     "category": "Lending",
     "listedAt": "2023-08-14",
-    "freshnessDays": 1235,
+    "freshnessDays": 1236,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://pwn.xyz/security.txt",
@@ -10102,16 +10060,16 @@
     "fyi": null
   },
   {
-    "rank": 258,
+    "rank": 257,
     "score": 56,
     "name": "Legacy Canary Protocol",
     "domain": "canaryprotocol.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 5186,
+    "tvlUsd": 5176,
     "category": "Yield Aggregator",
     "listedAt": "2025-02-21",
-    "freshnessDays": 678,
+    "freshnessDays": 679,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.canaryprotocol.com/.well-known/security.txt",
@@ -10135,16 +10093,16 @@
     "fyi": null
   },
   {
-    "rank": 259,
+    "rank": 258,
     "score": 56,
     "name": "PrimeFi",
     "domain": "primefi.xyz",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 254,
+    "tvlUsd": 250,
     "category": "Lending",
     "listedAt": "2025-10-21",
-    "freshnessDays": 436,
+    "freshnessDays": 437,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://primefi.xyz/.well-known/security.txt",
@@ -10168,16 +10126,16 @@
     "fyi": null
   },
   {
-    "rank": 260,
+    "rank": 259,
     "score": 56,
     "name": "OpenGPU",
     "domain": "opengpu.network",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 208,
+    "tvlUsd": 202,
     "category": "Staking Pool",
     "listedAt": "2024-12-17",
-    "freshnessDays": 744,
+    "freshnessDays": 745,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://opengpu.network/.well-known/security.txt",
@@ -10205,7 +10163,7 @@
     "fyi": null
   },
   {
-    "rank": 261,
+    "rank": 260,
     "score": 56,
     "name": "THORWallet DEX",
     "domain": "thorwallet.org",
@@ -10238,7 +10196,7 @@
     "fyi": null
   },
   {
-    "rank": 262,
+    "rank": 261,
     "score": 56,
     "name": "FireBot",
     "domain": "firebot.gg",
@@ -10247,7 +10205,7 @@
     "tvlUsd": null,
     "category": "Yield",
     "listedAt": "2023-05-26",
-    "freshnessDays": 1315,
+    "freshnessDays": 1316,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://firebot.gg/.well-known/security.txt",
@@ -10273,7 +10231,7 @@
     "fyi": null
   },
   {
-    "rank": 263,
+    "rank": 262,
     "score": 56,
     "name": "HELIX Finance",
     "domain": "helixfinance.io",
@@ -10282,7 +10240,7 @@
     "tvlUsd": null,
     "category": "RWA",
     "listedAt": "2024-03-27",
-    "freshnessDays": 1009,
+    "freshnessDays": 1010,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.helixfi.io/.well-known/security.txt",
@@ -10306,7 +10264,7 @@
     "fyi": null
   },
   {
-    "rank": 264,
+    "rank": 263,
     "score": 56,
     "name": "Spiko",
     "domain": "spiko.io",
@@ -10315,7 +10273,7 @@
     "tvlUsd": null,
     "category": "RWA",
     "listedAt": "2024-08-13",
-    "freshnessDays": 870,
+    "freshnessDays": 871,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.spiko.io/.well-known/security.txt",
@@ -10340,7 +10298,7 @@
     "fyi": null
   },
   {
-    "rank": 265,
+    "rank": 264,
     "score": 56,
     "name": "ZNS Connect",
     "domain": "znsconnect.io",
@@ -10374,7 +10332,7 @@
     "fyi": null
   },
   {
-    "rank": 266,
+    "rank": 265,
     "score": 56,
     "name": "Celo",
     "domain": "celo.org",
@@ -10409,7 +10367,7 @@
     "fyi": null
   },
   {
-    "rank": 267,
+    "rank": 266,
     "score": 56,
     "name": "NodeOps",
     "domain": "nodeops.network",
@@ -10442,7 +10400,7 @@
     "fyi": null
   },
   {
-    "rank": 268,
+    "rank": 267,
     "score": 56,
     "name": "THORSwap",
     "domain": "thorswap.finance",
@@ -10451,7 +10409,7 @@
     "tvlUsd": null,
     "category": "DEX Aggregator",
     "listedAt": "2025-11-03",
-    "freshnessDays": 423,
+    "freshnessDays": 424,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://thorswap.finance/.well-known/security.txt",
@@ -10475,7 +10433,7 @@
     "fyi": null
   },
   {
-    "rank": 269,
+    "rank": 268,
     "score": 54,
     "name": "Sui Foundation",
     "domain": "sui.io",
@@ -10528,7 +10486,7 @@
     }
   },
   {
-    "rank": 270,
+    "rank": 269,
     "score": 54,
     "name": "Basenames",
     "domain": "base.org",
@@ -10576,13 +10534,13 @@
     "fyi": null
   },
   {
-    "rank": 271,
+    "rank": 270,
     "score": 54,
     "name": "Immutable zkEVM",
     "domain": "immutable.com",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 9911679,
+    "tvlUsd": 10004950,
     "category": "Chain",
     "listedAt": "2024-06-01",
     "freshnessDays": 944,
@@ -10616,16 +10574,16 @@
     "fyi": null
   },
   {
-    "rank": 272,
+    "rank": 271,
     "score": 54,
     "name": "Capyfi",
     "domain": "capyfi.com",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 3398431,
+    "tvlUsd": 3404299,
     "category": "Lending",
     "listedAt": "2024-08-16",
-    "freshnessDays": 867,
+    "freshnessDays": 868,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -10653,13 +10611,13 @@
     "fyi": null
   },
   {
-    "rank": 273,
+    "rank": 272,
     "score": 54,
     "name": "1inch Swap",
     "domain": "1inch.com",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 2022344,
+    "tvlUsd": 2043940,
     "category": "DEX Aggregator",
     "listedAt": null,
     "freshnessDays": null,
@@ -10699,16 +10657,16 @@
     "fyi": null
   },
   {
-    "rank": 274,
+    "rank": 273,
     "score": 54,
     "name": "BIMA CDP",
     "domain": "bima.money",
     "classification": "hybrid",
     "paySignal": "none",
-    "tvlUsd": 68681,
+    "tvlUsd": 66484,
     "category": "CDP",
     "listedAt": "2026-11-19",
-    "freshnessDays": 42,
+    "freshnessDays": 43,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -10731,19 +10689,19 @@
     "twitter": "BimaBTC",
     "reasons": [
       "hybrid: direct channel + platform",
-      "fresh protocol (42d)",
+      "fresh protocol (43d)",
       "mid-size TVL"
     ],
     "fyi": null
   },
   {
-    "rank": 275,
+    "rank": 274,
     "score": 53,
     "name": "CCIP",
     "domain": "chain.link",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 1724598141,
+    "tvlUsd": 1723068344,
     "category": "Bridge",
     "listedAt": "2026-06-02",
     "freshnessDays": 212,
@@ -10777,13 +10735,13 @@
     "fyi": null
   },
   {
-    "rank": 276,
+    "rank": 275,
     "score": 52,
     "name": "Connext",
     "domain": "connext.network",
     "classification": "hybrid",
     "paySignal": "bounty-page",
-    "tvlUsd": 15382,
+    "tvlUsd": 15289,
     "category": "Bridge",
     "listedAt": null,
     "freshnessDays": null,
@@ -10814,16 +10772,16 @@
     "fyi": null
   },
   {
-    "rank": 277,
+    "rank": 276,
     "score": 52,
     "name": "Obol",
     "domain": "obol.org",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 1260601928,
+    "tvlUsd": 1297582914,
     "category": "Staking Pool",
     "listedAt": "2025-11-04",
-    "freshnessDays": 422,
+    "freshnessDays": 423,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://obol.org/.well-known/security.txt",
@@ -10855,13 +10813,13 @@
     }
   },
   {
-    "rank": 278,
+    "rank": 277,
     "score": 52,
     "name": "Tanken Capital",
     "domain": "tankencapital.notion.site",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 7575,
+    "tvlUsd": 7366,
     "category": "Risk Curators",
     "listedAt": "2025-10-31",
     "freshnessDays": 427,
@@ -10887,13 +10845,13 @@
     "fyi": null
   },
   {
-    "rank": 279,
+    "rank": 278,
     "score": 52,
     "name": "iDos Games",
     "domain": "idosgames.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 6760,
+    "tvlUsd": 6804,
     "category": "Launchpad",
     "listedAt": "2025-11-12",
     "freshnessDays": 415,
@@ -10919,16 +10877,16 @@
     "fyi": null
   },
   {
-    "rank": 280,
+    "rank": 279,
     "score": 52,
     "name": "Lobster Protocol",
     "domain": "lobster-protocol.com",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 5615,
+    "tvlUsd": 5496,
     "category": "Yield Aggregator",
     "listedAt": "2024-08-20",
-    "freshnessDays": 863,
+    "freshnessDays": 864,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.lobster-protocol.com/.well-known/security.txt",
@@ -10955,7 +10913,7 @@
     "fyi": null
   },
   {
-    "rank": 281,
+    "rank": 280,
     "score": 52,
     "name": "Precog Markets",
     "domain": "core.precog.markets",
@@ -10987,13 +10945,13 @@
     "fyi": null
   },
   {
-    "rank": 282,
+    "rank": 281,
     "score": 52,
     "name": "Wind Swap",
     "domain": "windswap.org",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 1262,
+    "tvlUsd": 1239,
     "category": "Dexs",
     "listedAt": "2025-12-24",
     "freshnessDays": 373,
@@ -11025,16 +10983,16 @@
     "fyi": null
   },
   {
-    "rank": 283,
+    "rank": 282,
     "score": 52,
     "name": "ABEx Finance",
     "domain": "abex.fi",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 858,
+    "tvlUsd": 832,
     "category": "Derivatives",
     "listedAt": "2023-08-17",
-    "freshnessDays": 1232,
+    "freshnessDays": 1233,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://abex.fi/.well-known/security.txt",
@@ -11057,13 +11015,13 @@
     "fyi": null
   },
   {
-    "rank": 284,
+    "rank": 283,
     "score": 52,
     "name": "Sharpe Magnum",
     "domain": "sharpe.ai",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 819,
+    "tvlUsd": 804,
     "category": "Yield",
     "listedAt": "2023-03-31",
     "freshnessDays": 1371,
@@ -11089,16 +11047,16 @@
     "fyi": null
   },
   {
-    "rank": 285,
+    "rank": 284,
     "score": 52,
     "name": "Magic Square",
     "domain": "magicsquare.io",
     "classification": "self",
     "paySignal": "security-txt",
-    "tvlUsd": 227,
+    "tvlUsd": 211,
     "category": "Farm",
     "listedAt": "2025-09-29",
-    "freshnessDays": 458,
+    "freshnessDays": 459,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://magicsquare.io/.well-known/security.txt",
@@ -11121,7 +11079,7 @@
     "fyi": null
   },
   {
-    "rank": 286,
+    "rank": 285,
     "score": 52,
     "name": "MAYZ Protocol",
     "domain": "mayz.io",
@@ -11130,7 +11088,7 @@
     "tvlUsd": 4,
     "category": "Indexes",
     "listedAt": "2025-05-14",
-    "freshnessDays": 596,
+    "freshnessDays": 597,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://mayz.io/.well-known/security.txt",
@@ -11153,7 +11111,7 @@
     "fyi": null
   },
   {
-    "rank": 287,
+    "rank": 286,
     "score": 52,
     "name": "Ambire Wallet",
     "domain": "ambire.com",
@@ -11162,7 +11120,7 @@
     "tvlUsd": null,
     "category": "Wallets",
     "listedAt": "2022-04-07",
-    "freshnessDays": 1729,
+    "freshnessDays": 1730,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://www.ambire.com/.well-known/security.txt",
@@ -11185,7 +11143,7 @@
     "fyi": null
   },
   {
-    "rank": 288,
+    "rank": 287,
     "score": 52,
     "name": "Kintsugi",
     "domain": "kintsugi.interlay.io",
@@ -11194,7 +11152,7 @@
     "tvlUsd": null,
     "category": "Cross Chain Bridge",
     "listedAt": "2022-07-08",
-    "freshnessDays": 1637,
+    "freshnessDays": 1638,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://kintsugi.interlay.io/.well-known/security.txt",
@@ -11217,7 +11175,7 @@
     "fyi": null
   },
   {
-    "rank": 289,
+    "rank": 288,
     "score": 52,
     "name": "FORTH DAO",
     "domain": "ampleforth.org",
@@ -11250,7 +11208,7 @@
     "fyi": null
   },
   {
-    "rank": 290,
+    "rank": 289,
     "score": 52,
     "name": "Fibrous Finance",
     "domain": "fibrous.finance",
@@ -11282,7 +11240,7 @@
     "fyi": null
   },
   {
-    "rank": 291,
+    "rank": 290,
     "score": 52,
     "name": "Farcaster SoFi",
     "domain": "farcaster.xyz",
@@ -11291,7 +11249,7 @@
     "tvlUsd": null,
     "category": "SoFi",
     "listedAt": "2024-08-26",
-    "freshnessDays": 857,
+    "freshnessDays": 858,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://farcaster.xyz/.well-known/security.txt",
@@ -11322,7 +11280,7 @@
     }
   },
   {
-    "rank": 292,
+    "rank": 291,
     "score": 52,
     "name": "TRONSAVE",
     "domain": "tronsave.io",
@@ -11347,6 +11305,39 @@
     "platformNames": [],
     "platformUrls": [],
     "twitter": "tronsave_io",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain"
+    ],
+    "fyi": null
+  },
+  {
+    "rank": 292,
+    "score": 52,
+    "name": "Courtyard",
+    "domain": "courtyard.io",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Physical TCG",
+    "listedAt": null,
+    "freshnessDays": null,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://courtyard.io/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@courtyard.io"
+    ],
+    "emails": [
+      "contact@courtyard.io",
+      "security@courtyard.io"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "Courtyard_io",
     "reasons": [
       "self-hosted channel",
       "security.txt on own domain"
@@ -11391,39 +11382,6 @@
   {
     "rank": 294,
     "score": 52,
-    "name": "Courtyard",
-    "domain": "courtyard.io",
-    "classification": "self",
-    "paySignal": "security-txt",
-    "tvlUsd": null,
-    "category": "Physical TCG",
-    "listedAt": null,
-    "freshnessDays": null,
-    "audits": 0,
-    "hasSecurityTxt": true,
-    "securityTxtUrl": "https://courtyard.io/.well-known/security.txt",
-    "securityTxtContacts": [
-      "mailto:security@courtyard.io"
-    ],
-    "emails": [
-      "contact@courtyard.io",
-      "security@courtyard.io"
-    ],
-    "contactLinks": [],
-    "evidenceUrls": [],
-    "amountSnippets": [],
-    "platformNames": [],
-    "platformUrls": [],
-    "twitter": "Courtyard_io",
-    "reasons": [
-      "self-hosted channel",
-      "security.txt on own domain"
-    ],
-    "fyi": null
-  },
-  {
-    "rank": 295,
-    "score": 52,
     "name": "Binance Wallet",
     "domain": "web3.binance.com",
     "classification": "self",
@@ -11454,7 +11412,7 @@
     "fyi": null
   },
   {
-    "rank": 296,
+    "rank": 295,
     "score": 52,
     "name": "Etherfuse",
     "domain": "etherfuse.com",
@@ -11486,7 +11444,7 @@
     "fyi": null
   },
   {
-    "rank": 297,
+    "rank": 296,
     "score": 52,
     "name": "Betmoar.fun",
     "domain": "betmoar.fun",
@@ -11518,7 +11476,7 @@
     "fyi": null
   },
   {
-    "rank": 298,
+    "rank": 297,
     "score": 52,
     "name": "Solayer Card",
     "domain": "app.solayer.org",
@@ -11550,7 +11508,7 @@
     "fyi": null
   },
   {
-    "rank": 299,
+    "rank": 298,
     "score": 52,
     "name": "MetaMask Card",
     "domain": "metamask.io",
@@ -11584,7 +11542,7 @@
     "fyi": null
   },
   {
-    "rank": 300,
+    "rank": 299,
     "score": 52,
     "name": "Plasma",
     "domain": "plasma.org",
@@ -11614,6 +11572,46 @@
       "security.txt on own domain"
     ],
     "fyi": null
+  },
+  {
+    "rank": 300,
+    "score": 52,
+    "name": "TxFlow Perps",
+    "domain": "app.txflow.com",
+    "classification": "self",
+    "paySignal": "security-txt",
+    "tvlUsd": null,
+    "category": "Derivatives",
+    "listedAt": null,
+    "freshnessDays": null,
+    "audits": 0,
+    "hasSecurityTxt": true,
+    "securityTxtUrl": "https://app.txflow.com/.well-known/security.txt",
+    "securityTxtContacts": [
+      "mailto:security@txflow.com"
+    ],
+    "emails": [
+      "security@txflow.com"
+    ],
+    "contactLinks": [],
+    "evidenceUrls": [
+      "https://docs.txflow.com/bug-bounty-program/bug-bounty-program"
+    ],
+    "amountSnippets": [],
+    "platformNames": [],
+    "platformUrls": [],
+    "twitter": "TxFlow_L1",
+    "reasons": [
+      "self-hosted channel",
+      "security.txt on own domain"
+    ],
+    "fyi": {
+      "slug": "txflow-com",
+      "rewardMaxUsd": 150000,
+      "officialUrl": "https://docs.txflow.com/bug-bounty-program/bug-bounty-program",
+      "launched": null,
+      "kind": "bounty"
+    }
   },
   {
     "rank": 301,
@@ -12022,10 +12020,10 @@
     "domain": "t3rn.io",
     "classification": "self",
     "paySignal": "disclosure-page",
-    "tvlUsd": 29,
+    "tvlUsd": 28,
     "category": "Bridge",
     "listedAt": "2025-08-14",
-    "freshnessDays": 504,
+    "freshnessDays": 505,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -12059,10 +12057,10 @@
     "domain": "blofin.com",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 70157746,
+    "tvlUsd": 71023139,
     "category": "CEX",
     "listedAt": "2024-08-26",
-    "freshnessDays": 857,
+    "freshnessDays": 858,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://blofin.com/.well-known/security.txt",
@@ -12098,7 +12096,7 @@
     "domain": "tothemoon.com",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 4620638,
+    "tvlUsd": 4476250,
     "category": "CEX",
     "listedAt": null,
     "freshnessDays": null,
@@ -12137,7 +12135,7 @@
     "domain": "app.hemi.xyz",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 1376195,
+    "tvlUsd": 1373804,
     "category": "Bridge",
     "listedAt": "2025-03-11",
     "freshnessDays": 660,
@@ -12175,10 +12173,10 @@
     "domain": "hemi.xyz",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 443530,
+    "tvlUsd": 446571,
     "category": "Canonical Bridge",
     "listedAt": "2025-03-03",
-    "freshnessDays": 668,
+    "freshnessDays": 669,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://hemi.xyz/.well-known/security.txt",
@@ -12216,7 +12214,7 @@
     "tvlUsd": null,
     "category": "Chain",
     "listedAt": "2025-08-25",
-    "freshnessDays": 493,
+    "freshnessDays": 494,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -12252,7 +12250,7 @@
     "domain": "lido.fi",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 15457047236,
+    "tvlUsd": 15464830644,
     "category": "Liquid Staking",
     "listedAt": null,
     "freshnessDays": null,
@@ -12290,10 +12288,10 @@
     "domain": "fluid.io",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 602405041,
+    "tvlUsd": 604214459,
     "category": "Lending",
     "listedAt": "2024-11-04",
-    "freshnessDays": 787,
+    "freshnessDays": 788,
     "audits": 2,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://fluid.io/.well-known/security.txt",
@@ -12331,7 +12329,7 @@
     "tvlUsd": null,
     "category": "NFT Marketplace",
     "listedAt": "2022-11-08",
-    "freshnessDays": 1514,
+    "freshnessDays": 1515,
     "audits": 1,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://opensea.io/.well-known/security.txt",
@@ -12366,10 +12364,10 @@
     "domain": "tokenlabs.network",
     "classification": "hybrid",
     "paySignal": "none",
-    "tvlUsd": 271050,
+    "tvlUsd": 279759,
     "category": "Liquid Staking",
     "listedAt": "2026-02-21",
-    "freshnessDays": 313,
+    "freshnessDays": 314,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -12393,7 +12391,7 @@
     "twitter": "TokenLabsX",
     "reasons": [
       "hybrid: direct channel + platform",
-      "listed under 1y (313d)",
+      "listed under 1y (314d)",
       "mid-size TVL",
       "2 audit(s)"
     ],
@@ -12406,7 +12404,7 @@
     "domain": "k2lend.com",
     "classification": "hybrid",
     "paySignal": "none",
-    "tvlUsd": 1038,
+    "tvlUsd": 1049,
     "category": "Dexs",
     "listedAt": "2026-07-23",
     "freshnessDays": 162,
@@ -12442,7 +12440,7 @@
     "domain": "swap.pump.fun",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 220489605,
+    "tvlUsd": 217042516,
     "category": "Dexs",
     "listedAt": "2025-03-21",
     "freshnessDays": 651,
@@ -12478,10 +12476,10 @@
     "domain": "world.org",
     "classification": "hybrid",
     "paySignal": "security-txt",
-    "tvlUsd": 201782014,
+    "tvlUsd": 210398609,
     "category": "Canonical Bridge",
     "listedAt": "2025-08-14",
-    "freshnessDays": 504,
+    "freshnessDays": 505,
     "audits": 0,
     "hasSecurityTxt": true,
     "securityTxtUrl": "https://world.org/.well-known/security.txt",
@@ -12699,10 +12697,10 @@
     "domain": "solomonlabs.org",
     "classification": "hybrid",
     "paySignal": "none",
-    "tvlUsd": 10061984,
+    "tvlUsd": 10054651,
     "category": "Stablecoin Issuer",
     "listedAt": "2025-04-22",
-    "freshnessDays": 618,
+    "freshnessDays": 619,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -12736,10 +12734,10 @@
     "domain": "angstrom.xyz",
     "classification": "hybrid",
     "paySignal": "none",
-    "tvlUsd": 1024227,
+    "tvlUsd": 1033070,
     "category": "Dexs",
     "listedAt": "2025-07-26",
-    "freshnessDays": 523,
+    "freshnessDays": 524,
     "audits": 0,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,
@@ -12772,10 +12770,10 @@
     "domain": "rain.one",
     "classification": "hybrid",
     "paySignal": "none",
-    "tvlUsd": 8618,
+    "tvlUsd": 2835,
     "category": "Prediction Market",
     "listedAt": "2025-10-28",
-    "freshnessDays": 429,
+    "freshnessDays": 430,
     "audits": 2,
     "hasSecurityTxt": false,
     "securityTxtUrl": null,

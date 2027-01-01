@@ -2,16 +2,16 @@
 
 # Self-hosted Web3 bug bounty discovery report
 
-Generated: 2026-12-31T18:26:28.048Z
+Generated: 2027-01-01T11:01:48.004Z
 
 ## Summary
 
-- DefiLlama protocols seeded: **9412** -> unique website domains: **3853**
-- Scanned: **3853** (deep: 3853, security.txt-only: 0)
+- DefiLlama protocols seeded: **9419** -> unique website domains: **3854**
+- Scanned: **3854** (deep: 3854, security.txt-only: 0)
 - security.txt files found: **247**
-- Domains with relevant on-site security/bounty pages: **227**
-- Classification: self-hosted **259**, hybrid **74**, platform-only **64**, none **3456**
-- Candidates ranked below (self-hosted or hybrid): **333** (amounts: 81, bounty page: 65, security.txt only: 163, disclosure page only: 18)
+- Domains with relevant on-site security/bounty pages: **225**
+- Classification: self-hosted **259**, hybrid **74**, platform-only **64**, none **3457**
+- Candidates ranked below (self-hosted or hybrid): **333** (amounts: 82, bounty page: 62, security.txt only: 165, disclosure page only: 18)
 - Directory cross-check: bugbounty.fyi self-hosted Web3 programs -> **177** paying (+10 may-pay)
 
 ## Top candidates (self-hosted / hybrid)
@@ -19,70 +19,70 @@ Generated: 2026-12-31T18:26:28.048Z
 | # | Score | Project | Domain | Type | Pay signal | TVL | Listed | Contact | Evidence |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 94 | InstaSwap | instaswap.com | self | amounts | - | 2026-11-14 | support@instaswap.com | [link](https://instaswap.com/security) |
-| 2 | 90 | Kraken Bitcoin | kraken.com | self | amounts | $513.0M | 2026-11-01 | bugbounty@kraken.com | [link](https://www.kraken.com/features/security/bug-bounty) |
-| 3 | 90 | Polydash | polypad.family | self | amounts | $36 | 2026-11-17 | polyteam@dasheco.xyz | [link](https://github.com/polydash-labs/Polydash/security/advisories/new) |
-| 4 | 90 | RXN Perps | rxn.gg | self | amounts | - | 2026-11-18 | hello@rxn.gg | [link](https://rxn.gg/security) |
-| 5 | 90 | Vesper by SypherScore | sypherscore.com | self | amounts | - | 2026-11-19 | security@sypherscore.com | [link](https://x.com/Vesper_mm) |
-| 6 | 90 | BTR V2 | btr.markets | self | bounty-page | $185.5K | 2026-11-16 | security@btr.markets | [link](https://btr.markets/contact) |
-| 7 | 89 | Quantum Pools | quantumpools.io | self | amounts | $14.4K | 2026-10-02 | admin@quantumpools.io | [link](https://app.quantumpools.io/docs/audit.html#report-a-bug) |
-| 8 | 89 | Erasure | numer.ai | self | amounts | $1.4K | 2026-10-09 | security@numer.ai | [link](https://docs.numer.ai/numerai-tournament/bounties) |
-| 9 | 87 | VETRO | vetro.org | hybrid | amounts | $600.9K | 2026-08-28 | security@hemi.xyz | [link](https://vetro.org/) |
-| 10 | 86 | Current Lending | current.finance | self | disclosure-page | $42.3M | 2026-12-24 | security@current.finance | [link](https://www.current.finance/security-policy.html) |
-| 11 | 85 | XORA | xora.finance | self | amounts | $156.3K | 2026-05-28 | security@xora.finance | [link](https://xora.finance/security) |
-| 12 | 85 | Veil | veilit.xyz | self | amounts | $857 | 2026-10-21 | info@veilit.xyz | [link](https://app.veilit.xyz/security) |
-| 13 | 85 | Tacit | tacit.finance | self | bounty-page | $841.1K | 2026-10-09 | security@tacit.finance | [link](https://github.com/z0r0z/tacit/blob/main/SECURITY.md) |
-| 14 | 84 | Across | across.to | self | amounts | $6.0M | 2022-01-07 | bugs@across.to | [link](https://docs.across.to/introduction/bug-bounty) |
+| 2 | 90 | Polydash | polypad.family | self | amounts | $35 | 2026-11-17 | polyteam@dasheco.xyz | [link](https://github.com/polydash-labs/Polydash/security/advisories/new) |
+| 3 | 90 | RXN Perps | rxn.gg | self | amounts | - | 2026-11-18 | hello@rxn.gg | [link](https://rxn.gg/security) |
+| 4 | 90 | Vesper by SypherScore | sypherscore.com | self | amounts | - | 2026-11-19 | security@sypherscore.com | [link](https://x.com/Vesper_mm) |
+| 5 | 90 | BTR V2 | btr.markets | self | bounty-page | $184.7K | 2026-11-16 | security@btr.markets | [link](https://btr.markets/contact) |
+| 6 | 89 | Quantum Pools | quantumpools.io | self | amounts | $13.8K | 2026-10-02 | admin@quantumpools.io | [link](https://app.quantumpools.io/docs/audit.html#report-a-bug) |
+| 7 | 89 | Erasure | numer.ai | self | amounts | $1.4K | 2026-10-09 | security@numer.ai | [link](https://docs.numer.ai/numerai-tournament/bounties) |
+| 8 | 87 | VETRO | vetro.org | hybrid | amounts | $601.2K | 2026-08-28 | security@hemi.xyz | [link](https://vetro.org/) |
+| 9 | 86 | Current Lending | current.finance | self | disclosure-page | $42.2M | 2026-12-24 | security@current.finance | [link](https://www.current.finance/security-policy.html) |
+| 10 | 85 | Kraken Bitcoin | kraken.com | self | amounts | $515.8M | 2026-11-01 | bugbounty@kraken.com | [link](https://www.kraken.com/features/security/bug-bounty) |
+| 11 | 85 | XORA | xora.finance | self | amounts | $154.0K | 2026-05-28 | security@xora.finance | [link](https://xora.finance/security) |
+| 12 | 85 | Veil | veilit.xyz | self | amounts | $839 | 2026-10-21 | info@veilit.xyz | [link](https://app.veilit.xyz/security) |
+| 13 | 85 | Tacit | tacit.finance | self | bounty-page | $870.8K | 2026-10-09 | security@tacit.finance | [link](https://github.com/z0r0z/tacit/blob/main/SECURITY.md) |
+| 14 | 84 | Across | across.to | self | amounts | $5.8M | 2022-01-07 | bugs@across.to | [link](https://docs.across.to/introduction/bug-bounty) |
 | 15 | 84 | Nexwest | nexwest.app | self | bounty-page | - | 2026-11-14 | info@nexwest.co.th | [link](https://nexwest.app/docs/security#report-a-vulnerability) |
 | 16 | 84 | Xapo Bank | xapobank.com | self | bounty-page | - | 2026-12-29 | responsible-disclosure@xapo.com | [link](https://legal.xapobank.com/misc/responsible-disclosure-policy) |
-| 17 | 83 | Phantom SOL | phantom.com | hybrid | amounts | $97.5M | 2026-10-08 | security@phantom.com | [link](https://phantom.com/bug-bounty) |
-| 18 | 83 | Privacy Boost | privacyboost.io | self | amounts | $1.8M | 2026-09-09 | contact@sunnyside.io | [link](https://privacyboost.io/security) |
+| 17 | 83 | Phantom SOL | phantom.com | hybrid | amounts | $98.7M | 2026-10-08 | security@phantom.com | [link](https://phantom.com/bug-bounty) |
+| 18 | 83 | Privacy Boost | privacyboost.io | self | amounts | $1.7M | 2026-09-09 | contact@sunnyside.io | [link](https://privacyboost.io/security) |
 | 19 | 83 | Kerne | kerne.fi | self | amounts | $112 | 2026-05-18 | liam@kerne.fi | [link](https://kerne.fi/security) |
 | 20 | 83 | Venice | venice.ai | self | amounts | - | 2026-05-20 | security@venice.ai | [link](https://venice.ai/bug-bounty) |
-| 21 | 83 | TxFlow Bridge | txflow.com | self | bounty-page | $47.3M | 2026-04-21 | security@txflow.com | [link](https://docs.txflow.com/bug-bounty-program/bug-bounty-program) |
-| 22 | 82 | Backpack Exchange | backpack.exchange | hybrid | amounts | $258.7M | 2026-12-13 | bugbounty@backpack.exchange | [link](https://support.backpack.exchange/exchange/programs/bug-bounty-program) |
-| 23 | 81 | Tori Finance | tori.finance | hybrid | amounts | $56.1M | 2026-06-24 | security@tori.finance | [link](https://docs.tori.finance/security/audits) |
-| 24 | 79 | GroveX | grovex.io | self | amounts | $1.5K | 2026-01-22 | support@grovex.io | [link](https://grovex.io/security) |
-| 25 | 79 | Tempo Stablecoin Dex | tempo.xyz | self | bounty-page | $6.2M | 2026-05-02 | security@tempo.xyz | [link](https://github.com/tempoxyz/.github/blob/main/SECURITY.md) |
-| 26 | 79 | bot.fun | bot.fun | self | bounty-page | $1.7K | 2026-07-20 | security@bot.fun | [link](https://bot.fun/docs/security) |
-| 27 | 79 | Gloam | gloam.trade | self | bounty-page | $1.4K | 2026-10-21 | hello@gloam.trade | [link](https://github.com/gloamlabs/gloam/blob/main/SECURITY.md#reporting-a-vulnerability) |
-| 28 | 79 | Gem Wallet Perps | gemwallet.com | self | bounty-page | - | 2026-10-08 | security@gemwallet.com | [link](https://gemwallet.com/security/bug-bounty/) |
-| 29 | 79 | Cherum Bridge Aggregator | cherum.io | self | bounty-page | - | 2026-07-12 | support@cherum.io | [link](https://cherum.io/security) |
-| 30 | 79 | BlazePhoenix | blazephoenix.xyz | self | bounty-page | - | 2026-07-24 | contact@blazephoenix.xyz | [link](https://blazephoenix.xyz/bounty/) |
-| 31 | 79 | TRNCH | trnch.fun | self | bounty-page | - | 2026-10-02 | hello@trnch.fun | [link](https://trnch.fun/security) |
-| 32 | 78 | Bluefin Spot | bluefin.io | self | bounty-page | $5.8M | 2025-07-18 | security@seed.im | [link](https://bluefin.io/reporting-security-vulnerability) |
-| 33 | 77 | Snuggle | snuggle.fi | self | amounts | $9.8M | 2026-02-14 | snugglefi@gmail.com | [link](https://www.snuggle.fi/security) |
-| 34 | 77 | Fluxion Network | app.fluxion.network | self | amounts | $5.7M | 2026-01-03 | contact@fluxion.network | [link](https://github.com/Fluxion-Exchange/Security-Programs) |
-| 35 | 77 | Hyperdrive HL Lending | hyperdrive.fi | self | amounts | $441.2K | 2026-05-28 | https://discord.com/invite/GPmdpqBEnA | [link](https://hyperdrive.fi/) |
-| 36 | 77 | RISE Bridge | risechain.com | hybrid | amounts | $145.5K | 2026-04-21 | security@riselabs.xyz | [link](https://riselabs.xyz/security/policy) |
-| 37 | 77 | Bonzo Vaults | bonzo.finance | self | amounts | $142.2K | 2026-05-25 | https://docs.google.com/forms/d/e/1FAIpQLSeP4js… | [link](https://bonzo.finance/) |
-| 38 | 77 | Gage | gage.cash | hybrid | amounts | $1.6K | 2026-09-10 | https://t.me/gagedotcash | [link](https://gage.cash/bugbounty/report) |
-| 39 | 77 | SukukFi | sukuk.fi | self | amounts | $54 | 2026-07-07 | https://t.me/sukukfi | [link](https://blog.sukuk.fi/security-audit-process/) |
-| 40 | 77 | What The Hook | whatthehook.io | self | disclosure-page | $112.1K | 2026-08-19 | info@whatthehook.io | [link](https://www.whatthehook.io/privacy) |
+| 21 | 82 | Backpack Exchange | backpack.exchange | hybrid | amounts | $260.1M | 2026-12-13 | bugbounty@backpack.exchange | [link](https://support.backpack.exchange/exchange/programs/bug-bounty-program) |
+| 22 | 81 | Tori Finance | tori.finance | hybrid | amounts | $56.0M | 2026-06-24 | security@tori.finance | [link](https://docs.tori.finance/security/audits) |
+| 23 | 79 | GroveX | grovex.io | self | amounts | $1.5K | 2026-01-22 | support@grovex.io | [link](https://grovex.io/security) |
+| 24 | 79 | Tempo Stablecoin Dex | tempo.xyz | self | bounty-page | $6.2M | 2026-05-02 | security@tempo.xyz | [link](https://github.com/tempoxyz/.github/blob/main/SECURITY.md) |
+| 25 | 79 | bot.fun | bot.fun | self | bounty-page | $1.7K | 2026-07-20 | security@bot.fun | [link](https://bot.fun/docs/security) |
+| 26 | 79 | Gloam | gloam.trade | self | bounty-page | $1.4K | 2026-10-21 | hello@gloam.trade | [link](https://github.com/gloamlabs/gloam/blob/main/SECURITY.md#reporting-a-vulnerability) |
+| 27 | 79 | Gem Wallet Perps | gemwallet.com | self | bounty-page | - | 2026-10-08 | security@gemwallet.com | [link](https://gemwallet.com/security/bug-bounty/) |
+| 28 | 79 | Cherum Bridge Aggregator | cherum.io | self | bounty-page | - | 2026-07-12 | support@cherum.io | [link](https://cherum.io/security) |
+| 29 | 79 | BlazePhoenix | blazephoenix.xyz | self | bounty-page | - | 2026-07-24 | contact@blazephoenix.xyz | [link](https://blazephoenix.xyz/bounty/) |
+| 30 | 79 | TRNCH | trnch.fun | self | bounty-page | - | 2026-10-02 | hello@trnch.fun | [link](https://trnch.fun/security) |
+| 31 | 78 | Bluefin Spot | bluefin.io | self | bounty-page | $5.8M | 2025-07-18 | security@seed.im | [link](https://bluefin.io/reporting-security-vulnerability) |
+| 32 | 77 | Snuggle | snuggle.fi | self | amounts | $9.8M | 2026-02-14 | snugglefi@gmail.com | [link](https://www.snuggle.fi/security) |
+| 33 | 77 | Fluxion Network | app.fluxion.network | self | amounts | $5.7M | 2026-01-03 | contact@fluxion.network | [link](https://github.com/Fluxion-Exchange/Security-Programs) |
+| 34 | 77 | Hyperdrive HL Lending | hyperdrive.fi | self | amounts | $443.2K | 2026-05-28 | https://discord.com/invite/GPmdpqBEnA | [link](https://hyperdrive.fi/) |
+| 35 | 77 | RISE Bridge | risechain.com | hybrid | amounts | $142.4K | 2026-04-21 | security@riselabs.xyz | [link](https://riselabs.xyz/security/policy) |
+| 36 | 77 | Bonzo Vaults | bonzo.finance | self | amounts | $140.8K | 2026-05-25 | https://docs.google.com/forms/d/e/1FAIpQLSeP4js… | [link](https://bonzo.finance/) |
+| 37 | 77 | Gage | gage.cash | hybrid | amounts | $1.6K | 2026-09-10 | https://t.me/gagedotcash | [link](https://gage.cash/bugbounty/report) |
+| 38 | 77 | SukukFi | sukuk.fi | self | amounts | $54 | 2026-07-07 | https://t.me/sukukfi | [link](https://blog.sukuk.fi/security-audit-process/) |
+| 39 | 77 | What The Hook | whatthehook.io | self | disclosure-page | $110.0K | 2026-08-19 | info@whatthehook.io | [link](https://www.whatthehook.io/privacy) |
+| 40 | 77 | Qualia | kintsu.xyz | self | disclosure-page | $72.7K | 2026-10-14 | dev@kintsu.xyz | [link](https://kintsu.xyz/security) |
 
 ## Fresh and self-hosted (listed in the last 180 days)
 
 | # | Score | Project | Domain | Type | Pay signal | Listed | Contact | Evidence |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 94 | InstaSwap | instaswap.com | self | amounts | 2026-11-14 | support@instaswap.com | [link](https://instaswap.com/security) |
-| 2 | 90 | Kraken Bitcoin | kraken.com | self | amounts | 2026-11-01 | bugbounty@kraken.com | [link](https://www.kraken.com/features/security/bug-bounty) |
-| 3 | 90 | Polydash | polypad.family | self | amounts | 2026-11-17 | polyteam@dasheco.xyz | [link](https://github.com/polydash-labs/Polydash/security/advisories/new) |
-| 4 | 90 | RXN Perps | rxn.gg | self | amounts | 2026-11-18 | hello@rxn.gg | [link](https://rxn.gg/security) |
-| 5 | 90 | Vesper by SypherScore | sypherscore.com | self | amounts | 2026-11-19 | security@sypherscore.com | [link](https://x.com/Vesper_mm) |
-| 6 | 90 | BTR V2 | btr.markets | self | bounty-page | 2026-11-16 | security@btr.markets | [link](https://btr.markets/contact) |
-| 7 | 89 | Quantum Pools | quantumpools.io | self | amounts | 2026-10-02 | admin@quantumpools.io | [link](https://app.quantumpools.io/docs/audit.html#report-a-bug) |
-| 8 | 89 | Erasure | numer.ai | self | amounts | 2026-10-09 | security@numer.ai | [link](https://docs.numer.ai/numerai-tournament/bounties) |
-| 9 | 87 | VETRO | vetro.org | hybrid | amounts | 2026-08-28 | security@hemi.xyz | [link](https://vetro.org/) |
-| 10 | 86 | Current Lending | current.finance | self | disclosure-page | 2026-12-24 | security@current.finance | [link](https://www.current.finance/security-policy.html) |
+| 2 | 90 | Polydash | polypad.family | self | amounts | 2026-11-17 | polyteam@dasheco.xyz | [link](https://github.com/polydash-labs/Polydash/security/advisories/new) |
+| 3 | 90 | RXN Perps | rxn.gg | self | amounts | 2026-11-18 | hello@rxn.gg | [link](https://rxn.gg/security) |
+| 4 | 90 | Vesper by SypherScore | sypherscore.com | self | amounts | 2026-11-19 | security@sypherscore.com | [link](https://x.com/Vesper_mm) |
+| 5 | 90 | BTR V2 | btr.markets | self | bounty-page | 2026-11-16 | security@btr.markets | [link](https://btr.markets/contact) |
+| 6 | 89 | Quantum Pools | quantumpools.io | self | amounts | 2026-10-02 | admin@quantumpools.io | [link](https://app.quantumpools.io/docs/audit.html#report-a-bug) |
+| 7 | 89 | Erasure | numer.ai | self | amounts | 2026-10-09 | security@numer.ai | [link](https://docs.numer.ai/numerai-tournament/bounties) |
+| 8 | 87 | VETRO | vetro.org | hybrid | amounts | 2026-08-28 | security@hemi.xyz | [link](https://vetro.org/) |
+| 9 | 86 | Current Lending | current.finance | self | disclosure-page | 2026-12-24 | security@current.finance | [link](https://www.current.finance/security-policy.html) |
+| 10 | 85 | Kraken Bitcoin | kraken.com | self | amounts | 2026-11-01 | bugbounty@kraken.com | [link](https://www.kraken.com/features/security/bug-bounty) |
 | 12 | 85 | Veil | veilit.xyz | self | amounts | 2026-10-21 | info@veilit.xyz | [link](https://app.veilit.xyz/security) |
 | 13 | 85 | Tacit | tacit.finance | self | bounty-page | 2026-10-09 | security@tacit.finance | [link](https://github.com/z0r0z/tacit/blob/main/SECURITY.md) |
 | 15 | 84 | Nexwest | nexwest.app | self | bounty-page | 2026-11-14 | info@nexwest.co.th | [link](https://nexwest.app/docs/security#report-a-vulnerability) |
 | 16 | 84 | Xapo Bank | xapobank.com | self | bounty-page | 2026-12-29 | responsible-disclosure@xapo.com | [link](https://legal.xapobank.com/misc/responsible-disclosure-policy) |
 | 17 | 83 | Phantom SOL | phantom.com | hybrid | amounts | 2026-10-08 | security@phantom.com | [link](https://phantom.com/bug-bounty) |
 | 18 | 83 | Privacy Boost | privacyboost.io | self | amounts | 2026-09-09 | contact@sunnyside.io | [link](https://privacyboost.io/security) |
-| 22 | 82 | Backpack Exchange | backpack.exchange | hybrid | amounts | 2026-12-13 | bugbounty@backpack.exchange | [link](https://support.backpack.exchange/exchange/programs/bug-bounty-program) |
-| 26 | 79 | bot.fun | bot.fun | self | bounty-page | 2026-07-20 | security@bot.fun | [link](https://bot.fun/docs/security) |
-| 27 | 79 | Gloam | gloam.trade | self | bounty-page | 2026-10-21 | hello@gloam.trade | [link](https://github.com/gloamlabs/gloam/blob/main/SECURITY.md#reporting-a-vulnerability) |
-| 28 | 79 | Gem Wallet Perps | gemwallet.com | self | bounty-page | 2026-10-08 | security@gemwallet.com | [link](https://gemwallet.com/security/bug-bounty/) |
+| 21 | 82 | Backpack Exchange | backpack.exchange | hybrid | amounts | 2026-12-13 | bugbounty@backpack.exchange | [link](https://support.backpack.exchange/exchange/programs/bug-bounty-program) |
+| 25 | 79 | bot.fun | bot.fun | self | bounty-page | 2026-07-20 | security@bot.fun | [link](https://bot.fun/docs/security) |
+| 26 | 79 | Gloam | gloam.trade | self | bounty-page | 2026-10-21 | hello@gloam.trade | [link](https://github.com/gloamlabs/gloam/blob/main/SECURITY.md#reporting-a-vulnerability) |
+| 27 | 79 | Gem Wallet Perps | gemwallet.com | self | bounty-page | 2026-10-08 | security@gemwallet.com | [link](https://gemwallet.com/security/bug-bounty/) |
 
 ## Already indexed on bugbounty.fyi (self-hosted Web3, paying)
 
