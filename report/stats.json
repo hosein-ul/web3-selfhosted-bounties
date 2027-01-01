@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:22:19.272Z",
+  "generatedAt": "2027-01-01T15:33:22.916Z",
   "seeds": {
     "protocols": 9419,
     "protocolsWithUrl": 5170,
@@ -7,27 +7,27 @@
     "uniqueDomains": 3854,
     "domainsListedWithin90Days": 389,
     "domainsListedWithin365Days": 1052,
-    "generatedAt": "2027-01-01T15:18:02.297Z"
+    "generatedAt": "2027-01-01T15:29:26.594Z"
   },
   "scan": {
     "scanned": 3854,
     "deepScanned": 3854,
     "shallowScanned": 0,
-    "homepageOk": 3809,
-    "homepageFailed": 45,
-    "securityTxtFound": 245,
-    "domainsWithRelevantPages": 224,
-    "self": 256,
+    "homepageOk": 3824,
+    "homepageFailed": 30,
+    "securityTxtFound": 246,
+    "domainsWithRelevantPages": 226,
+    "self": 258,
     "hybrid": 75,
-    "platform": 62,
-    "none": 3461
+    "platform": 63,
+    "none": 3458
   },
   "candidates": {
-    "total": 331,
-    "self": 256,
+    "total": 333,
+    "self": 258,
     "hybrid": 75,
-    "withAmounts": 82,
-    "withBountyPage": 63,
+    "withAmounts": 83,
+    "withBountyPage": 64,
     "securityTxtOnly": 162,
     "disclosureOnly": 18
   },
