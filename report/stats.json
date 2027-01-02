@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2027-01-01T15:33:22.916Z",
+  "generatedAt": "2027-01-02T10:18:26.531Z",
   "seeds": {
-    "protocols": 9419,
-    "protocolsWithUrl": 5170,
+    "protocols": 9423,
+    "protocolsWithUrl": 5172,
     "skippedUrls": 58,
-    "uniqueDomains": 3854,
-    "domainsListedWithin90Days": 389,
+    "uniqueDomains": 3856,
+    "domainsListedWithin90Days": 388,
     "domainsListedWithin365Days": 1052,
-    "generatedAt": "2027-01-01T15:29:26.594Z"
+    "generatedAt": "2027-01-02T10:14:36.591Z"
   },
   "scan": {
-    "scanned": 3854,
-    "deepScanned": 3854,
+    "scanned": 3856,
+    "deepScanned": 3856,
     "shallowScanned": 0,
-    "homepageOk": 3824,
-    "homepageFailed": 30,
-    "securityTxtFound": 246,
+    "homepageOk": 3822,
+    "homepageFailed": 34,
+    "securityTxtFound": 247,
     "domainsWithRelevantPages": 226,
-    "self": 258,
-    "hybrid": 75,
-    "platform": 63,
-    "none": 3458
+    "self": 259,
+    "hybrid": 74,
+    "platform": 64,
+    "none": 3459
   },
   "candidates": {
     "total": 333,
-    "self": 258,
-    "hybrid": 75,
-    "withAmounts": 83,
-    "withBountyPage": 64,
-    "securityTxtOnly": 162,
+    "self": 259,
+    "hybrid": 74,
+    "withAmounts": 81,
+    "withBountyPage": 65,
+    "securityTxtOnly": 163,
     "disclosureOnly": 18
   },
   "fyi": {
-    "totalProgramsStored": 1641,
+    "totalProgramsStored": 1645,
     "web3SelfHosted": 187,
     "web3SelfHostedBounty": 177,
     "web3SelfHostedMayPay": 10
